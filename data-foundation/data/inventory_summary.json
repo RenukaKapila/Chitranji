@@ -1,0 +1,31 @@
+{
+  "snapshot_id": "thecb-programs-2026-12-16-279ea535929b",
+  "source_sha256": "279ea535929ba3dc5c5a5c2d26b8349e69a3a43bd13cd8942a9398d09caa06b7",
+  "listing_rows": 10521,
+  "unique_institution_name_cip_pairs": 10468,
+  "program_award_rows": 15132,
+  "distinct_institution_program_cip_award_combinations": 15098,
+  "institution_labels": 158,
+  "database_institutions": 165,
+  "footnotes": 68,
+  "no_award_rows": 189,
+  "by_sector": {
+    "Community Colleges": 3788,
+    "State Colleges": 151,
+    "Technical Colleges": 52,
+    "Universities": 6205,
+    "Health-Related Institutions": 325
+  },
+  "by_award": {
+    "A": 3236,
+    "C": 2249,
+    "O": 1282,
+    "T": 113,
+    "B": 4269,
+    "E": 132,
+    "M": 2854,
+    "P": 141,
+    "D": 856
+  },
+  "minimum_hours_available_in_export": false
+}

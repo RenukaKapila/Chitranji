@@ -1,0 +1,152 @@
+{
+  "institutions": [
+    {
+      "category": "private_health",
+      "count": 3
+    },
+    {
+      "category": "private_independent",
+      "count": 42
+    },
+    {
+      "category": "private_junior",
+      "count": 1
+    },
+    {
+      "category": "public_community",
+      "count": 63
+    },
+    {
+      "category": "public_health",
+      "count": 14
+    },
+    {
+      "category": "public_state",
+      "count": 4
+    },
+    {
+      "category": "public_technical",
+      "count": 1
+    },
+    {
+      "category": "public_university",
+      "count": 37
+    }
+  ],
+  "counts": {
+    "institutions": 165,
+    "programs": 3,
+    "program_versions": 3,
+    "courses": 42,
+    "requirement_groups": 33,
+    "grading_policy_versions": 1,
+    "grade_values": 11,
+    "policy_versions": 6,
+    "prerequisite_rules": 6,
+    "transfer_equivalencies": 0,
+    "course_offerings": 0,
+    "inventory_snapshots": 1,
+    "inventory_institutions": 158,
+    "inventory_program_listings": 10521,
+    "inventory_awards": 15132,
+    "inventory_footnotes": 68
+  },
+  "sources": [
+    {
+      "id": "tccd_aa",
+      "title": "Associate of Arts, 2026–2027",
+      "url": "https://www.tccd.edu/academics/courses-and-programs/programs-a-z/credit/aa-arts-and-humanities/",
+      "review_interval_days": 90,
+      "last_reviewed": "2026-12-16",
+      "pending_observations": 0
+    },
+    {
+      "id": "tccd_core",
+      "title": "Core curriculum",
+      "url": "https://catalog.tccd.edu/pages/So3F9np3e1e7tZiaBf50",
+      "review_interval_days": 90,
+      "last_reviewed": "2026-12-16",
+      "pending_observations": 0
+    },
+    {
+      "id": "thecb_core",
+      "title": "Texas Core Curriculum",
+      "url": "https://www.highered.texas.gov/new-program-development/texas-core-curriculum/",
+      "review_interval_days": 90,
+      "last_reviewed": "2026-12-16",
+      "pending_observations": 0
+    },
+    {
+      "id": "thecb_fy25_roster",
+      "title": "FY2025 financial aid report, Appendix B (PDF pages 52–53)",
+      "url": "https://reportcenter.highered.texas.gov/reports/legislative/report-on-student-financial-aid-in-texas-higher-education-fiscal-year-2025/",
+      "review_interval_days": 180,
+      "last_reviewed": "2026-12-16",
+      "pending_observations": 0
+    },
+    {
+      "id": "thecb_program_search",
+      "title": "Program Search statewide export",
+      "url": "https://apps.highered.texas.gov/index.cfm?page=FA9001240C3EE3C8636CCE14D93F082F2243730B6B900D429067AEC3EA1268BC",
+      "review_interval_days": 60,
+      "last_reviewed": "2026-12-16",
+      "pending_observations": 0
+    },
+    {
+      "id": "thecb_tccns",
+      "title": "Biennial transfer report, December 2026",
+      "url": "https://reportcenter.highered.texas.gov/reports/legislative/transfer-reportbiennial-report-on-student-transfer-trends-and-policies-in-texas-dec-2026/",
+      "review_interval_days": 180,
+      "last_reviewed": "2026-12-16",
+      "pending_observations": 0
+    },
+    {
+      "id": "thecb_transfer",
+      "title": "Transfer disputes and core / Field of Study transfer",
+      "url": "https://www.highered.texas.gov/transfer-dispute/",
+      "review_interval_days": 90,
+      "last_reviewed": "2026-12-16",
+      "pending_observations": 0
+    },
+    {
+      "id": "uta_data_courses",
+      "title": "Data Science course descriptions, current catalog",
+      "url": "https://catalog.uta.edu/science/data/",
+      "review_interval_days": 90,
+      "last_reviewed": "2026-12-16",
+      "pending_observations": 0
+    },
+    {
+      "id": "uta_ds_math",
+      "title": "2026–2027 BS Data Science (Mathematics)",
+      "url": "https://catalog.uta.edu/science/data/undergraduate/ds-math-bs/",
+      "review_interval_days": 90,
+      "last_reviewed": "2026-12-16",
+      "pending_observations": 0
+    },
+    {
+      "id": "uta_grades",
+      "title": "Grades and grading policies",
+      "url": "https://catalog.uta.edu/academicregulations/grades/",
+      "review_interval_days": 90,
+      "last_reviewed": "2026-12-16",
+      "pending_observations": 0
+    },
+    {
+      "id": "uta_math_ds",
+      "title": "BS Mathematics (Data Science), current catalog",
+      "url": "https://catalog.uta.edu/science/math/undergraduate/math-data-science-bs/",
+      "review_interval_days": 90,
+      "last_reviewed": "2026-12-16",
+      "pending_observations": 0
+    },
+    {
+      "id": "uta_transfer",
+      "title": "Undergraduate transfer credit",
+      "url": "https://www.uta.edu/administration/registrar/students/transfer/undergraduate",
+      "review_interval_days": 90,
+      "last_reviewed": "2026-12-16",
+      "pending_observations": 0
+    }
+  ]
+}

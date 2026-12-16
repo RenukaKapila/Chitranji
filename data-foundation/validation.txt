@@ -1,0 +1,18 @@
+test_coverage (test_data.SeedTests.test_coverage) ... ok
+test_grading (test_data.SeedTests.test_grading) ... ok
+test_integrity (test_data.SeedTests.test_integrity) ... ok
+test_program_hours (test_data.SeedTests.test_program_hours) ... ok
+test_roster (test_data.SeedTests.test_roster) ... ok
+test_snapshot_review (test_data.SeedTests.test_snapshot_review) ... ok
+test_footnotes (test_inventory.InventoryTests.test_footnotes) ... ok
+test_full_snapshot (test_inventory.InventoryTests.test_full_snapshot) ... ok
+test_idempotent (test_inventory.InventoryTests.test_idempotent) ... ok
+test_no_fabricated_hours (test_inventory.InventoryTests.test_no_fabricated_hours) ... ok
+test_search (test_inventory.InventoryTests.test_search) ... ok
+test_source_identity (test_inventory.InventoryTests.test_source_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.355s
+
+OK
+Snapshot already loaded thecb-programs-2026-12-16-279ea535929b
