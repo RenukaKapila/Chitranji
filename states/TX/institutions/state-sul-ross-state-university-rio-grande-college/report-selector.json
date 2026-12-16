@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"PubUniv","school_code":"1","source_name":"Sul Ross State University Rio Grande College","institution_id":"state-sul-ross-state-university-rio-grande-college","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

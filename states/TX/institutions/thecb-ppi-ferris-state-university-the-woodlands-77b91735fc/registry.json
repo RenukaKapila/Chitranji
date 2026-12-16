@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-61","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"61","source_name":"Ferris State University - The Woodlands","address":"5000 Research Forest Drive, The Woodlands, TX 77381","city":null,"state":"TX","zip":"77381","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-ferris-state-university-the-woodlands-77b91735fc","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

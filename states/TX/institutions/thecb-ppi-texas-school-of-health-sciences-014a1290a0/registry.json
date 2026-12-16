@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-176","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"176","source_name":"Texas School of Health Sciences","address":"1401 E. 8th Street, Weslaco, TX 78596","city":null,"state":"TX","zip":"78596","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-texas-school-of-health-sciences-014a1290a0","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authority\"}"}
+    ]
+  }
+}

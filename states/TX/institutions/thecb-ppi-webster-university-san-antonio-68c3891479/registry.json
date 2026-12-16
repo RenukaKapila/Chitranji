@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-217","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"217","source_name":"Webster University - San Antonio","address":"1100 NW Loop 410, Suite 600, San Antonio, TX 78213","city":null,"state":"TX","zip":"78213","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-webster-university-san-antonio-68c3891479","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

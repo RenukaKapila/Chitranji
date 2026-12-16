@@ -2,7 +2,10 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"south-texas-college-of-law-houston","name":"South Texas College of Law Houston","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"south-texas-college-of-law-houston","name":"South Texas College of Law Houston","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.stcl.edu/","federal_unitid":"228194"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"south-texas-college-of-law-houston","alias":"South Texas College of Law Houston"}
     ],
     "coverage": [
       {"institution_id":"south-texas-college-of-law-houston","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

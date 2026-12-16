@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"HRI","school_code":"9","source_name":"University of North Texas Health Science Center","institution_id":"university-of-north-texas-health-science-center","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

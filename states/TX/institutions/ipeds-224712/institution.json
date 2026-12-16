@@ -1,0 +1,19 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"ipeds-224712","name":"Episcopal Theological Seminary of the Southwest","state":"TX","category":"private_nonprofit_other","roster_source_id":"ipeds_hd2025","roster_report_year":2025,"status":"directory_only","official_website":"https://www.ssw.edu/","federal_unitid":"224712"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"ipeds-224712","alias":"Seminary of the Southwest"}
+    ],
+    "coverage": [
+      {"institution_id":"ipeds-224712","domain":"directory","state":"directory_verified","notes":"Dated registry identity; institution/campus distinctions may need review."},
+      {"institution_id":"ipeds-224712","domain":"programs","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-224712","domain":"courses","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-224712","domain":"grading","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-224712","domain":"transfer","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-224712","domain":"offerings","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."}
+    ]
+  }
+}

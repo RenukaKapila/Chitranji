@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-66","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"66","source_name":"Fuller Theological Seminary","address":"10200 Richmond Ave, Ste 170, Houston, TX 77042","city":null,"state":"TX","zip":"77042","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-fuller-theological-seminary-64f1ac4a9c","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

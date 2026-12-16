@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"thecb-ppi-college-of-biomedical-equipment-technology-861ead7e6d","name":"College of Biomedical Equipment Technology","state":"TX","category":"private_registry_other","roster_source_id":"thecb_ppi_202601","roster_report_year":2026,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "coverage": [
+      {"institution_id":"thecb-ppi-college-of-biomedical-equipment-technology-861ead7e6d","domain":"directory","state":"directory_verified","notes":"Dated registry identity; institution/campus distinctions may need review."},
+      {"institution_id":"thecb-ppi-college-of-biomedical-equipment-technology-861ead7e6d","domain":"programs","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-college-of-biomedical-equipment-technology-861ead7e6d","domain":"courses","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-college-of-biomedical-equipment-technology-861ead7e6d","domain":"grading","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-college-of-biomedical-equipment-technology-861ead7e6d","domain":"transfer","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-college-of-biomedical-equipment-technology-861ead7e6d","domain":"offerings","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."}
+    ]
+  }
+}

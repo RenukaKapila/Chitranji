@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"twc-sti-2026-12-b1e5f856d348-2036583","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"2036583","source_name":"The University of Texas at Austin Dell Medical School","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"state-the-university-of-texas-at-austin-dell-medical-school","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":false}"}
+    ]
+  }
+}

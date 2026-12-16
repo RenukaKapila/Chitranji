@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"2182","source_name":"ECPI University","institution_id":"thecb-ppi-ecpi-university-f479a44cd1","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

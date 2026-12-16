@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"897","source_name":"Strayer University - San Antonio","institution_id":"thecb-ppi-strayer-university-san-antonio-32f0ccd414","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-208","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"208","source_name":"University of St. Augustine for Health Sciences","address":"5401 LaCrosse Avenue, Austin, TX 78739","city":null,"state":"TX","zip":"78739","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-university-of-st-augustine-for-health-sciences-c6c97d3b74","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-0317136","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0317136","source_name":"University of St. Augustine for Health Sciences","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"thecb-ppi-university-of-st-augustine-for-health-sciences-c6c97d3b74","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":true}"}
+    ]
+  }
+}

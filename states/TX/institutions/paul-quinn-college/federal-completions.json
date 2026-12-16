@@ -1,0 +1,34 @@
+{
+  "format_version": 1,
+  "tables": {
+    "federal_completion_records": [
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"09.0100","award_level":5,"major_number":1,"completion_count":4,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"13.0101","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"13.1202","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"13.1210","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"13.1305","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"13.1311","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"13.1316","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"13.1322","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"13.1328","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"22.0000","award_level":5,"major_number":1,"completion_count":5,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"23.0101","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"24.0102","award_level":5,"major_number":1,"completion_count":6,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"26.0101","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"27.0101","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"30.0000","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"38.0201","award_level":5,"major_number":1,"completion_count":2,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"42.0101","award_level":5,"major_number":1,"completion_count":10,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"45.1001","award_level":5,"major_number":1,"completion_count":1,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"51.0001","award_level":5,"major_number":1,"completion_count":7,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"52.0201","award_level":5,"major_number":1,"completion_count":22,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"52.0201","award_level":7,"major_number":1,"completion_count":2,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"52.0206","award_level":5,"major_number":1,"completion_count":1,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"52.0305","award_level":5,"major_number":1,"completion_count":7,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"52.0701","award_level":5,"major_number":1,"completion_count":5,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"52.0704","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"52.0803","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"227429","institution_id":"paul-quinn-college","cip_code":"54.0101","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"}
+    ]
+  }
+}

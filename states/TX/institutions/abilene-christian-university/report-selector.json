@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"IndPriv","school_code":"28","source_name":"Abilene Christian University","institution_id":"abilene-christian-university","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

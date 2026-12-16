@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"425","source_name":"Mediatech Institute - Houston","institution_id":"thecb-ppi-mediatech-institute-houston-1d0d28d503","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

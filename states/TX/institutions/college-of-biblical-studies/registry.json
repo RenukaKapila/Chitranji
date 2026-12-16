@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-388520","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"388520","source_name":"College of Biblical Studies-Houston","address":"7000 Regency Square Blvd.","city":"Houston","state":"TX","zip":"77036-3211","website":"https://cbshouston.edu/","registry_status":"active_school","institution_id":"college-of-biblical-studies","match_method":"reviewed_alias","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"2\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"5\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"2\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-0342245","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0342245","source_name":"College Of Biblical Studies-Houston","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"college-of-biblical-studies","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":false}"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"2262","source_name":"Universal Technical Institute - West Texas","institution_id":"ipeds-497286","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

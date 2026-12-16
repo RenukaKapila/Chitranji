@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-228635","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"228635","source_name":"University of Texas Southwestern Medical Center","address":"5323 Harry Hines Blvd","city":"Dallas","state":"TX","zip":"75390-9096","website":"https://www.utsouthwestern.edu/","registry_status":"active_school","institution_id":"the-university-of-texas-southwestern-medical-center","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"1\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"9\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"1\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"1\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-0000303","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0000303","source_name":"The University of Texas Southwestern Medical Center","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"the-university-of-texas-southwestern-medical-center","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":false}"}
+    ]
+  }
+}

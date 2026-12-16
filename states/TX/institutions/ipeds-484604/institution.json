@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"ipeds-484604","name":"Ogle School Hair Skin Nails-Stafford","state":"TX","category":"private_for_profit","roster_source_id":"ipeds_hd2025","roster_report_year":2025,"status":"directory_only","official_website":"https://ogleschool.edu/","federal_unitid":"484604"}
+    ],
+    "coverage": [
+      {"institution_id":"ipeds-484604","domain":"directory","state":"directory_verified","notes":"Dated registry identity; institution/campus distinctions may need review."},
+      {"institution_id":"ipeds-484604","domain":"programs","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-484604","domain":"courses","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-484604","domain":"grading","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-484604","domain":"transfer","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-484604","domain":"offerings","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."}
+    ]
+  }
+}

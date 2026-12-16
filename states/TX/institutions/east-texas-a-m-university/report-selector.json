@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"PubUniv","school_code":"43","source_name":"East Texas A&M University","institution_id":"east-texas-a-m-university","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

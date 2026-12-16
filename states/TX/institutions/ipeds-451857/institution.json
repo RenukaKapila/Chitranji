@@ -1,0 +1,19 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"ipeds-451857","name":"Remington College-Houston Southeast Campus","state":"TX","category":"private_nonprofit_other","roster_source_id":"ipeds_hd2025","roster_report_year":2025,"status":"directory_only","official_website":"https://www.remingtoncollege.edu/locations/houston-texas/","federal_unitid":"451857"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"ipeds-451857","alias":"Remington College – League City"}
+    ],
+    "coverage": [
+      {"institution_id":"ipeds-451857","domain":"directory","state":"directory_verified","notes":"Dated registry identity; institution/campus distinctions may need review."},
+      {"institution_id":"ipeds-451857","domain":"programs","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-451857","domain":"courses","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-451857","domain":"grading","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-451857","domain":"transfer","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-451857","domain":"offerings","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."}
+    ]
+  }
+}

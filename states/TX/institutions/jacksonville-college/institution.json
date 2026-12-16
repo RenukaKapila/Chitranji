@@ -2,7 +2,11 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"jacksonville-college","name":"Jacksonville College","state":"TX","category":"private_junior","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"jacksonville-college","name":"Jacksonville College","state":"TX","category":"private_junior","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://jacksonvillecollege.edu/","federal_unitid":"225876"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"jacksonville-college","alias":"Jacksonville College-Main Campus"},
+      {"institution_id":"jacksonville-college","alias":"Jacksonville College"}
     ],
     "coverage": [
       {"institution_id":"jacksonville-college","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

@@ -2,7 +2,11 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"university-of-st-thomas","name":"University of St. Thomas","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"university-of-st-thomas","name":"University of St. Thomas","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.stthom.edu/","federal_unitid":"227863"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"university-of-st-thomas","alias":"University of St Thomas"},
+      {"institution_id":"university-of-st-thomas","alias":"University of St. Thomas"}
     ],
     "coverage": [
       {"institution_id":"university-of-st-thomas","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

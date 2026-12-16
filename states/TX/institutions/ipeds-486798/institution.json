@@ -1,0 +1,19 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"ipeds-486798","name":"Tulsa Welding School-Houston","state":"TX","category":"private_for_profit","roster_source_id":"ipeds_hd2025","roster_report_year":2025,"status":"directory_only","official_website":"https://www.tws.edu/","federal_unitid":"486798"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"ipeds-486798","alias":"Tulsa Welding School & Technology Center"}
+    ],
+    "coverage": [
+      {"institution_id":"ipeds-486798","domain":"directory","state":"directory_verified","notes":"Dated registry identity; institution/campus distinctions may need review."},
+      {"institution_id":"ipeds-486798","domain":"programs","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-486798","domain":"courses","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-486798","domain":"grading","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-486798","domain":"transfer","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-486798","domain":"offerings","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."}
+    ]
+  }
+}

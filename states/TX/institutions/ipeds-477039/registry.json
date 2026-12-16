@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-477039","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"477039","source_name":"West Coast University-Texas","address":"2323 N Central Expressway","city":"Richardson","state":"TX","zip":"75080-2712","website":"https://westcoastuniversity.edu/","registry_status":"active_school","institution_id":"ipeds-477039","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"9\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"-1\",\"NEWID\":\"-2\",\"OPEFLAG\":\"5\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"2\",\"SECTOR\":\"3\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-220","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"220","source_name":"West Coast University – Texas","address":"2323 North Central Expressway, Suite 100, Richardson, TX 75080","city":null,"state":"TX","zip":"75080","website":null,"registry_status":"texas_authorized_address","institution_id":"ipeds-477039","match_method":"reviewed_alias","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

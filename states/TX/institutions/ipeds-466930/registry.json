@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-466930","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"466930","source_name":"Chamberlain University-Texas","address":"11025 Equity Drive","city":"Houston","state":"TX","zip":"77041","website":"https://www.chamberlain.edu/","registry_status":"active_school","institution_id":"ipeds-466930","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"5\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"3\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-31","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"31","source_name":"Chamberlain University - Houston","address":"11025 Equity Drive, Houston, TX 77041","city":null,"state":"TX","zip":"77041","website":null,"registry_status":"texas_authorized_address","institution_id":"ipeds-466930","match_method":"reviewed_alias","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

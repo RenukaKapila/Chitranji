@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-140","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"140","source_name":"South College","address":"Park West 2, 1507 LBJ Freeway, Ste 100, Dallas, TX 75234","city":null,"state":"TX","zip":"75234","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-south-college-2c042b7b0b","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

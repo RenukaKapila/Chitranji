@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"HRI","school_code":"12","source_name":"The University of Texas Health Science Center at Tyler","institution_id":"state-the-university-of-texas-health-science-center-at-tyler","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

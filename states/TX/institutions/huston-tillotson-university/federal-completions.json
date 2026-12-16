@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "tables": {
+    "federal_completion_records": [
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"03.0103","award_level":5,"major_number":1,"completion_count":2,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"09.0102","award_level":5,"major_number":1,"completion_count":1,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"11.0101","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"11.0701","award_level":5,"major_number":1,"completion_count":10,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"13.0101","award_level":5,"major_number":1,"completion_count":20,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"13.0401","award_level":7,"major_number":1,"completion_count":5,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"13.1206","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"14.1901","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"23.0101","award_level":5,"major_number":1,"completion_count":1,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"24.0101","award_level":3,"major_number":1,"completion_count":15,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"26.0101","award_level":5,"major_number":1,"completion_count":7,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"27.0101","award_level":5,"major_number":1,"completion_count":1,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"31.0505","award_level":5,"major_number":1,"completion_count":22,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"40.0501","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"42.0101","award_level":5,"major_number":1,"completion_count":23,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"43.0103","award_level":5,"major_number":1,"completion_count":14,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"45.1001","award_level":5,"major_number":1,"completion_count":2,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"45.1101","award_level":5,"major_number":1,"completion_count":1,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"50.0901","award_level":5,"major_number":1,"completion_count":2,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"52.0201","award_level":5,"major_number":1,"completion_count":40,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"52.0201","award_level":7,"major_number":1,"completion_count":4,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225575","institution_id":"huston-tillotson-university","cip_code":"54.0101","award_level":5,"major_number":1,"completion_count":1,"reporting_flag":"R"}
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"lamar-institute-of-technology","name":"Lamar Institute of Technology","state":"TX","category":"public_state","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"lamar-institute-of-technology","name":"Lamar Institute of Technology","state":"TX","category":"public_state","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.lit.edu/","federal_unitid":"441760"}
     ],
     "institution_aliases": [
       {"institution_id":"lamar-institute-of-technology","alias":"Lamar Institute of Technology (TSUS)"}

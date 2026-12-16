@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-226383","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"226383","source_name":"Lubbock Christian University","address":"5601 19th Street","city":"Lubbock","state":"TX","zip":"79407-2099","website":"https://lcu.edu/","registry_status":"active_school","institution_id":"lubbock-christian-university","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"2\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"9\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"2\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-93","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"93","source_name":"Lubbock Christian University","address":"5601 19th Street, Lubbock, Texas 79407","city":null,"state":"TX","zip":"79407","website":null,"registry_status":"texas_authorized_address","institution_id":"lubbock-christian-university","match_method":"exact_name_city","source_fields_json":"{\"oversight_category\":\"exempt\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-0035865","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0035865","source_name":"Lubbock Christian University","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"lubbock-christian-university","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":false}"}
+    ]
+  }
+}

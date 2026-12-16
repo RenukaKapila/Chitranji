@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"IndPriv","school_code":"50","source_name":"Howard Payne University","institution_id":"howard-payne-university","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "tables": {
+    "federal_completion_records": [
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225991","institution_id":"ipeds-225991","cip_code":"50.0506","award_level":3,"major_number":1,"completion_count":28,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225991","institution_id":"ipeds-225991","cip_code":"50.0509","award_level":3,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225991","institution_id":"ipeds-225991","cip_code":"50.0602","award_level":3,"major_number":1,"completion_count":16,"reporting_flag":"R"}
+    ]
+  }
+}

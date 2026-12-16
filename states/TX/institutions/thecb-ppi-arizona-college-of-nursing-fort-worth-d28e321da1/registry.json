@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-13","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"13","source_name":"Arizona College of Nursing-Fort Worth","address":"6000 Western Place, Suite 118, Fort Worth, TX 76107","city":null,"state":"TX","zip":"76107","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-arizona-college-of-nursing-fort-worth-d28e321da1","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

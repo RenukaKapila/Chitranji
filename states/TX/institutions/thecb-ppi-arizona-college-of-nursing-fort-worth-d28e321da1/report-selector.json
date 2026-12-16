@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"2327","source_name":"Arizona College of Nursing - Fort Worth","institution_id":"thecb-ppi-arizona-college-of-nursing-fort-worth-d28e321da1","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

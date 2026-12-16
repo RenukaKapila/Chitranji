@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-97","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"97","source_name":"MediaTech Institute - Houston","address":"3324 Walnut Bend Lane, Houston, TX 77042","city":null,"state":"TX","zip":"77042","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-mediatech-institute-houston-1d0d28d503","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-4561536","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"4561536","source_name":"MediaTech Institute - Houston","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"thecb-ppi-mediatech-institute-houston-1d0d28d503","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":true}"}
+    ]
+  }
+}

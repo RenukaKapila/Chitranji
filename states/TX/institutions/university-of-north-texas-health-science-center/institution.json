@@ -2,7 +2,7 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"university-of-north-texas-health-science-center","name":"University of North Texas Health Science Center","state":"TX","category":"public_health","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"university-of-north-texas-health-science-center","name":"University of North Texas Health Science Center","state":"TX","category":"public_health","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.unthealth.edu/","federal_unitid":"228909"}
     ],
     "coverage": [
       {"institution_id":"university-of-north-texas-health-science-center","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

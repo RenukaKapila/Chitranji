@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"PubUniv","school_code":"67","source_name":"University of North Texas","institution_id":"university-of-north-texas","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

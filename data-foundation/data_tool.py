@@ -57,9 +57,36 @@ def inventory_search(db,query='',institution_id=None,award=None,limit=100):
     AND (program_name LIKE ? OR cip_code LIKE ?) AND (? IS NULL OR institution_id=?) AND (? IS NULL OR award_code=?)
     ORDER BY institution_name,program_name,cip_code,award_code LIMIT ?""",(q,q,institution_id,institution_id,award,award,limit))
 
+def registry_search(db,query='',limit=100):
+    q='%'+query+'%'
+    return rows(db,"""SELECT r.source_name,r.institution_id,r.registry_status,r.match_method,r.address,r.city,r.state,r.zip,r.website,r.source_fields_json,s.source_year
+       FROM registry_records r JOIN registry_snapshots s ON s.id=r.snapshot_id
+       WHERE r.source_name LIKE ? OR r.city LIKE ? ORDER BY r.source_name LIMIT ?""",(q,q,limit))
+
+def completion_search(db,query='',institution_id=None,limit=100):
+    q='%'+query+'%'
+    return rows(db,"""SELECT i.name institution_name,r.institution_id,r.unitid,c.title program_field,r.cip_code,
+       a.title award_level,r.major_number,r.completion_count,r.reporting_flag,s.period_start,s.period_end
+       FROM federal_completion_records r JOIN federal_cip_codes c ON c.code=r.cip_code JOIN federal_award_levels a ON a.code=r.award_level
+       JOIN federal_completion_snapshots s ON s.id=r.snapshot_id LEFT JOIN institutions i ON i.id=r.institution_id
+       WHERE (c.title LIKE ? OR r.cip_code LIKE ?) AND (? IS NULL OR r.institution_id=?)
+       ORDER BY i.name,c.title,a.title,r.major_number LIMIT ?""",(q,q,institution_id,institution_id,limit))
+
+def min_credits(db,inst,query='',limit=200):
+    q='%'+query+'%'
+    return rows(db,"""SELECT r.institution_id,r.source_program_name,r.cip_code,r.credential,r.level_code,r.minimum_credit_hours,
+        r.reported_start_date_text,s.source_sha256,o.observed_on FROM minimum_credit_records r JOIN minimum_credit_snapshots s ON s.id=r.snapshot_id
+        JOIN source_observations o ON o.id=s.source_observation_id WHERE r.institution_id=? AND (r.source_program_name LIKE ? OR r.cip_code LIKE ?)
+        ORDER BY r.source_program_name,r.credential LIMIT ?""",(inst,q,q,limit))
+
+def catalog_index(db,inst,kind=None,limit=1000):
+    return rows(db,"""SELECT p.title,p.url,p.kind,p.parents_json,c.label catalog_year FROM catalog_page_index p
+        JOIN catalog_editions c ON c.id=p.catalog_id WHERE c.institution_id=? AND (? IS NULL OR p.kind=?) ORDER BY p.kind,p.title LIMIT ?""",(inst,kind,kind,limit))
+
 def status(db):
+    extra={t:db.execute('SELECT COUNT(*) FROM '+t).fetchone()[0] for t in ('registry_snapshots','registry_records','federal_completion_snapshots','federal_completion_records','catalog_page_index','minimum_credit_snapshots','minimum_credit_records','report_selector_index') if db.execute('SELECT 1 FROM sqlite_master WHERE type="table" AND name=?',(t,)).fetchone()}
     return {'institutions':rows(db,'SELECT category,COUNT(*) count FROM institutions GROUP BY category'),
-        'counts':{t:db.execute('SELECT COUNT(*) FROM '+t).fetchone()[0] for t in ('institutions','programs','program_versions','courses','requirement_groups','grading_policy_versions','grade_values','policy_versions','prerequisite_rules','transfer_equivalencies','course_offerings','inventory_snapshots','inventory_institutions','inventory_program_listings','inventory_awards','inventory_footnotes')},
+        'counts':{t:db.execute('SELECT COUNT(*) FROM '+t).fetchone()[0] for t in ('institutions','programs','program_versions','courses','requirement_groups','grading_policy_versions','grade_values','policy_versions','prerequisite_rules','transfer_equivalencies','course_offerings','inventory_snapshots','inventory_institutions','inventory_program_listings','inventory_awards','inventory_footnotes')} | extra,
         'sources':rows(db,'SELECT * FROM source_review_queue ORDER BY id')}
 
 def main():
@@ -68,6 +95,10 @@ def main():
     a=sp.add_parser('search-program'); a.add_argument('query',nargs='?',default=''); a.add_argument('--institution'); a.add_argument('--award',choices=list('ABMDPCEOT')); a.add_argument('--limit',type=int,default=100)
     a=sp.add_parser('institution'); a.add_argument('id')
     a=sp.add_parser('program'); a.add_argument('version_id')
+    a=sp.add_parser('search-registry');a.add_argument('query',nargs='?',default='');a.add_argument('--limit',type=int,default=100)
+    a=sp.add_parser('search-completions');a.add_argument('query',nargs='?',default='');a.add_argument('--institution');a.add_argument('--limit',type=int,default=100)
+    a=sp.add_parser('minimum-credits');a.add_argument('id');a.add_argument('query',nargs='?',default='');a.add_argument('--limit',type=int,default=200)
+    a=sp.add_parser('catalog-index');a.add_argument('id');a.add_argument('--kind',choices=['program_candidate','course_subject','policy','navigation']);a.add_argument('--limit',type=int,default=1000)
     sp.add_parser('status')
     a=sp.add_parser('stage-source');a.add_argument('source_id');a.add_argument('file',type=Path)
     sp.add_parser('export-json')
@@ -79,6 +110,10 @@ def main():
             elif args.command=='search-program':r=inventory_search(db,args.query,args.institution,args.award,args.limit)
             elif args.command=='institution':r=institution(db,args.id)
             elif args.command=='program':r=program(db,args.version_id)
+            elif args.command=='search-registry':r={'warning':'Source registry records may be dated, inactive, administrative, or location review candidates.','records':registry_search(db,args.query,args.limit)}
+            elif args.command=='search-completions':r={'warning':'Historical reported completions are not current program availability.','records':completion_search(db,args.query,args.institution,args.limit)}
+            elif args.command=='minimum-credits':r={'warning':'State minimum credits are not actual catalog-year degree plans.','records':min_credits(db,args.id,args.query,args.limit)}
+            elif args.command=='catalog-index':r={'warning':'Catalog index links are research targets, not verified requirements.','records':catalog_index(db,args.id,args.kind,args.limit)}
             elif args.command=='status':r=status(db)
             elif args.command=='stage-source':r=stage_snapshot(db,args.source_id,args.file,args.db)
             else:

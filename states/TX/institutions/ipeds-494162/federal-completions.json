@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "federal_completion_records": [
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"494162","institution_id":"ipeds-494162","cip_code":"51.3801","award_level":5,"major_number":1,"completion_count":79,"reporting_flag":"R"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-123","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"123","source_name":"Relay Graduate School of Education - San Antonio","address":"250 East Grayson Street, San Antonio, TX 78215","city":null,"state":"TX","zip":"78215","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-relay-graduate-school-of-education-san-antonio-8edd297946","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

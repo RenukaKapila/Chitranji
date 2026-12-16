@@ -2,10 +2,11 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"alamo-district-palo-alto-college","name":"Alamo District-Palo Alto College","state":"TX","category":"public_community","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"alamo-district-palo-alto-college","name":"Alamo District-Palo Alto College","state":"TX","category":"public_community","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://alamo.edu/pac/","federal_unitid":"246354"}
     ],
     "institution_aliases": [
-      {"institution_id":"alamo-district-palo-alto-college","alias":"Alamo Community College - Palo Alto College (ACCD)"}
+      {"institution_id":"alamo-district-palo-alto-college","alias":"Alamo Community College - Palo Alto College (ACCD)"},
+      {"institution_id":"alamo-district-palo-alto-college","alias":"Palo Alto College"}
     ],
     "coverage": [
       {"institution_id":"alamo-district-palo-alto-college","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

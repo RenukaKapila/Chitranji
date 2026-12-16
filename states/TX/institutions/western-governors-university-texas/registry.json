@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-222","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"222","source_name":"Western Governors University Texas","address":"12515-8 Research Boulevard, Suite 250, Austin, TX 78759","city":null,"state":"TX","zip":"78759","website":null,"registry_status":"texas_authorized_address","institution_id":"western-governors-university-texas","match_method":"exact_name_city","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-0333946","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0333946","source_name":"Western Governors University Texas","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"western-governors-university-texas","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":true}"}
+    ]
+  }
+}

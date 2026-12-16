@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-227757","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"227757","source_name":"Rice University","address":"6100 S Main St","city":"Houston","state":"TX","zip":"77005-1827","website":"https://www.rice.edu/","registry_status":"active_school","institution_id":"rice-university","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"2\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"9\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"2\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-127","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"127","source_name":"Rice University","address":"6100 Main St., Houston, TX 77005-1892","city":null,"state":"TX","zip":"77005","website":null,"registry_status":"texas_authorized_address","institution_id":"rice-university","match_method":"exact_name_city","source_fields_json":"{\"oversight_category\":\"exempt\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-0036045","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0036045","source_name":"Rice University","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"rice-university","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":false}"}
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"thecb-ppi-gracelyn-university-8b36237297","name":"Gracelyn University","state":"TX","category":"private_registry_other","roster_source_id":"thecb_ppi_202601","roster_report_year":2026,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "coverage": [
+      {"institution_id":"thecb-ppi-gracelyn-university-8b36237297","domain":"directory","state":"directory_verified","notes":"Dated registry identity; institution/campus distinctions may need review."},
+      {"institution_id":"thecb-ppi-gracelyn-university-8b36237297","domain":"programs","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-gracelyn-university-8b36237297","domain":"courses","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-gracelyn-university-8b36237297","domain":"grading","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-gracelyn-university-8b36237297","domain":"transfer","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-gracelyn-university-8b36237297","domain":"offerings","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."}
+    ]
+  }
+}

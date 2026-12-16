@@ -1,0 +1,11 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-408385","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"408385","source_name":"Southern Careers Institute-Pharr","address":"1500 N. Jackson Rd","city":"Pharr","state":"TX","zip":"78577","website":"https://scitexas.edu/","registry_status":"active_school","institution_id":"ipeds-408385","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"3\",\"ICLEVEL\":\"2\",\"INSTCAT\":\"4\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"6\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-151","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"151","source_name":"Southern Career Institute-Pharr","address":"1500 North Jackson Road, Pharr, TX 78577","city":null,"state":"TX","zip":"78577","website":null,"registry_status":"texas_authorized_address","institution_id":"ipeds-408385","match_method":"reviewed_alias","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-0008191","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0008191","source_name":"Southern Careers Institute - Pharr","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"ipeds-408385","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":false}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-4083856","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"4083856","source_name":"Southern Careers Institute-Pharr","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"ipeds-408385","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":true}"}
+    ]
+  }
+}

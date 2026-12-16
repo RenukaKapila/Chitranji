@@ -2,7 +2,10 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"southwestern-adventist-university","name":"Southwestern Adventist University","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"southwestern-adventist-university","name":"Southwestern Adventist University","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.swau.edu/","federal_unitid":"228468"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"southwestern-adventist-university","alias":"Southwestern Adventist University"}
     ],
     "coverage": [
       {"institution_id":"southwestern-adventist-university","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

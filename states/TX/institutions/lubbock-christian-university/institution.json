@@ -2,7 +2,10 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"lubbock-christian-university","name":"Lubbock Christian University","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"lubbock-christian-university","name":"Lubbock Christian University","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://lcu.edu/","federal_unitid":"226383"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"lubbock-christian-university","alias":"Lubbock Christian University"}
     ],
     "coverage": [
       {"institution_id":"lubbock-christian-university","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

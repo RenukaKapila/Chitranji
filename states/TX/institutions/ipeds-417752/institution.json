@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"ipeds-417752","name":"Messenger College","state":"TX","category":"private_nonprofit_other","roster_source_id":"ipeds_hd2025","roster_report_year":2025,"status":"directory_only","official_website":"https://www.messengercollege.edu/","federal_unitid":"417752"}
+    ],
+    "coverage": [
+      {"institution_id":"ipeds-417752","domain":"directory","state":"directory_verified","notes":"Dated registry identity; institution/campus distinctions may need review."},
+      {"institution_id":"ipeds-417752","domain":"programs","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-417752","domain":"courses","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-417752","domain":"grading","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-417752","domain":"transfer","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"ipeds-417752","domain":"offerings","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."}
+    ]
+  }
+}

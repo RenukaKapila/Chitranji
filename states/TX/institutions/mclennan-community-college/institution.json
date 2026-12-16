@@ -2,7 +2,7 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"mclennan-community-college","name":"McLennan Community College","state":"TX","category":"public_community","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"mclennan-community-college","name":"McLennan Community College","state":"TX","category":"public_community","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.mclennan.edu/","federal_unitid":"226578"}
     ],
     "coverage": [
       {"institution_id":"mclennan-community-college","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

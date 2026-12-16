@@ -2,7 +2,7 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"wiley-university","name":"Wiley University","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"wiley-university","name":"Wiley University","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://wileyc.edu/","federal_unitid":"229887"}
     ],
     "coverage": [
       {"institution_id":"wiley-university","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

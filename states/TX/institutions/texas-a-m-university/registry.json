@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-228723","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"228723","source_name":"Texas A&M University-College Station","address":"1246 TAMU","city":"College Station","state":"TX","zip":"77843-1246","website":"https://www.tamu.edu/","registry_status":"active_school","institution_id":"texas-a-m-university","match_method":"reviewed_alias","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"1\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"9\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"1\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-0036322","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0036322","source_name":"Texas A&M University","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"texas-a-m-university","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":false}"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"IndPriv","school_code":"114","source_name":"University of Dallas","institution_id":"university-of-dallas","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

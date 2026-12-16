@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-109","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"109","source_name":"Oral Roberts University","address":"201 Mount Gilead Road, Keller, TX","city":null,"state":"TX","zip":null,"website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-oral-roberts-university-621e05cab0","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"exempt\"}"}
+    ]
+  }
+}

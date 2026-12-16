@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CNOOS","school_code":"1037","source_name":"Park University - El Paso","institution_id":"thecb-ppi-park-university-el-paso-3a59a6cbdf","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

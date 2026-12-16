@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-501196","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"501196","source_name":"College of Health Care Professions-Garland","address":"630 West I-30","city":"Garland","state":"TX","zip":"75053-0000","website":"https://www.chcp.edu/","registry_status":"active_school","institution_id":"ipeds-501196","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"N\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"3\",\"ICLEVEL\":\"2\",\"INSTCAT\":\"4\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"6\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-182","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"182","source_name":"The College of Health Care Professions - Garland","address":"630 W. I-30, Garland, TX 75053","city":null,"state":"TX","zip":"75053","website":null,"registry_status":"texas_authorized_address","institution_id":"ipeds-501196","match_method":"exact_name_city","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": 1,
+  "tables": {
+    "federal_completion_records": [
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"11.0901","award_level":21,"major_number":1,"completion_count":12,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"11.0902","award_level":3,"major_number":1,"completion_count":10,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"11.0902","award_level":21,"major_number":1,"completion_count":10,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"15.0303","award_level":3,"major_number":1,"completion_count":42,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"15.0303","award_level":21,"major_number":1,"completion_count":86,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"30.0000","award_level":3,"major_number":1,"completion_count":149,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"41.0301","award_level":3,"major_number":1,"completion_count":17,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"41.0301","award_level":21,"major_number":1,"completion_count":34,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"43.0107","award_level":3,"major_number":1,"completion_count":2,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"43.0107","award_level":21,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"48.0508","award_level":2,"major_number":1,"completion_count":36,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"51.0806","award_level":3,"major_number":1,"completion_count":8,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"51.0904","award_level":2,"major_number":1,"completion_count":8,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"51.0904","award_level":3,"major_number":1,"completion_count":2,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"51.0904","award_level":21,"major_number":1,"completion_count":16,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"51.0908","award_level":3,"major_number":1,"completion_count":7,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"51.3801","award_level":3,"major_number":1,"completion_count":93,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"51.3901","award_level":2,"major_number":1,"completion_count":54,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"52.0201","award_level":3,"major_number":1,"completion_count":13,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229540","institution_id":"victoria-college","cip_code":"52.0201","award_level":21,"major_number":1,"completion_count":18,"reporting_flag":"R"}
+    ]
+  }
+}

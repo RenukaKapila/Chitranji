@@ -2,7 +2,10 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"state-amberton-university","name":"Amberton University","state":"TX","category":"private_independent","roster_source_id":"thecb_program_search","roster_report_year":2026,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"state-amberton-university","name":"Amberton University","state":"TX","category":"private_independent","roster_source_id":"thecb_program_search","roster_report_year":2026,"status":"directory_only","official_website":"https://www.amberton.edu/","federal_unitid":"222628"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"state-amberton-university","alias":"Amberton University"}
     ],
     "coverage": [
       {"institution_id":"state-amberton-university","domain":"directory","state":"directory_verified","notes":"Official program-search source identity; course-level degree requirements not verified."},

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"891","source_name":"Interactive College of Technology - Houston Greenspoint (North)","institution_id":"ipeds-443696","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

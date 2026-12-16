@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-392257","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"392257","source_name":"The College of Health Care Professions-Northwest","address":"12230 Northwest Freeway","city":"Houston","state":"TX","zip":"77092","website":"https://www.chcp.edu/","registry_status":"active_school","institution_id":"ipeds-392257","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"5\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"3\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"3\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-184","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"184","source_name":"The College of Health Care Professions - Houston Northwest","address":"12230 Northwest Freeway, Houston, TX 77092","city":null,"state":"TX","zip":"77092","website":null,"registry_status":"texas_authorized_address","institution_id":"ipeds-392257","match_method":"reviewed_alias","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-3922576","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"3922576","source_name":"The College of Health Care Professions - Houston Northwest","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"ipeds-392257","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":true}"}
+    ]
+  }
+}

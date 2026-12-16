@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-223427","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"223427","source_name":"Blinn College District","address":"902 College Ave","city":"Brenham","state":"TX","zip":"77833-4098","website":"https://www.blinn.edu/","registry_status":"active_school","institution_id":"blinn-college-district","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"1\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"3\",\"ICLEVEL\":\"2\",\"INSTCAT\":\"4\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"4\"}"}
+    ]
+  }
+}

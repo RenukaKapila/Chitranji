@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"thecb-ppi-franklin-pierce-university-texas-hybrid-84eeb43c0b","name":"Franklin Pierce University-Texas Hybrid","state":"TX","category":"private_registry_other","roster_source_id":"thecb_ppi_202601","roster_report_year":2026,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "coverage": [
+      {"institution_id":"thecb-ppi-franklin-pierce-university-texas-hybrid-84eeb43c0b","domain":"directory","state":"directory_verified","notes":"Dated registry identity; institution/campus distinctions may need review."},
+      {"institution_id":"thecb-ppi-franklin-pierce-university-texas-hybrid-84eeb43c0b","domain":"programs","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-franklin-pierce-university-texas-hybrid-84eeb43c0b","domain":"courses","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-franklin-pierce-university-texas-hybrid-84eeb43c0b","domain":"grading","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-franklin-pierce-university-texas-hybrid-84eeb43c0b","domain":"transfer","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-franklin-pierce-university-texas-hybrid-84eeb43c0b","domain":"offerings","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."}
+    ]
+  }
+}

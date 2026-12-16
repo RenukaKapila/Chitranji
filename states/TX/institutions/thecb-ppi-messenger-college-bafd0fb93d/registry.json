@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-99","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"99","source_name":"Messenger College","address":"400 S. Industrial Blvd., Suite 300, Euless, TX 76040","city":null,"state":"TX","zip":"76040","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-messenger-college-bafd0fb93d","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

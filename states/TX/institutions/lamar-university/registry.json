@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-226091","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"226091","source_name":"Lamar University","address":"4400 MLK Blvd","city":"Beaumont","state":"TX","zip":"77705","website":"https://www.lamar.edu/","registry_status":"active_school","institution_id":"lamar-university","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"1\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"9\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"1\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-0035812","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0035812","source_name":"Lamar University","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"lamar-university","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":false}"}
+    ]
+  }
+}

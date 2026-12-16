@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-11","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"11","source_name":"Anderson University","address":"17250 Dallas Pkwy, Dallas, TX 75248","city":null,"state":"TX","zip":"75248","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-anderson-university-547c0396b9","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

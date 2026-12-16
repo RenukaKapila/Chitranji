@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-56","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"56","source_name":"DeVry University – San Antonio Campus","address":"814 Arion Parkway, Suite 120, San Antonio, TX 78216","city":null,"state":"TX","zip":"78216","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-devry-university-san-antonio-campus-c63d509ad6","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"angelo-state-university","name":"Angelo State University","state":"TX","category":"public_university","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"angelo-state-university","name":"Angelo State University","state":"TX","category":"public_university","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.angelo.edu/","federal_unitid":"222831"}
     ],
     "coverage": [
       {"institution_id":"angelo-state-university","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

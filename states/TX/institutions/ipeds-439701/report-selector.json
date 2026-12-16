@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CNOOS","school_code":"1081","source_name":"The King's University","institution_id":"ipeds-439701","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

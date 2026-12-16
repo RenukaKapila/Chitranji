@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-194","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"194","source_name":"UATX","address":"520 Congress Ave, Suite 300, Austin, TX 78701","city":null,"state":"TX","zip":"78701","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-uatx-09e36af3b9","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authority\"}"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CommColl","school_code":"94","source_name":"Temple College","institution_id":"temple-college","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

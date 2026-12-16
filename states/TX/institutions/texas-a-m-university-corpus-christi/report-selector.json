@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"PubUniv","school_code":"159","source_name":"Texas A&M University-Corpus Christi","institution_id":"texas-a-m-university-corpus-christi","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

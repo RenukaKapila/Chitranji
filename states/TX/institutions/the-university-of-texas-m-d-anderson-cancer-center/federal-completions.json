@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "tables": {
+    "federal_completion_records": [
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"416801","institution_id":"the-university-of-texas-m-d-anderson-cancer-center","cip_code":"51.0907","award_level":5,"major_number":1,"completion_count":42,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"416801","institution_id":"the-university-of-texas-m-d-anderson-cancer-center","cip_code":"51.0910","award_level":5,"major_number":1,"completion_count":13,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"416801","institution_id":"the-university-of-texas-m-d-anderson-cancer-center","cip_code":"51.0911","award_level":5,"major_number":1,"completion_count":11,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"416801","institution_id":"the-university-of-texas-m-d-anderson-cancer-center","cip_code":"51.0911","award_level":7,"major_number":1,"completion_count":8,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"416801","institution_id":"the-university-of-texas-m-d-anderson-cancer-center","cip_code":"51.1002","award_level":5,"major_number":1,"completion_count":5,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"416801","institution_id":"the-university-of-texas-m-d-anderson-cancer-center","cip_code":"51.1005","award_level":5,"major_number":1,"completion_count":15,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"416801","institution_id":"the-university-of-texas-m-d-anderson-cancer-center","cip_code":"51.1007","award_level":5,"major_number":1,"completion_count":12,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"416801","institution_id":"the-university-of-texas-m-d-anderson-cancer-center","cip_code":"51.1010","award_level":5,"major_number":1,"completion_count":24,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"416801","institution_id":"the-university-of-texas-m-d-anderson-cancer-center","cip_code":"51.1010","award_level":7,"major_number":1,"completion_count":8,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"416801","institution_id":"the-university-of-texas-m-d-anderson-cancer-center","cip_code":"51.1504","award_level":5,"major_number":1,"completion_count":11,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"416801","institution_id":"the-university-of-texas-m-d-anderson-cancer-center","cip_code":"51.2205","award_level":5,"major_number":1,"completion_count":15,"reporting_flag":"R"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-34","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"34","source_name":"Chamberlain University – San Antonio","address":"One 51 Office Centre, 9810 Highway 151m San Antonio, TX 78251","city":null,"state":"TX","zip":"78251","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-chamberlain-university-san-antonio-91ff682801","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

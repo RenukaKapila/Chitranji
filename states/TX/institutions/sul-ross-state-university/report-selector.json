@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"PubUniv","school_code":"92","source_name":"Sul Ross State University","institution_id":"sul-ross-state-university","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

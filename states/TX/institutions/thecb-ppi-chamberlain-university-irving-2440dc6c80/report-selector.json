@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"998","source_name":"Chamberlain University - Irving","institution_id":"thecb-ppi-chamberlain-university-irving-2440dc6c80","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

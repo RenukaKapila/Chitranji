@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-211","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"211","source_name":"University of the Cumberlands","address":"5001 North MacArthur Blvd, Irving, TX 75038","city":null,"state":"TX","zip":"75038","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-university-of-the-cumberlands-f27b1aad2d","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

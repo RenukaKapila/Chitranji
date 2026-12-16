@@ -2,7 +2,10 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"hardin-simmons-university","name":"Hardin-Simmons University","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"hardin-simmons-university","name":"Hardin-Simmons University","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.hsutx.edu/","federal_unitid":"225247"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"hardin-simmons-university","alias":"Hardin-Simmons University"}
     ],
     "coverage": [
       {"institution_id":"hardin-simmons-university","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

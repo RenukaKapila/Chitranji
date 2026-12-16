@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"IndPriv","school_code":"122","source_name":"Wayland Baptist University","institution_id":"wayland-baptist-university","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

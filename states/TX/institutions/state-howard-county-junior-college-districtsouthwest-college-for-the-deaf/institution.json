@@ -2,10 +2,11 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"state-howard-county-junior-college-districtsouthwest-college-for-the-deaf","name":"Howard County Junior College District–SouthWest College for the Deaf","state":"TX","category":"public_community","roster_source_id":"thecb_program_search","roster_report_year":2026,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"state-howard-county-junior-college-districtsouthwest-college-for-the-deaf","name":"Howard County Junior College District–SouthWest College for the Deaf","state":"TX","category":"public_community","roster_source_id":"thecb_program_search","roster_report_year":2026,"status":"directory_only","official_website":"https://howardcollege.edu/swcd/","federal_unitid":"382911"}
     ],
     "institution_aliases": [
-      {"institution_id":"state-howard-county-junior-college-districtsouthwest-college-for-the-deaf","alias":"Howard County Junior College District–SouthWest College for the Deaf (HCJCD)"}
+      {"institution_id":"state-howard-county-junior-college-districtsouthwest-college-for-the-deaf","alias":"Howard County Junior College District–SouthWest College for the Deaf (HCJCD)"},
+      {"institution_id":"state-howard-county-junior-college-districtsouthwest-college-for-the-deaf","alias":"Southwest College for the Deaf"}
     ],
     "coverage": [
       {"institution_id":"state-howard-county-junior-college-districtsouthwest-college-for-the-deaf","domain":"directory","state":"directory_verified","notes":"Official program-search source identity; course-level degree requirements not verified."},

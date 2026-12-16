@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-204","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"204","source_name":"University of Maryland – Global Campus-Killeen","address":"2710 S. Clear Creek, Killeen, TX 76549","city":null,"state":"TX","zip":"76549","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-university-of-maryland-global-campus-killeen-34fed0d696","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

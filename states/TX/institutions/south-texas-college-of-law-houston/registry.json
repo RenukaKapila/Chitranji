@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-228194","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"228194","source_name":"South Texas College of Law Houston","address":"1303 San Jacinto Street","city":"Houston","state":"TX","zip":"77002-7006","website":"https://www.stcl.edu/","registry_status":"active_school","institution_id":"south-texas-college-of-law-houston","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"2\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"9\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"1\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"2\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-141","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"141","source_name":"South Texas College of Law Houston","address":"1303 San Jacinto Street, Houston, Texas 77002","city":null,"state":"TX","zip":"77002","website":null,"registry_status":"texas_authorized_address","institution_id":"south-texas-college-of-law-houston","match_method":"exact_name_city","source_fields_json":"{\"oversight_category\":\"exempt\"}"}
+    ]
+  }
+}

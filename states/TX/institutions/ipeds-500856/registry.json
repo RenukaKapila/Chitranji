@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-500856","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"500856","source_name":"Salon Professional Academy, (The)","address":"601 State Highway 110 North","city":"Whitehouse","state":"TX","zip":"75791-3037","website":"https://www.tspawhitehouse.com/","registry_status":"active_school","institution_id":"ipeds-500856","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"N\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"2\",\"HLOFFER\":\"2\",\"ICLEVEL\":\"3\",\"INSTCAT\":\"6\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"9\"}"}
+    ]
+  }
+}

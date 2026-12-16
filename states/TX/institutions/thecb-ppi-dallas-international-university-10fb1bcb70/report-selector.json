@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CNOOS","school_code":"831","source_name":"Dallas International University","institution_id":"thecb-ppi-dallas-international-university-10fb1bcb70","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

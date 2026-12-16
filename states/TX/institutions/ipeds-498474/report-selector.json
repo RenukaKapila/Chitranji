@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"2287","source_name":"Galen College of Nursing - Houston","institution_id":"ipeds-498474","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

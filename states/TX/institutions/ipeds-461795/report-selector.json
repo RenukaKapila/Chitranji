@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CNOOS","school_code":"625","source_name":"North American University - Houston","institution_id":"ipeds-461795","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

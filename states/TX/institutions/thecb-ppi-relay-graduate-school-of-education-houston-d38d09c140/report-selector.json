@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CNOOS","school_code":"2163","source_name":"Relay Graduate School of Education - Houston","institution_id":"thecb-ppi-relay-graduate-school-of-education-houston-d38d09c140","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-247834","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"247834","source_name":"Collin County Community College District","address":"3452 Spur 399","city":"McKinney","state":"TX","zip":"75069","website":"https://www.collin.edu/","registry_status":"active_school","institution_id":"collin-county-community-college-district","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"1\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"5\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"3\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"1\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-0236141","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0236141","source_name":"Collin County Community College District","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"collin-county-community-college-district","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":false}"}
+    ]
+  }
+}

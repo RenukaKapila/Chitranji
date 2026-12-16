@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "federal_completion_records": [
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225876","institution_id":"jacksonville-college","cip_code":"24.0199","award_level":3,"major_number":1,"completion_count":35,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"225876","institution_id":"jacksonville-college","cip_code":"24.0199","award_level":4,"major_number":1,"completion_count":0,"reporting_flag":"R"}
+    ]
+  }
+}

@@ -2,7 +2,10 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"mcmurry-university","name":"McMurry University","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"mcmurry-university","name":"McMurry University","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://mcm.edu/","federal_unitid":"226587"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"mcmurry-university","alias":"McMurry University"}
     ],
     "coverage": [
       {"institution_id":"mcmurry-university","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

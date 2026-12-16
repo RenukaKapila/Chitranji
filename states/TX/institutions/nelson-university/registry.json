@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-228325","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"228325","source_name":"Nelson University","address":"1200 Sycamore","city":"Waxahachie","state":"TX","zip":"75165","website":"https://www.nelson.edu/","registry_status":"active_school","institution_id":"nelson-university","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"2\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"9\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"2\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-105","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"105","source_name":"Nelson University","address":"1200 Sycamore St., Waxahachie, TX 75165","city":null,"state":"TX","zip":"75165","website":null,"registry_status":"texas_authorized_address","institution_id":"nelson-university","match_method":"exact_name_city","source_fields_json":"{\"oversight_category\":\"exempt\"}"}
+    ]
+  }
+}

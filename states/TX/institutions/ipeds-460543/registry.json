@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-460543","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"460543","source_name":"Universal Technical Institute-Dallas Fort Worth","address":"5151 Regent Blvd.","city":"Irving","state":"TX","zip":"75063","website":"https://www.uti.edu/","registry_status":"active_school","institution_id":"ipeds-460543","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"4\",\"ICLEVEL\":\"2\",\"INSTCAT\":\"4\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"6\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-199","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"199","source_name":"Universal Technical Institute of Northern Texas","address":"5151 Regent Boulevard, Irving, TX 75063","city":null,"state":"TX","zip":"75063","website":null,"registry_status":"texas_authorized_address","institution_id":"ipeds-460543","match_method":"reviewed_alias","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-4605436","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"4605436","source_name":"Universal Technical Institute of Northern Texas","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"ipeds-460543","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":true}"}
+    ]
+  }
+}

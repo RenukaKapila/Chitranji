@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-497037","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"497037","source_name":"Abilene Christian University-Undergraduate Online","address":"16633 Dallas Parkway, Suite 800","city":"Addison","state":"TX","zip":"75001","website":"https://www.acu.edu/academics/online/undergraduate","registry_status":"active_school","institution_id":"ipeds-497037","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"2\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"5\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"2\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"2\"}"}
+    ]
+  }
+}

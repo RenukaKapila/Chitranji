@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-38","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"38","source_name":"Compu-Med Vocational Careers","address":"8131 Lyndon B. Johnson Fwy, Ste 28, Dallas, TX 75251","city":null,"state":"TX","zip":"75251","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-compu-med-vocational-careers-8313746265","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

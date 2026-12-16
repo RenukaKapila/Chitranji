@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"PubUniv","school_code":"70","source_name":"The University of Texas Rio Grande Valley","institution_id":"the-university-of-texas-rio-grande-valley","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

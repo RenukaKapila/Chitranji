@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"2347","source_name":"American Career College","institution_id":"thecb-ppi-american-career-college-073bb170fb","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

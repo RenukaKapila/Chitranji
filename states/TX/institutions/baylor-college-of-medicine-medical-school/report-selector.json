@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"HRI","school_code":"4","source_name":"Baylor College of Medicine","institution_id":"baylor-college-of-medicine-medical-school","match_status":"exact_name_or_alias"},
+      {"source_observation_id":21,"sector_code":"IndPriv","school_code":"4","source_name":"Baylor College of Medicine","institution_id":"baylor-college-of-medicine-medical-school","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

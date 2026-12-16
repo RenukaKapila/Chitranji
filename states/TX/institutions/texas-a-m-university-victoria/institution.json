@@ -2,7 +2,7 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"texas-a-m-university-victoria","name":"Texas A&M University-Victoria","state":"TX","category":"public_university","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"texas-a-m-university-victoria","name":"Texas A&M University-Victoria","state":"TX","category":"public_university","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.tamuv.edu/","federal_unitid":"225502"}
     ],
     "institution_aliases": [
       {"institution_id":"texas-a-m-university-victoria","alias":"University of Houston-Victoria"}

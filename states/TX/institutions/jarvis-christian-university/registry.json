@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-225885","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"225885","source_name":"Jarvis Christian University","address":"PR 7631, Hwy 80 E","city":"Hawkins","state":"TX","zip":"75765-1470","website":"https://www.jarvis.edu/","registry_status":"active_school","institution_id":"jarvis-christian-university","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"2\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"7\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"2\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-87","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"87","source_name":"Jarvis Christian University","address":"Private Road 7631 Hwy 80 E, Hawkins, TX 75765","city":null,"state":"TX","zip":"75765","website":null,"registry_status":"texas_authorized_address","institution_id":"jarvis-christian-university","match_method":"exact_name_city","source_fields_json":"{\"oversight_category\":\"exempt\"}"}
+    ]
+  }
+}

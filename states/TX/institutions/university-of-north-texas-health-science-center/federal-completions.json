@@ -1,0 +1,39 @@
+{
+  "format_version": 1,
+  "tables": {
+    "federal_completion_records": [
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"26.0102","award_level":5,"major_number":1,"completion_count":28,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"26.0102","award_level":6,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"26.0102","award_level":7,"major_number":1,"completion_count":240,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"26.0102","award_level":17,"major_number":1,"completion_count":11,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"26.1102","award_level":7,"major_number":1,"completion_count":5,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"26.1309","award_level":7,"major_number":1,"completion_count":16,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"26.1309","award_level":17,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.0001","award_level":7,"major_number":1,"completion_count":18,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.0701","award_level":6,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.0701","award_level":7,"major_number":1,"completion_count":24,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.0912","award_level":7,"major_number":1,"completion_count":71,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.0914","award_level":6,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.1202","award_level":18,"major_number":1,"completion_count":222,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.1504","award_level":7,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.2001","award_level":18,"major_number":1,"completion_count":84,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.2003","award_level":6,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.2007","award_level":6,"major_number":1,"completion_count":1,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.2007","award_level":7,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.2010","award_level":6,"major_number":1,"completion_count":3,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.2010","award_level":7,"major_number":1,"completion_count":9,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.2201","award_level":6,"major_number":1,"completion_count":1,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.2201","award_level":7,"major_number":1,"completion_count":40,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.2201","award_level":17,"major_number":1,"completion_count":3,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.2201","award_level":18,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.2202","award_level":7,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.2308","award_level":18,"major_number":1,"completion_count":38,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.3102","award_level":7,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.3202","award_level":6,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.3801","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.3810","award_level":7,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.3818","award_level":6,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228909","institution_id":"university-of-north-texas-health-science-center","cip_code":"51.3818","award_level":7,"major_number":1,"completion_count":0,"reporting_flag":"R"}
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"IndPriv","school_code":"73","source_name":"Paul Quinn College","institution_id":"paul-quinn-college","match_status":"exact_name_or_alias"},
+      {"source_observation_id":21,"sector_code":"CNOOS","school_code":"930","source_name":"Paul Quinn College - Dallas","institution_id":"paul-quinn-college","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

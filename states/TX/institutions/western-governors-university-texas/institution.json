@@ -4,6 +4,9 @@
     "institutions": [
       {"id":"western-governors-university-texas","name":"Western Governors University - Texas","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
     ],
+    "institution_aliases": [
+      {"institution_id":"western-governors-university-texas","alias":"Western Governors University Texas"}
+    ],
     "coverage": [
       {"institution_id":"western-governors-university-texas","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
       {"institution_id":"western-governors-university-texas","domain":"programs","state":"not_loaded","notes":"No automated conclusions; manually verify."},

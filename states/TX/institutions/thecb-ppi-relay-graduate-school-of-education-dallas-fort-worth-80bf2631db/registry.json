@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-121","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"121","source_name":"Relay Graduate School of Education - Dallas/Fort Worth","address":"1825 Market Center Blvd., #500, Dallas, TX 75207","city":null,"state":"TX","zip":"75207","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-relay-graduate-school-of-education-dallas-fort-worth-80bf2631db","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

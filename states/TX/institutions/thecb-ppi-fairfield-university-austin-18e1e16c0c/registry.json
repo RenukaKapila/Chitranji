@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-60","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"60","source_name":"Fairfield University-Austin","address":"7951 Shoal Creek Blvd, Austin, TX","city":null,"state":"TX","zip":null,"website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-fairfield-university-austin-18e1e16c0c","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

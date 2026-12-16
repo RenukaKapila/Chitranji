@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-72","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"72","source_name":"Gracelyn University","address":"6060 N. Central Expressway, Suite 500, Dallas, TX 75206","city":null,"state":"TX","zip":"75206","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-gracelyn-university-8b36237297","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

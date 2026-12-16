@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-366261","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"366261","source_name":"Commonwealth Institute of Funeral Service","address":"415 Barren Springs Dr","city":"Houston","state":"TX","zip":"77090-5918","website":"https://www.commonwealth.edu/","registry_status":"active_school","institution_id":"ipeds-366261","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"2\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"3\",\"ICLEVEL\":\"2\",\"INSTCAT\":\"4\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"5\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-37","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"37","source_name":"Commonwealth Institute of Funeral Service - Houston","address":"415 Barren Springs Drive, Houston, TX 77090","city":null,"state":"TX","zip":"77090","website":null,"registry_status":"texas_authorized_address","institution_id":"ipeds-366261","match_method":"exact_name_city","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-0035566","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0035566","source_name":"Commonwealth Institute of Funeral Service - Houston","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"ipeds-366261","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":true}"}
+    ]
+  }
+}

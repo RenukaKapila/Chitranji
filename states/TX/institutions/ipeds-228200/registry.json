@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-228200","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"228200","source_name":"South Texas Vocational Technical Institute-Weslaco","address":"1600 North Westgate Drive, Suite 400","city":"Weslaco","state":"TX","zip":"78599","website":"https://www.stvt.edu/","registry_status":"active_school","institution_id":"ipeds-228200","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"2\",\"HLOFFER\":\"2\",\"ICLEVEL\":\"3\",\"INSTCAT\":\"6\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"9\"}"}
+    ]
+  }
+}

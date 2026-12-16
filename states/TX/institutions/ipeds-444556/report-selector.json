@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"1008","source_name":"Auguste Escoffier School of Culinary Arts - Austin","institution_id":"ipeds-444556","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

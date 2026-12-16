@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-223472","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"223472","source_name":"Vet Tech Institute of Houston","address":"4669 Southwest Fwy Ste 100","city":"Houston","state":"TX","zip":"77027","website":"https://www.vettechinstitute.edu/","registry_status":"active_school","institution_id":"ipeds-223472","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"3\",\"ICLEVEL\":\"2\",\"INSTCAT\":\"4\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"6\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-213","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"213","source_name":"Vet Tech Institute of Houston","address":"4669 Southwest Freeway, Suite 100, Houston, TX 77027","city":null,"state":"TX","zip":"77027","website":null,"registry_status":"texas_authorized_address","institution_id":"ipeds-223472","match_method":"exact_name_city","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-2234726","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"2234726","source_name":"Vet Tech Institute of Houston","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"ipeds-223472","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":true}"}
+    ]
+  }
+}

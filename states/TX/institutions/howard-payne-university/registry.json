@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-225548","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"225548","source_name":"Howard Payne University","address":"1000 Fisk St.","city":"Brownwood","state":"TX","zip":"76801-2794","website":"https://www.hputx.edu/","registry_status":"active_school","institution_id":"howard-payne-university","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"2\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"7\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"2\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-80","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"80","source_name":"Howard Payne University","address":"1000 Fisk Street, Brownwood, TX 76801","city":null,"state":"TX","zip":"76801","website":null,"registry_status":"texas_authorized_address","institution_id":"howard-payne-university","match_method":"exact_name_city","source_fields_json":"{\"oversight_category\":\"exempt\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-0035755","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0035755","source_name":"Howard Payne University","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"howard-payne-university","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":false}"}
+    ]
+  }
+}

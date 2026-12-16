@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"2215","source_name":"Chamberlain University - San Antonio","institution_id":"thecb-ppi-chamberlain-university-san-antonio-91ff682801","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

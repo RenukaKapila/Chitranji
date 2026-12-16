@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "tables": {
+    "federal_completion_records": [
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"460181","institution_id":"ipeds-460181","cip_code":"51.0601","award_level":21,"major_number":1,"completion_count":60,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"460181","institution_id":"ipeds-460181","cip_code":"51.0602","award_level":3,"major_number":1,"completion_count":78,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"460181","institution_id":"ipeds-460181","cip_code":"51.0801","award_level":21,"major_number":1,"completion_count":194,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"460181","institution_id":"ipeds-460181","cip_code":"51.0806","award_level":3,"major_number":1,"completion_count":11,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"460181","institution_id":"ipeds-460181","cip_code":"51.0901","award_level":3,"major_number":1,"completion_count":15,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"460181","institution_id":"ipeds-460181","cip_code":"51.0908","award_level":3,"major_number":1,"completion_count":14,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"460181","institution_id":"ipeds-460181","cip_code":"51.0909","award_level":3,"major_number":1,"completion_count":32,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"460181","institution_id":"ipeds-460181","cip_code":"51.0910","award_level":3,"major_number":1,"completion_count":23,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"460181","institution_id":"ipeds-460181","cip_code":"51.1009","award_level":20,"major_number":1,"completion_count":18,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"460181","institution_id":"ipeds-460181","cip_code":"51.1012","award_level":20,"major_number":1,"completion_count":2,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"460181","institution_id":"ipeds-460181","cip_code":"51.3901","award_level":2,"major_number":1,"completion_count":65,"reporting_flag":"R"}
+    ]
+  }
+}

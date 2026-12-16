@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-443696","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"443696","source_name":"Interactive College of Technology","address":"16801 Greenspoint Park Drive Suite 150","city":"Houston","state":"TX","zip":"77060-2303","website":"https://www.ict.edu/campuses/tx/north-houston/","registry_status":"active_school","institution_id":"ipeds-443696","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"3\",\"ICLEVEL\":\"2\",\"INSTCAT\":\"4\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"6\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-84","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"84","source_name":"Interactive College of Technology - Houston Greenspoint (North)","address":"16801 Greenspoint Park Drive, Suite 150, Houston, TX 77060","city":null,"state":"TX","zip":"77060","website":null,"registry_status":"texas_authorized_address","institution_id":"ipeds-443696","match_method":"reviewed_alias","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

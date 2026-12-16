@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CNOOS","school_code":"2171","source_name":"MediSend College of Biomedical Engineering Technology","institution_id":"thecb-ppi-medisend-college-of-biomedical-engineering-technology-499e8bffa2","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

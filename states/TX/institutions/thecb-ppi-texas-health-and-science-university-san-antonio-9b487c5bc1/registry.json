@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-171","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"171","source_name":"Texas Health and Science University - San Antonio","address":"9240 Guilbeau Road, San Antonio, TX 78250","city":null,"state":"TX","zip":"78250","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-texas-health-and-science-university-san-antonio-9b487c5bc1","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"provisional_authorization\"}"}
+    ]
+  }
+}

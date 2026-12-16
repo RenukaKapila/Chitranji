@@ -2,10 +2,11 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"alamo-district-san-antonio-college","name":"Alamo District-San Antonio College","state":"TX","category":"public_community","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"alamo-district-san-antonio-college","name":"Alamo District-San Antonio College","state":"TX","category":"public_community","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.alamo.edu/sac","federal_unitid":"227924"}
     ],
     "institution_aliases": [
-      {"institution_id":"alamo-district-san-antonio-college","alias":"Alamo Community College - San Antonio College (ACCD)"}
+      {"institution_id":"alamo-district-san-antonio-college","alias":"Alamo Community College - San Antonio College (ACCD)"},
+      {"institution_id":"alamo-district-san-antonio-college","alias":"San Antonio College"}
     ],
     "coverage": [
       {"institution_id":"alamo-district-san-antonio-college","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

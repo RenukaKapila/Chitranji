@@ -1,0 +1,20 @@
+{
+  "format_version": 1,
+  "tables": {
+    "federal_completion_records": [
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"475608","institution_id":"criswell-college","cip_code":"13.1202","award_level":5,"major_number":1,"completion_count":3,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"475608","institution_id":"criswell-college","cip_code":"24.0102","award_level":3,"major_number":1,"completion_count":2,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"475608","institution_id":"criswell-college","cip_code":"30.5101","award_level":5,"major_number":1,"completion_count":5,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"475608","institution_id":"criswell-college","cip_code":"38.0203","award_level":7,"major_number":1,"completion_count":1,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"475608","institution_id":"criswell-college","cip_code":"39.0201","award_level":5,"major_number":1,"completion_count":4,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"475608","institution_id":"criswell-college","cip_code":"39.0302","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"475608","institution_id":"criswell-college","cip_code":"39.0601","award_level":5,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"475608","institution_id":"criswell-college","cip_code":"39.0601","award_level":7,"major_number":1,"completion_count":3,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"475608","institution_id":"criswell-college","cip_code":"39.0602","award_level":7,"major_number":1,"completion_count":1,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"475608","institution_id":"criswell-college","cip_code":"39.0699","award_level":5,"major_number":1,"completion_count":1,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"475608","institution_id":"criswell-college","cip_code":"39.0699","award_level":7,"major_number":1,"completion_count":8,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"475608","institution_id":"criswell-college","cip_code":"42.0101","award_level":5,"major_number":1,"completion_count":6,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"475608","institution_id":"criswell-college","cip_code":"51.1506","award_level":7,"major_number":1,"completion_count":2,"reporting_flag":"R"}
+    ]
+  }
+}

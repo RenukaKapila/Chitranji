@@ -14,7 +14,7 @@ CREATE TABLE source_observations (
 );
 CREATE TABLE institutions (
  id TEXT PRIMARY KEY, name TEXT NOT NULL, state TEXT NOT NULL DEFAULT 'TX' CHECK(state='TX'),
- category TEXT NOT NULL CHECK(category IN ('public_university','private_independent','public_community','private_junior','public_health','private_health','public_state','public_technical')),
+ category TEXT NOT NULL CHECK(category IN ('public_university','private_independent','public_community','private_junior','public_health','private_health','public_state','public_technical','public_college_other','private_for_profit','private_nonprofit_other','private_career','private_registry_other')),
  roster_source_id TEXT NOT NULL REFERENCES sources(id), roster_report_year INTEGER NOT NULL,
  status TEXT NOT NULL CHECK(status IN ('directory_only','starter_catalog')),
  official_website TEXT, federal_unitid TEXT UNIQUE

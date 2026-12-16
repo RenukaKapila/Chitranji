@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-499705","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"499705","source_name":"Tulsa Welding School-Dallas Campus","address":"700 E Airport Freeway","city":"Irving","state":"TX","zip":"75602-4805","website":"https://www.tws.edu/","registry_status":"active_school","institution_id":"ipeds-499705","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"2\",\"HLOFFER\":\"1\",\"ICLEVEL\":\"3\",\"INSTCAT\":\"6\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"9\"}"}
+    ]
+  }
+}

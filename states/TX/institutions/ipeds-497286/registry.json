@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-497286","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"497286","source_name":"Universal Technical Institute-West Texas","address":"301 West Howard Lane","city":"Austin","state":"TX","zip":"78753-9742","website":"https://www.uti.edu/","registry_status":"active_school","institution_id":"ipeds-497286","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"3\",\"ICLEVEL\":\"2\",\"INSTCAT\":\"4\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"6\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-200","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"200","source_name":"Universal Technical Institute West Texas","address":"301 W. Howard Lane, Austin, TX 78753","city":null,"state":"TX","zip":"78753","website":null,"registry_status":"texas_authorized_address","institution_id":"ipeds-497286","match_method":"exact_name_city","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-4972866","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"4972866","source_name":"Universal Technical Institute-West Texas","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"ipeds-497286","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":true}"}
+    ]
+  }
+}

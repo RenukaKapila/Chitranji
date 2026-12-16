@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-163","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"163","source_name":"Strayer University - DFW","address":"1900 Ballpark Way Suite 110, Arlington, TX 76006","city":null,"state":"TX","zip":"76006","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-strayer-university-dfw-231adb8fae","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

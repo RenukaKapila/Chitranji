@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-219","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"219","source_name":"Westcliff University","address":"3303 Lee Parkway, Dallas, TX 75219","city":null,"state":"TX","zip":"75219","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-westcliff-university-8f7df279b7","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

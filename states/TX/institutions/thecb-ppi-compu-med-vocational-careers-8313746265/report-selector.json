@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"2340","source_name":"Compu-Med Vocational Careers","institution_id":"thecb-ppi-compu-med-vocational-careers-8313746265","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"twc-sti-2026-12-b1e5f856d348-0007171","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0007171","source_name":"Lone Star College - Cy-Fair","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"state-lone-star-college-cy-fair","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":false}"}
+    ]
+  }
+}

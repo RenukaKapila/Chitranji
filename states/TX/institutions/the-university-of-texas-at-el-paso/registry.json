@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-228796","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"228796","source_name":"The University of Texas at El Paso","address":"500 W. University Ave","city":"El Paso","state":"TX","zip":"79968-0691","website":"https://www.utep.edu/","registry_status":"active_school","institution_id":"the-university-of-texas-at-el-paso","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"1\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"9\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"1\"}"}
+    ]
+  }
+}

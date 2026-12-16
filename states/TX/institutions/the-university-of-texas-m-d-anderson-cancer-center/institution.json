@@ -2,7 +2,10 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"the-university-of-texas-m-d-anderson-cancer-center","name":"The University of Texas M.D. Anderson Cancer Center","state":"TX","category":"public_health","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"the-university-of-texas-m-d-anderson-cancer-center","name":"The University of Texas M.D. Anderson Cancer Center","state":"TX","category":"public_health","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.mdanderson.org/","federal_unitid":"416801"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"the-university-of-texas-m-d-anderson-cancer-center","alias":"The University of Texas MD Anderson Cancer Center"}
     ],
     "coverage": [
       {"institution_id":"the-university-of-texas-m-d-anderson-cancer-center","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

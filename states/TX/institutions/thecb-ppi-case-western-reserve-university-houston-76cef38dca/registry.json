@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-28","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"28","source_name":"Case Western Reserve University-Houston","address":"4203 Montrose Blvd., Houston, Texas 77006","city":null,"state":"TX","zip":"77006","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-case-western-reserve-university-houston-76cef38dca","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

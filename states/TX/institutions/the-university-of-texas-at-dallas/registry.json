@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-228787","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"228787","source_name":"The University of Texas at Dallas","address":"800 West Campbell  Road","city":"Richardson","state":"TX","zip":"75080-3021","website":"https://www.utdallas.edu/","registry_status":"active_school","institution_id":"the-university-of-texas-at-dallas","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"1\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"9\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"1\"}"}
+    ]
+  }
+}

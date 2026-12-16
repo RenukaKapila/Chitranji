@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CNOOS","school_code":"2162","source_name":"Relay Graduate School of Education - Dallas/Fort Worth","institution_id":"thecb-ppi-relay-graduate-school-of-education-dallas-fort-worth-80bf2631db","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"StColl","school_code":"174","source_name":"Lamar State College-Orange","institution_id":"lamar-state-college-orange","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

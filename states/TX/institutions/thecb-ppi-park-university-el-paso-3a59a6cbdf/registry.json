@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-112","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"112","source_name":"Park University - El Paso","address":"1330 Adabel Drive, El Paso, TX 79936-6954","city":null,"state":"TX","zip":"79936","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-park-university-el-paso-3a59a6cbdf","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

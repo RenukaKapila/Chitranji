@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CNOOS","school_code":"482","source_name":"Remington College - Fort Worth Campus","institution_id":"ipeds-377111","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

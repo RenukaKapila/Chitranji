@@ -21,7 +21,9 @@ TABLES = (
     "prerequisite_rules", "grading_policy_versions", "grade_values", "policy_versions",
     "terms", "course_offerings", "transfer_equivalencies", "inventory_snapshots",
     "inventory_institutions", "inventory_program_listings", "inventory_awards",
-    "inventory_footnotes",
+    "inventory_footnotes", "registry_snapshots", "registry_records",
+    "federal_completion_snapshots", "federal_cip_codes", "federal_award_levels",
+    "federal_completion_records", "catalog_page_index", "minimum_credit_snapshots", "minimum_credit_records", "report_selector_index",
 )
 
 def safe(value):
@@ -30,6 +32,8 @@ def safe(value):
     return value
 
 def read_rows(db, table):
+    if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (table,)).fetchone():
+        return []
     return [dict(row) for row in db.execute(f"SELECT * FROM {table} ORDER BY rowid")]
 
 def write_partition(path, tables):
@@ -87,6 +91,18 @@ def export_state(db_path, state_dir):
     def partition(t, r):
         if t in ("sources", "source_observations", "inventory_snapshots", "inventory_footnotes"):
             return Path("state.json")
+        if t in ("registry_snapshots", "federal_completion_snapshots", "federal_cip_codes", "federal_award_levels"):
+            return Path("registry") / "metadata.json"
+        if t == "registry_records":
+            return (inst(r["institution_id"]) / "registry.json" if r["institution_id"] else Path("registry") / "unmatched-or-inactive.json")
+        if t == "federal_completion_records":
+            return (inst(r["institution_id"]) / "federal-completions.json" if r["institution_id"] else Path("registry") / "unmatched-completions.json")
+        if t == "report_selector_index":
+            return inst(r["institution_id"]) / "report-selector.json" if r["institution_id"] else Path("registry") / "report-selector-unmatched.json"
+        if t in ("minimum_credit_snapshots", "minimum_credit_records"):
+            return inst(r["institution_id"]) / "minimum-credit-inventory.json"
+        if t == "catalog_page_index":
+            return cat(r["catalog_id"]) / "page-index.json"
         if t == "institutions":
             if r["state"] != "TX":
                 raise ValueError("Only Texas schema is supported")
@@ -167,6 +183,7 @@ def build_state(state_dir, out, schema_dir=SCHEMA, force=False):
             db.execute("PRAGMA foreign_keys=ON")
             db.executescript((schema_dir / "schema.sql").read_text())
             db.executescript((schema_dir / "inventory_schema.sql").read_text())
+            db.executescript((schema_dir / "registry_schema.sql").read_text())
             db.execute("BEGIN")
             db.execute("PRAGMA defer_foreign_keys=ON")
             for t in TABLES:

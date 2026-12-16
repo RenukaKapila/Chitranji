@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-494603","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"494603","source_name":"The Southwestern Baptist Theological Seminary","address":"2001 W. Seminary Dr.","city":"Fort Worth","state":"TX","zip":"76115","website":"https://swbts.edu/","registry_status":"active_school","institution_id":"ipeds-494603","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"2\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"9\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"6\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"2\",\"SECTOR\":\"2\"}"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-10","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"10","source_name":"American University – Irving (Urban Teachers)","address":"1845 Northgate Drive, Irving, TX 75062","city":null,"state":"TX","zip":"75062","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-american-university-irving-urban-teachers-c4c9f55714","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format_version": 1,
+  "tables": {
+    "federal_completion_records": [
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229416","institution_id":"ipeds-229416","cip_code":"15.0304","award_level":2,"major_number":1,"completion_count":8,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229416","institution_id":"ipeds-229416","cip_code":"15.0499","award_level":2,"major_number":1,"completion_count":30,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229416","institution_id":"ipeds-229416","cip_code":"47.0201","award_level":2,"major_number":1,"completion_count":117,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229416","institution_id":"ipeds-229416","cip_code":"47.0303","award_level":21,"major_number":1,"completion_count":83,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229416","institution_id":"ipeds-229416","cip_code":"47.0603","award_level":4,"major_number":1,"completion_count":101,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229416","institution_id":"ipeds-229416","cip_code":"47.0604","award_level":3,"major_number":1,"completion_count":495,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229416","institution_id":"ipeds-229416","cip_code":"47.0605","award_level":2,"major_number":1,"completion_count":0,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229416","institution_id":"ipeds-229416","cip_code":"47.0605","award_level":3,"major_number":1,"completion_count":167,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229416","institution_id":"ipeds-229416","cip_code":"47.0607","award_level":4,"major_number":1,"completion_count":169,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"229416","institution_id":"ipeds-229416","cip_code":"48.0508","award_level":2,"major_number":1,"completion_count":244,"reporting_flag":"R"}
+    ]
+  }
+}

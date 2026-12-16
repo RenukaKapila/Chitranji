@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-499176","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"499176","source_name":"College of Biomedical Equipment Technology","address":"105 Windy Meadows, Bldg. 2, Suite 201","city":"Schertz","state":"TX","zip":"78154","website":"https://www.cbet.edu/","registry_status":"active_school","institution_id":"ipeds-499176","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"3\",\"ICLEVEL\":\"2\",\"INSTCAT\":\"4\",\"NEWID\":\"-2\",\"OPEFLAG\":\"6\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"2\",\"SECTOR\":\"6\"}"}
+    ]
+  }
+}

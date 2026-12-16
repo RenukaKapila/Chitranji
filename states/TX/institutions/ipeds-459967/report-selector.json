@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"2318","source_name":"Southern Careers Institute - Brownsville","institution_id":"ipeds-459967","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

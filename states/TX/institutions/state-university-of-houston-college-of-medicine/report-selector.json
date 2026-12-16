@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"HRI","school_code":"2240","source_name":"University of Houston College of Medicine","institution_id":"state-university-of-houston-college-of-medicine","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

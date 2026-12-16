@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-486798","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"486798","source_name":"Tulsa Welding School-Houston","address":"243A Greens Road","city":"Houston","state":"TX","zip":"77060-2100","website":"https://www.tws.edu/","registry_status":"active_school","institution_id":"ipeds-486798","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"3\",\"ICLEVEL\":\"2\",\"INSTCAT\":\"4\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"6\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-193","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"193","source_name":"Tulsa Welding School & Technology Center","address":"243A Greens Rd, Houston, TX 77060","city":null,"state":"TX","zip":"77060","website":null,"registry_status":"texas_authorized_address","institution_id":"ipeds-486798","match_method":"reviewed_alias","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

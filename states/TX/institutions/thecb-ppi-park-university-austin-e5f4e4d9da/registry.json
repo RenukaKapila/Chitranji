@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-111","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"111","source_name":"Park University - Austin","address":"Avallon II, 10415 Morado Circle, Suite 200, Austin, TX 78759-5696","city":null,"state":"TX","zip":"78759","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-park-university-austin-e5f4e4d9da","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

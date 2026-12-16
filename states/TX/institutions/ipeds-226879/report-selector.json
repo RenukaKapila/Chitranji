@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"707","source_name":"Wade College - Dallas","institution_id":"ipeds-226879","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

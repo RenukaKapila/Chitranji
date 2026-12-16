@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-44","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"44","source_name":"Cornell University - Dallas","address":"13727 Noel Road, Tower 2, Dallas, TX 75240","city":null,"state":"TX","zip":"75240","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-cornell-university-dallas-0c7efb946e","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

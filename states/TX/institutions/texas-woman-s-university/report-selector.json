@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"PubUniv","school_code":"111","source_name":"Texas Woman's University","institution_id":"texas-woman-s-university","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

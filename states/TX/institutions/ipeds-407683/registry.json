@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-407683","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"407683","source_name":"UCAS University of Cosmetology Arts & Sciences-Harlingen","address":"801 N. 13th Street Suite 2","city":"Harlingen","state":"TX","zip":"78550-5034","website":"https://www.ucastx.com/","registry_status":"active_school","institution_id":"ipeds-407683","match_method":"new_registry_identity","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"3\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"2\",\"HLOFFER\":\"2\",\"ICLEVEL\":\"3\",\"INSTCAT\":\"6\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"9\"}"}
+    ]
+  }
+}

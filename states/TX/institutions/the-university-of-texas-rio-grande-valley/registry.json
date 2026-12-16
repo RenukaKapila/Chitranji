@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-227368","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"227368","source_name":"The University of Texas Rio Grande Valley","address":"1201 W University Dr","city":"Edinburg","state":"TX","zip":"78539-2999","website":"https://www.utrgv.edu/","registry_status":"active_school","institution_id":"the-university-of-texas-rio-grande-valley","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"1\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"9\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"1\"}"}
+    ]
+  }
+}

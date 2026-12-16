@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"2191","source_name":"University of St. Augustine for Health Sciences - Dallas","institution_id":"thecb-ppi-university-of-st-augustine-for-health-sciences-dallas-7efff92062","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-21","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"21","source_name":"Baptist Hospitals of Southeast Texas School of Radiologic Technology - Beaumont","address":"3030 Fannin Street, Suite A, Beaumont, TX 77701","city":null,"state":"TX","zip":"77701","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-baptist-hospitals-of-southeast-texas-school-of-radiologic-technology-beaumo-c028f4ddc2","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-9000706","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"9000706","source_name":"Baptist Hospitals of Southeast Texas School of Radiologic Technology - Beaumont","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"thecb-ppi-baptist-hospitals-of-southeast-texas-school-of-radiologic-technology-beaumo-c028f4ddc2","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":true}"}
+    ]
+  }
+}

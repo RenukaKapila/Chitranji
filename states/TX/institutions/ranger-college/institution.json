@@ -2,7 +2,7 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"ranger-college","name":"Ranger College","state":"TX","category":"public_community","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"ranger-college","name":"Ranger College","state":"TX","category":"public_community","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.rangercollege.edu/#gsc.tab=0","federal_unitid":"227687"}
     ],
     "coverage": [
       {"institution_id":"ranger-college","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

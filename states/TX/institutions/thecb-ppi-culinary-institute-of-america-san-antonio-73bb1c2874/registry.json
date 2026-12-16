@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-48","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"48","source_name":"Culinary Institute of America - San Antonio","address":"312 Pearl Parkway, Building 2, Suite 2102, San Antonio, TX 78215","city":null,"state":"TX","zip":"78215","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-culinary-institute-of-america-san-antonio-73bb1c2874","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

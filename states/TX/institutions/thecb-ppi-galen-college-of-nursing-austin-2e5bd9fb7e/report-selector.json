@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"2257","source_name":"Galen College of Nursing - Austin","institution_id":"thecb-ppi-galen-college-of-nursing-austin-2e5bd9fb7e","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

@@ -39,6 +39,28 @@ class CatalogStoreTests(unittest.TestCase):
             f = self.state / "institutions" / inst / "programs" / pid / "catalogs" / f"{start}-{end}" / cid / f"revision-{rev}.json"
             self.assertTrue(f.is_file(), str(f))
 
+    def test_registry_snapshot_counts_and_location_boundaries(self):
+        snapshots=self.db.execute("SELECT id,record_count FROM registry_snapshots").fetchall()
+        self.assertGreaterEqual(len(snapshots),3)
+        for sid,count in snapshots:
+            self.assertEqual(self.db.execute("SELECT COUNT(*) FROM registry_records WHERE snapshot_id=?",(sid,)).fetchone()[0],count)
+        self.assertEqual(self.db.execute("SELECT COUNT(*) FROM registry_records WHERE registry_status IN ('out_of_state','inactive','administrative') AND institution_id IS NOT NULL").fetchone()[0],0)
+        self.assertEqual(self.db.execute("SELECT COUNT(*) FROM registry_records WHERE registry_status='active_school' AND institution_id IS NULL").fetchone()[0],0)
+
+    def test_completion_evidence_not_degree_plans(self):
+        for sid,count in self.db.execute("SELECT id,detailed_rows FROM federal_completion_snapshots"):
+            self.assertEqual(self.db.execute("SELECT COUNT(*) FROM federal_completion_records WHERE snapshot_id=?",(sid,)).fetchone()[0],count)
+        self.assertEqual(self.db.execute("SELECT COUNT(*) FROM federal_completion_records WHERE cip_code='99'").fetchone()[0],0)
+        self.assertGreater(self.counts["federal_completion_records"],15000)
+
+    def test_minimum_credit_evidence_and_catalog_queue(self):
+        for sid,count in self.db.execute("SELECT id,award_row_count FROM minimum_credit_snapshots"):
+            self.assertEqual(self.db.execute("SELECT COUNT(*) FROM minimum_credit_records WHERE snapshot_id=?",(sid,)).fetchone()[0],count)
+        self.assertTrue(self.db.execute("SELECT 1 FROM minimum_credit_records WHERE institution_id='uta' AND source_program_name='DATA SCIENCE' AND credential='BS' AND minimum_credit_hours=120").fetchone())
+        self.assertTrue(self.db.execute("SELECT 1 FROM minimum_credit_records WHERE institution_id='tccd' AND minimum_credit_hours IS NULL").fetchone())
+        self.assertGreaterEqual(self.counts["catalog_page_index"],961)
+        self.assertGreaterEqual(self.counts["report_selector_index"],375)
+
     def test_round_trip(self):
         target = self.temp / "export"
         export_state(self.dbfile, target)

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "federal_completion_records": [
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"228194","institution_id":"south-texas-college-of-law-houston","cip_code":"22.0101","award_level":18,"major_number":1,"completion_count":325,"reporting_flag":"R"}
+    ]
+  }
+}

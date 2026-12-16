@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CNOOS","school_code":"2268","source_name":"Case Western Reserve University - Austin","institution_id":"thecb-ppi-case-western-reserve-university-austin-552bdd86b3","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

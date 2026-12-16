@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"725","source_name":"Center for Advanced Legal Studies - Houston","institution_id":"ipeds-379782","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

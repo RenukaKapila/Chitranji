@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CNOOS","school_code":"788","source_name":"Embry-Riddle Aeronautical University - Fort Worth (Alliance)","institution_id":"thecb-ppi-embry-riddle-aeronautical-university-fort-worth-alliance-f07a1f03f9","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"HRI","school_code":"187","source_name":"The University of Texas Medical Branch at Galveston","institution_id":"the-university-of-texas-medical-branch-at-galveston","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

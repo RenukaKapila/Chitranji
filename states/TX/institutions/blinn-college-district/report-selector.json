@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CommColl","school_code":"34","source_name":"Blinn College District","institution_id":"blinn-college-district","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

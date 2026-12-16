@@ -1,0 +1,12 @@
+{
+  "format_version": 1,
+  "tables": {
+    "federal_completion_records": [
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"369686","institution_id":"ipeds-369686","cip_code":"12.0401","award_level":2,"major_number":1,"completion_count":26,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"369686","institution_id":"ipeds-369686","cip_code":"12.0402","award_level":2,"major_number":1,"completion_count":42,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"369686","institution_id":"ipeds-369686","cip_code":"51.0801","award_level":2,"major_number":1,"completion_count":41,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"369686","institution_id":"ipeds-369686","cip_code":"51.0805","award_level":2,"major_number":1,"completion_count":4,"reporting_flag":"R"},
+      {"snapshot_id":"ipeds-c2025a-555c6522ccf0","unitid":"369686","institution_id":"ipeds-369686","cip_code":"52.2001","award_level":2,"major_number":1,"completion_count":6,"reporting_flag":"R"}
+    ]
+  }
+}

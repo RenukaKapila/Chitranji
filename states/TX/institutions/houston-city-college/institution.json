@@ -2,7 +2,7 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"houston-city-college","name":"Houston City College","state":"TX","category":"public_community","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"houston-city-college","name":"Houston City College","state":"TX","category":"public_community","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.hccs.edu/","federal_unitid":"225423"}
     ],
     "institution_aliases": [
       {"institution_id":"houston-city-college","alias":"Houston Community College"},

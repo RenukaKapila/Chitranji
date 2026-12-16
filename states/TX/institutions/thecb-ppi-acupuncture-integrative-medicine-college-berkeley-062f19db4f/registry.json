@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-2","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"2","source_name":"Acupuncture & Integrative Medicine College, Berkeley","address":"4701 West Gate Blvd., Austin, TX 78745","city":null,"state":"TX","zip":"78745","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-acupuncture-integrative-medicine-college-berkeley-062f19db4f","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

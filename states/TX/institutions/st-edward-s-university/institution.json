@@ -2,7 +2,11 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"st-edward-s-university","name":"St. Edward's University","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"st-edward-s-university","name":"St. Edward's University","state":"TX","category":"private_independent","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.stedwards.edu/","federal_unitid":"227845"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"st-edward-s-university","alias":"Saint Edward's University"},
+      {"institution_id":"st-edward-s-university","alias":"St. Edward's University"}
     ],
     "coverage": [
       {"institution_id":"st-edward-s-university","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

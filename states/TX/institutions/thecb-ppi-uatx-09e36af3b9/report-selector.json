@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CNOOS","school_code":"2332","source_name":"UATX","institution_id":"thecb-ppi-uatx-09e36af3b9","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

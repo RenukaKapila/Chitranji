@@ -2,7 +2,10 @@
   "format_version": 1,
   "tables": {
     "institutions": [
-      {"id":"the-university-of-texas-southwestern-medical-center","name":"The University of Texas Southwestern Medical Center","state":"TX","category":"public_health","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+      {"id":"the-university-of-texas-southwestern-medical-center","name":"The University of Texas Southwestern Medical Center","state":"TX","category":"public_health","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":"https://www.utsouthwestern.edu/","federal_unitid":"228635"}
+    ],
+    "institution_aliases": [
+      {"institution_id":"the-university-of-texas-southwestern-medical-center","alias":"University of Texas Southwestern Medical Center"}
     ],
     "coverage": [
       {"institution_id":"the-university-of-texas-southwestern-medical-center","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-32","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"32","source_name":"Chamberlain University - Irving","address":"4800 Regent Blvd., Ste 200, Irving, TX 75063","city":null,"state":"TX","zip":"75063","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-chamberlain-university-irving-2440dc6c80","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

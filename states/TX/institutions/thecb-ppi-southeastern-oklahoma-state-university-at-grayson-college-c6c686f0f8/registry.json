@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-145","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"145","source_name":"Southeastern Oklahoma State University at Grayson College","address":"6101 Grayson Drive (HWY 691), Denison, TX 75020","city":null,"state":"TX","zip":"75020","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-southeastern-oklahoma-state-university-at-grayson-college-c6c686f0f8","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

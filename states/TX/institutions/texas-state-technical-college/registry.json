@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-487320","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"487320","source_name":"Texas State Technical College","address":"3801 Campus Drive","city":"Waco","state":"TX","zip":"76705","website":"https://www.tstc.edu/","registry_status":"active_school","institution_id":"texas-state-technical-college","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"1\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"4\",\"ICLEVEL\":\"2\",\"INSTCAT\":\"4\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"4\"}"}
+    ]
+  }
+}

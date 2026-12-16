@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"PubUniv","school_code":"109","source_name":"Texas Tech University","institution_id":"texas-tech-university","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

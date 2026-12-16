@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-67","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"67","source_name":"Galen College of Nursing - Austin","address":"1201 W. Louis Henna Blvd., Austin TX l78681","city":null,"state":"TX","zip":null,"website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-galen-college-of-nursing-austin-2e5bd9fb7e","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

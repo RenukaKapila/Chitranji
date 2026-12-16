@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"HRI","school_code":"176","source_name":"The University of Texas M.D. Anderson Cancer Center","institution_id":"the-university-of-texas-m-d-anderson-cancer-center","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

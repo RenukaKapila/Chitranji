@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CommColl","school_code":"125","source_name":"Wharton County Junior College","institution_id":"wharton-county-junior-college","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"thecb-ppi-weill-cornell-graduate-school-of-medical-sciences-c674aae8df","name":"Weill Cornell Graduate School of Medical Sciences","state":"TX","category":"private_registry_other","roster_source_id":"thecb_ppi_202601","roster_report_year":2026,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "coverage": [
+      {"institution_id":"thecb-ppi-weill-cornell-graduate-school-of-medical-sciences-c674aae8df","domain":"directory","state":"directory_verified","notes":"Dated registry identity; institution/campus distinctions may need review."},
+      {"institution_id":"thecb-ppi-weill-cornell-graduate-school-of-medical-sciences-c674aae8df","domain":"programs","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-weill-cornell-graduate-school-of-medical-sciences-c674aae8df","domain":"courses","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-weill-cornell-graduate-school-of-medical-sciences-c674aae8df","domain":"grading","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-weill-cornell-graduate-school-of-medical-sciences-c674aae8df","domain":"transfer","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-weill-cornell-graduate-school-of-medical-sciences-c674aae8df","domain":"offerings","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CPOOS","school_code":"694","source_name":"Vet Tech Institute of Houston","institution_id":"ipeds-223472","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

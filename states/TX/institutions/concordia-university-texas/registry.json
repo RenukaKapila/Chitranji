@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"ipeds-hd2025-aadad9277a22-224004","snapshot_id":"ipeds-hd2025-aadad9277a22","source_key":"224004","source_name":"Concordia University Texas","address":"11400 Concordia University Drive","city":"Austin","state":"TX","zip":"78726","website":"https://www.concordia.edu/","registry_status":"active_school","institution_id":"concordia-university-texas","match_method":"exact_name","source_fields_json":"{\"ACT\":\"A\",\"CLOSEDAT\":\"-2\",\"CONTROL\":\"2\",\"CYACTIVE\":\"1\",\"DEGGRANT\":\"1\",\"HLOFFER\":\"9\",\"ICLEVEL\":\"1\",\"INSTCAT\":\"2\",\"NEWID\":\"-2\",\"OPEFLAG\":\"1\",\"OPENPUBL\":\"1\",\"POSTSEC\":\"1\",\"PSEFLAG\":\"1\",\"PSET4FLG\":\"1\",\"SECTOR\":\"2\"}"},
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-43","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"43","source_name":"Concordia University Texas","address":"11400 Concordia University Dr., Austin, Texas 78726","city":null,"state":"TX","zip":"78726","website":null,"registry_status":"texas_authorized_address","institution_id":"concordia-university-texas","match_method":"exact_name_city","source_fields_json":"{\"oversight_category\":\"exempt\"}"},
+      {"id":"twc-sti-2026-12-b1e5f856d348-0035575","snapshot_id":"twc-sti-2026-12-b1e5f856d348","source_key":"0035575","source_name":"Concordia University Texas","address":null,"city":null,"state":null,"zip":null,"website":null,"registry_status":"training_inventory_listed","institution_id":"concordia-university-texas","match_method":"exact_name","source_fields_json":"{\"career_school_subset\":false}"}
+    ]
+  }
+}

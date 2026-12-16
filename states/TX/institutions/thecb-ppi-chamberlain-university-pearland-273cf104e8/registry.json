@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-33","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"33","source_name":"Chamberlain University - Pearland","address":"12000 Shadow Creek Parkway, Pearland, TX 77584","city":null,"state":"TX","zip":"77584","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-chamberlain-university-pearland-273cf104e8","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

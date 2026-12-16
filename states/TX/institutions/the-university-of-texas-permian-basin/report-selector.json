@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"PubUniv","school_code":"149","source_name":"The University of Texas Permian Basin","institution_id":"the-university-of-texas-permian-basin","match_status":"exact_name_or_alias"}
+    ]
+  }
+}

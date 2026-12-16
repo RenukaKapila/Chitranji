@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "registry_records": [
+      {"id":"thecb-ppi-2026-01-b0a8ee3b6428-218","snapshot_id":"thecb-ppi-2026-01-b0a8ee3b6428","source_key":"218","source_name":"Weill Cornell Graduate School of Medical Sciences","address":"Houston Methodist Research Institute, 6565 Fannin Street, Houston, TX 77030","city":null,"state":"TX","zip":"77030","website":null,"registry_status":"texas_authorized_address","institution_id":"thecb-ppi-weill-cornell-graduate-school-of-medical-sciences-c674aae8df","match_method":"new_registry_identity","source_fields_json":"{\"oversight_category\":\"certificate_of_authorization\"}"}
+    ]
+  }
+}

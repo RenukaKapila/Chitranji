@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "report_selector_index": [
+      {"source_observation_id":21,"sector_code":"CNOOS","school_code":"859","source_name":"Oral Roberts University","institution_id":"thecb-ppi-oral-roberts-university-621e05cab0","match_status":"exact_name_or_alias"}
+    ]
+  }
+}
