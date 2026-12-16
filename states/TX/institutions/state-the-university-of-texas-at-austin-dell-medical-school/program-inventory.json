@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-the-university-of-texas-at-austin-dell-medical-school","source_name":"The University of Texas at Austin Dell Medical School","sector":"Health-Related Institutions","institution_id":"state-the-university-of-texas-at-austin-dell-medical-school","parent_institution_id":"the-university-of-texas-at-austin","match_method":"new_source_identity"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10304","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-the-university-of-texas-at-austin-dell-medical-school","source_row":10304,"program_name":"MEDICINE","cip_code":"51.1201.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P 32\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10304","award_code":"P","footnote_numbers_json":"[32]"}
+    ]
+  }
+}

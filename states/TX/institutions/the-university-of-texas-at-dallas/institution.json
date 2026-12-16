@@ -1,0 +1,20 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"the-university-of-texas-at-dallas","name":"The University of Texas at Dallas","state":"TX","category":"public_university","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "institution_aliases": [
+      {"institution_id":"the-university-of-texas-at-dallas","alias":"UTD"},
+      {"institution_id":"the-university-of-texas-at-dallas","alias":"UT Dallas"}
+    ],
+    "coverage": [
+      {"institution_id":"the-university-of-texas-at-dallas","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
+      {"institution_id":"the-university-of-texas-at-dallas","domain":"programs","state":"starter","notes":"THECB statewide program listing imported; complete catalog plans not loaded."},
+      {"institution_id":"the-university-of-texas-at-dallas","domain":"courses","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"the-university-of-texas-at-dallas","domain":"grading","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"the-university-of-texas-at-dallas","domain":"transfer","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"the-university-of-texas-at-dallas","domain":"offerings","state":"not_loaded","notes":"No automated conclusions; manually verify."}
+    ]
+  }
+}

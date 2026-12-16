@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"uta","name":"The University of Texas at Arlington","state":"TX","category":"public_university","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"starter_catalog","official_website":"https://www.uta.edu","federal_unitid":null}
+    ],
+    "institution_aliases": [
+      {"institution_id":"uta","alias":"UTA"},
+      {"institution_id":"uta","alias":"UT Arlington"},
+      {"institution_id":"uta","alias":"University of Texas at Arlington"}
+    ],
+    "coverage": [
+      {"institution_id":"uta","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
+      {"institution_id":"uta","domain":"programs","state":"starter","notes":"Partial, source-backed starter data; not a complete audit."},
+      {"institution_id":"uta","domain":"courses","state":"starter","notes":"Partial, source-backed starter data; not a complete audit."},
+      {"institution_id":"uta","domain":"grading","state":"starter","notes":"Partial, source-backed starter data; not a complete audit."},
+      {"institution_id":"uta","domain":"transfer","state":"starter","notes":"Partial, source-backed starter data; not a complete audit."},
+      {"institution_id":"uta","domain":"offerings","state":"not_loaded","notes":"No automated conclusions; manually verify."}
+    ]
+  }
+}

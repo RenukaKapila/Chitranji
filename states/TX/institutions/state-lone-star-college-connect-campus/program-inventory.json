@@ -1,0 +1,62 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-lone-star-college-connect-campus-lscs","source_name":"Lone Star College - Connect Campus (LSCS)","sector":"Community Colleges","institution_id":"state-lone-star-college-connect-campus","parent_institution_id":"lone-star-college-system","match_method":"new_source_identity"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1967","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1967,"program_name":"Accounting","cip_code":"52.0301.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1968","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1968,"program_name":"Biology/Biological Sciences, General","cip_code":"26.0101.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1969","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1969,"program_name":"Business Administration and Management, General","cip_code":"52.0201.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1970","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1970,"program_name":"Business/Commerce, General","cip_code":"52.0101.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1971","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1971,"program_name":"Computer and Information Sciences, General","cip_code":"11.0101.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1972","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1972,"program_name":"Computer Programming, Special Applications","cip_code":"11.0202.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1973","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1973,"program_name":"Computer Science","cip_code":"11.0701.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1974","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1974,"program_name":"Criminal Justice/Safety Studies","cip_code":"43.0104.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1975","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1975,"program_name":"Data Processing and Data Processing Technology/Technician","cip_code":"11.0301.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1976","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1976,"program_name":"Early Childhood Education and Teaching","cip_code":"13.1210.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1977","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1977,"program_name":"Engineering, General","cip_code":"14.0101.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1978","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1978,"program_name":"English Language and Literature, General","cip_code":"23.0101.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1979","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1979,"program_name":"Health Information/Medical Records Technology/Technician","cip_code":"51.0707.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1980","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1980,"program_name":"Hispanic-American, Puerto Rican, and Mexican-American/Chicano Studies","cip_code":"05.0203.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1981","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1981,"program_name":"History, General","cip_code":"54.0101.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1982","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1982,"program_name":"Liberal Arts and Sciences/Liberal Studies","cip_code":"24.0101.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1983","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1983,"program_name":"Logistics, Materials, and Supply Chain Management","cip_code":"52.0203.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1984","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1984,"program_name":"Mechanical Engineering","cip_code":"14.1901.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1985","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1985,"program_name":"Political Science and Government, General","cip_code":"45.1001.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1986","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1986,"program_name":"Psychology, General","cip_code":"42.0101.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1987","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1987,"program_name":"Sociology, General","cip_code":"45.1101.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-1988","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-lone-star-college-connect-campus-lscs","source_row":1988,"program_name":"Speech Communication and Rhetoric","cip_code":"09.0101.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1967","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1967","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1968","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1969","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1969","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1970","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1971","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1971","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1972","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1973","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1974","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1975","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1975","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1976","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1977","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1978","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1979","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1979","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1980","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1981","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1982","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1983","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1983","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1984","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1985","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1986","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1987","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-1988","award_code":"A","footnote_numbers_json":"[]"}
+    ]
+  }
+}

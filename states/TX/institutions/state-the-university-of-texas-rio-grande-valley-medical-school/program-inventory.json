@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-the-university-of-texas-rio-grande-valley-medical-school","source_name":"The University of Texas Rio Grande Valley - Medical School","sector":"Health-Related Institutions","institution_id":"state-the-university-of-texas-rio-grande-valley-medical-school","parent_institution_id":"the-university-of-texas-rio-grande-valley","match_method":"new_source_identity"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10474","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-the-university-of-texas-rio-grande-valley-medical-school","source_row":10474,"program_name":"MEDICINE","cip_code":"51.1201.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P 45\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10475","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-the-university-of-texas-rio-grande-valley-medical-school","source_row":10475,"program_name":"PODIATRIC MEDICINE","cip_code":"51.1203.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P 45\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10474","award_code":"P","footnote_numbers_json":"[45]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10475","award_code":"P","footnote_numbers_json":"[45]"}
+    ]
+  }
+}

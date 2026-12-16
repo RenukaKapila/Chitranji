@@ -1,0 +1,61 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-victoria-college","source_name":"Victoria College","sector":"Community Colleges","institution_id":"victoria-college","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3640","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3640,"program_name":"Business Administration and Management, General","cip_code":"52.0201.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"O\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3641","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3641,"program_name":"Carpentry/Carpenter","cip_code":"46.0201.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3642","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3642,"program_name":"Chemical Technology/Technician","cip_code":"41.0301.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"O\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3643","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3643,"program_name":"Cloud Computing","cip_code":"11.0902.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"O\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3644","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3644,"program_name":"Criminal Justice/Police Science","cip_code":"43.0107.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3645","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3645,"program_name":"Electrical and Power Transmission Installation/Installer, General","cip_code":"46.0301.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3646","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3646,"program_name":"Electrical, Electronic, and Communications Engineering Technology/Technician","cip_code":"15.0303.00","award_cells_json":"[\"C\", \"A\", \"E\", \"\", \"\", \"O\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3647","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3647,"program_name":"Emergency Medical Technology/Technician (EMT Paramedic)","cip_code":"51.0904.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3648","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3648,"program_name":"Heating, Ventilation , Air Conditioning and Refrigeration Technology/Technician","cip_code":"15.0501.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3649","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3649,"program_name":"Industrial Technology/Technician","cip_code":"15.0612.00","award_cells_json":"[\"C\", \"\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3650","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3650,"program_name":"Licensed Practical/Vocational Nurse Training","cip_code":"51.3901.00","award_cells_json":"[\"C\", \"\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3651","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3651,"program_name":"Medical Administrative/Executive Assistant and Medical Secretary","cip_code":"51.0716.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3652","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3652,"program_name":"Medical/Clinical Assistant","cip_code":"51.0801.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3653","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3653,"program_name":"Medication Aide","cip_code":"51.2603.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3654","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3654,"program_name":"Multi-/Interdisciplinary Studies, General","cip_code":"30.0000.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3655","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3655,"program_name":"Nursing Assistant/Aide and Patient Care Assistant/Aide","cip_code":"51.3902.00","award_cells_json":"[\"C\", \"\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3656","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3656,"program_name":"Occupational Safety and Health Technology/Technician","cip_code":"15.0701.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3657","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3657,"program_name":"Physical Therapist Assistant","cip_code":"51.0806.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3658","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3658,"program_name":"Pipefitting/Pipefitter and Sprinkler Fitter","cip_code":"46.0502.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3659","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3659,"program_name":"Registered Nursing/Registered Nurse","cip_code":"51.3801.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3660","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3660,"program_name":"Respiratory Care Therapy/Therapist","cip_code":"51.0908.00","award_cells_json":"[\"\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3661","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3661,"program_name":"Truck and Bus Driver/Commercial Vehicle Operation and Instructor","cip_code":"49.0205.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3662","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-victoria-college","source_row":3662,"program_name":"Welding Technology/Welder","cip_code":"48.0508.00","award_cells_json":"[\"C\", \"\", \"\", \"\", \"\", \"O\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3640","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3640","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3640","award_code":"O","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3642","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3642","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3642","award_code":"O","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3643","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3643","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3643","award_code":"O","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3644","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3644","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3646","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3646","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3646","award_code":"E","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3646","award_code":"O","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3647","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3647","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3649","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3650","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3654","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3655","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3657","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3659","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3660","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3662","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3662","award_code":"O","footnote_numbers_json":"[]"}
+    ]
+  }
+}

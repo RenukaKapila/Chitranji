@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "programs": [
+      {"id":"uta-bs-math-data-science","institution_id":"uta","credential":"BS","title":"Mathematics","concentration":"Data Science"}
+    ]
+  }
+}

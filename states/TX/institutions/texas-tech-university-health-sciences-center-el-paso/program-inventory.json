@@ -1,0 +1,27 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-texas-tech-university-health-sciences-center-el-paso","source_name":"Texas Tech University Health Sciences Center - El Paso","sector":"Health-Related Institutions","institution_id":"texas-tech-university-health-sciences-center-el-paso","parent_institution_id":null,"match_method":"reviewed_alias"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10297","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-tech-university-health-sciences-center-el-paso","source_row":10297,"program_name":"BIOMEDICAL SCIENCES","cip_code":"26.0102.00","award_cells_json":"[\"\", \"\", \"M\", \"D\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10298","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-tech-university-health-sciences-center-el-paso","source_row":10298,"program_name":"DENTAL MEDICINE","cip_code":"51.0401.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10299","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-tech-university-health-sciences-center-el-paso","source_row":10299,"program_name":"DENTISTRY","cip_code":"51.0508.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10300","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-tech-university-health-sciences-center-el-paso","source_row":10300,"program_name":"MEDICINE","cip_code":"51.1201.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10301","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-tech-university-health-sciences-center-el-paso","source_row":10301,"program_name":"NURSING","cip_code":"51.3801.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10302","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-tech-university-health-sciences-center-el-paso","source_row":10302,"program_name":"NURSING","cip_code":"51.3802.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10303","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-tech-university-health-sciences-center-el-paso","source_row":10303,"program_name":"ORTHODONTICS AND DENTOFACIAL ORTHOPEDICS","cip_code":"51.0508.00","award_cells_json":"[\"\", \"\", \"C\", \"\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10297","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10297","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10298","award_code":"P","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10299","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10300","award_code":"P","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10301","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10302","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10303","award_code":"C","footnote_numbers_json":"[]"}
+    ]
+  }
+}

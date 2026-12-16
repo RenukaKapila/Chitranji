@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-parker-university","source_name":"Parker University","sector":"Health-Related Institutions","institution_id":"parker-university","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10211","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10211,"program_name":"ANATOMY","cip_code":"26.0403.00","award_cells_json":"[\"\", \"B\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10212","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10212,"program_name":"BUSINESS ADMINISTRATION","cip_code":"52.0201.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10213","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10213,"program_name":"CHIROPRACTIC","cip_code":"51.0101.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10214","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10214,"program_name":"CLINICAL RESEARCH","cip_code":"51.0719.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10215","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10215,"program_name":"COMPUTER INFORMATION SYSTEMS","cip_code":"11.0101.00","award_cells_json":"[\"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10216","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10216,"program_name":"DIAGNOSTIC CARDIAC SONOGRAPHY","cip_code":"26.0907.00","award_cells_json":"[\"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10217","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10217,"program_name":"DIAGNOSTIC SONOGRAPHY","cip_code":"51.0910.00","award_cells_json":"[\"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10218","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10218,"program_name":"FUNCTIONAL NUTRITION","cip_code":"51.3102.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10219","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10219,"program_name":"HEALTH INFORMATION MANAGEMENT","cip_code":"51.0706.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10220","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10220,"program_name":"HEALTH SCIENCES","cip_code":"51.0000.00","award_cells_json":"[\"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10221","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10221,"program_name":"INTEGRATED HEALTH","cip_code":"51.0000.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10222","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10222,"program_name":"NEUROSCIENCES","cip_code":"26.1501.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10223","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10223,"program_name":"NUTRITIONAL SCIENCES","cip_code":"19.0501.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10224","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10224,"program_name":"PUBLIC HEALTH","cip_code":"51.2201.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10225","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10225,"program_name":"RADIOLOGIC TECHNOLOGY","cip_code":"51.0911.00","award_cells_json":"[\"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10226","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10226,"program_name":"SPORT PSYCHOLOGY","cip_code":"42.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10227","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-parker-university","source_row":10227,"program_name":"STRENGTH AND HUMAN PERFORMANCE","cip_code":"31.0505.00","award_cells_json":"[\"\", \"B\", \"M\", \"\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10211","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10211","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10212","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10213","award_code":"P","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10214","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10215","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10216","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10217","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10218","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10219","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10220","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10221","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10222","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10223","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10224","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10225","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10226","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10227","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10227","award_code":"M","footnote_numbers_json":"[]"}
+    ]
+  }
+}

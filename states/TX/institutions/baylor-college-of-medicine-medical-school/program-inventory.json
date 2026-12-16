@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-baylor-college-of-medicine","source_name":"Baylor College of Medicine","sector":"Health-Related Institutions","institution_id":"baylor-college-of-medicine-medical-school","parent_institution_id":null,"match_method":"reviewed_alias"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10197","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10197,"program_name":"BIOMEDICAL SCIENCES","cip_code":"26.0102.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10198","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10198,"program_name":"CANCER AND CELL BIOLOGY","cip_code":"26.0406.00","award_cells_json":"[\"\", \"\", \"M\", \"D\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10199","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10199,"program_name":"CLINICAL INVESTIGATION","cip_code":"51.1401.00","award_cells_json":"[\"\", \"\", \"M\", \"D\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10200","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10200,"program_name":"DEVELOPMENT, DISEASE MODELS AND THERAPEUTICS","cip_code":"26.0404.00","award_cells_json":"[\"\", \"\", \"M\", \"D\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10201","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10201,"program_name":"DOCTOR OF NURSING PRACTICE","cip_code":"51.3804.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10202","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10202,"program_name":"GENETIC COUNSELING","cip_code":"51.1509.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10203","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10203,"program_name":"GENETICS AND GENOMICS","cip_code":"26.0802.00","award_cells_json":"[\"\", \"\", \"M\", \"D\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10204","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10204,"program_name":"IMMUNOLOGY AND MICROBIOLOGY","cip_code":"26.0508.00","award_cells_json":"[\"\", \"\", \"M\", \"D\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10205","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10205,"program_name":"MEDICINE","cip_code":"51.1201.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10206","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10206,"program_name":"NEUROSCIENCE","cip_code":"26.1501.00","award_cells_json":"[\"\", \"\", \"M\", \"D\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10207","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10207,"program_name":"ORTHOTICS AND PROSTHETICS","cip_code":"51.2307.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10208","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10208,"program_name":"PHARMACOLOGY","cip_code":"26.1001.00","award_cells_json":"[\"\", \"\", \"M\", \"D\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10209","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10209,"program_name":"PHYSICIAN ASSISTANT","cip_code":"51.0912.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10210","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-baylor-college-of-medicine","source_row":10210,"program_name":"QUANTITATIVE AND COMPUTATIONAL BIOSCIENCES","cip_code":"26.1104.00","award_cells_json":"[\"\", \"\", \"M\", \"D\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10197","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10198","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10198","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10199","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10199","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10200","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10200","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10201","award_code":"P","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10202","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10203","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10203","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10204","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10204","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10205","award_code":"P","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10206","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10206","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10207","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10208","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10208","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10209","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10210","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10210","award_code":"D","footnote_numbers_json":"[]"}
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-huston-tillotson-university","source_name":"Huston-Tillotson University","sector":"Universities","institution_id":"huston-tillotson-university","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5079","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5079,"program_name":"BIOLOGY","cip_code":"26.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5080","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5080,"program_name":"BUSINESS ADMINISTRATION","cip_code":"52.0201.00","award_cells_json":"[\"\", \"B\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5081","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5081,"program_name":"CHEMISTRY","cip_code":"40.0501.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5082","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5082,"program_name":"COMPUTER SCIENCE","cip_code":"11.0701.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5083","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5083,"program_name":"CRIMINAL JUSTICE","cip_code":"43.0103.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5084","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5084,"program_name":"EDUCATIONAL LEADERSHIP AND ADMINISTRATION, GENERAL","cip_code":"13.0401.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5085","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5085,"program_name":"ENGLISH","cip_code":"23.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5086","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5086,"program_name":"ENVIRONMENTAL STUDIES","cip_code":"03.0103.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5087","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5087,"program_name":"HISTORY","cip_code":"54.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5088","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5088,"program_name":"KINESIOLOGY","cip_code":"31.0505.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5089","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5089,"program_name":"LIBERAL ARTS AND SCIENCES/LIBERAL STUDIES","cip_code":"24.0101.00","award_cells_json":"[\"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5090","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5090,"program_name":"MASS COMMUNICATION","cip_code":"09.0102.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5091","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5091,"program_name":"MATHEMATICS","cip_code":"27.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5092","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5092,"program_name":"MECHANICAL ENGINEERING","cip_code":"14.1901.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5093","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5093,"program_name":"MUSIC","cip_code":"50.0901.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5094","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5094,"program_name":"POLITICAL SCIENCE","cip_code":"45.1001.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5095","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5095,"program_name":"PSYCHOLOGY","cip_code":"42.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5096","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5096,"program_name":"SOCIOLOGY","cip_code":"45.1101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5097","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-huston-tillotson-university","source_row":5097,"program_name":"TEACHER EDUCATION, MULTIPLE LEVELS","cip_code":"13.1206.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5079","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5080","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5080","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5081","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5082","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5083","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5084","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5085","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5086","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5087","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5088","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5089","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5090","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5091","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5092","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5093","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5094","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5095","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5096","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5097","award_code":"B","footnote_numbers_json":"[]"}
+    ]
+  }
+}

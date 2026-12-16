@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "programs": [
+      {"id":"tccd-aa","institution_id":"tccd","credential":"AA","title":"Associate of Arts","concentration":""}
+    ]
+  }
+}

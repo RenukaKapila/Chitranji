@@ -1,0 +1,59 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-university-of-north-texas-health-science-center","source_name":"University of North Texas Health Science Center","sector":"Health-Related Institutions","institution_id":"university-of-north-texas-health-science-center","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10500","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10500,"program_name":"APPLIED OUTCOMES RESEARCH","cip_code":"51.2007.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10501","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10501,"program_name":"BIOMEDICAL SCIENCES","cip_code":"26.0102.00","award_cells_json":"[\"\", \"B\", \"M\", \"D\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10502","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10502,"program_name":"BIOSTATISTICS AND DATA SCIENCE","cip_code":"26.1102.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10503","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10503,"program_name":"CLINICAL NUTRITION","cip_code":"51.3102.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10504","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10504,"program_name":"COMMUNITY HEALTH","cip_code":"51.1504.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10505","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10505,"program_name":"DRUG DISCOVERY AND DEVELOPMENT","cip_code":"51.2010.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10506","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10506,"program_name":"ENVIRONMENTAL AND OCCUPATIONAL HEALTH SCIENCES","cip_code":"51.2202.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10507","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10507,"program_name":"EPIDEMIOLOGY","cip_code":"26.1309.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10508","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10508,"program_name":"HEALTH ADMINISTRATION","cip_code":"51.0701.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10509","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10509,"program_name":"LIFESTYLE HEALTH SCIENCES AND COACHING","cip_code":"51.0001.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10510","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10510,"program_name":"NURSING","cip_code":"51.3801.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10511","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10511,"program_name":"NURSING INNOVATION","cip_code":"51.3818.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10512","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10512,"program_name":"OSTEOPATHIC MEDICINE","cip_code":"51.1202.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P 67\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10513","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10513,"program_name":"PHARMACEUTICAL SCIENCES","cip_code":"51.2010.00","award_cells_json":"[\"\", \"\", \"\", \"D\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10514","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10514,"program_name":"PHARMACY","cip_code":"51.2001.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10515","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10515,"program_name":"PHYSICAL THERAPY","cip_code":"51.2308.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10516","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10516,"program_name":"PHYSICIAN ASSISTANT STUDIES","cip_code":"51.0912.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10517","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10517,"program_name":"POST MAST PSYCHIATRIC MENTAL HEALTH NURSE PRAC","cip_code":"51.3810.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10518","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10518,"program_name":"PSYCHIATRIC MENTAL HEALTH NURSE PRACTITIONER","cip_code":"51.3810.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10519","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10519,"program_name":"PUBLIC HEALTH","cip_code":"51.2201.00","award_cells_json":"[\"\", \"\", \"M 68\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10520","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10520,"program_name":"PUBLIC HEALTH PRACTICES","cip_code":"51.2201.00","award_cells_json":"[\"\", \"\", \"\", \"D\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10521","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-university-of-north-texas-health-science-center","source_row":10521,"program_name":"PUBLIC HEALTH SCIENCES","cip_code":"51.2201.00","award_cells_json":"[\"\", \"\", \"M 2\", \"D\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10500","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10501","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10501","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10501","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10502","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10503","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10504","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10505","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10506","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10507","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10508","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10509","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10510","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10511","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10512","award_code":"P","footnote_numbers_json":"[67]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10513","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10514","award_code":"P","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10515","award_code":"P","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10516","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10517","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10518","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10519","award_code":"M","footnote_numbers_json":"[68]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10520","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10521","award_code":"M","footnote_numbers_json":"[2]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10521","award_code":"D","footnote_numbers_json":"[]"}
+    ]
+  }
+}

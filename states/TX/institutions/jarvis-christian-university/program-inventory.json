@@ -1,0 +1,42 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-jarvis-christian-university","source_name":"Jarvis Christian University","sector":"Universities","institution_id":"jarvis-christian-university","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5098","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5098,"program_name":"ACCOUNTING","cip_code":"52.0301.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5099","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5099,"program_name":"ALL-LEVEL MUSIC","cip_code":"13.1312.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5100","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5100,"program_name":"BIOLOGY","cip_code":"26.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5101","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5101,"program_name":"CHEMISTRY","cip_code":"40.0501.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5102","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5102,"program_name":"COMPUTER SCIENCE","cip_code":"52.1201.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5103","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5103,"program_name":"ENGLISH","cip_code":"23.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5104","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5104,"program_name":"HISTORY","cip_code":"54.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5105","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5105,"program_name":"HUMAN PERFORMANCE","cip_code":"31.0505.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5106","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5106,"program_name":"MANAGEMENT","cip_code":"52.0201.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5107","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5107,"program_name":"MARKETING","cip_code":"52.1401.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5108","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5108,"program_name":"MATHEMATICS","cip_code":"27.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5109","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5109,"program_name":"MUSIC","cip_code":"50.0901.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5110","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5110,"program_name":"RELIGION","cip_code":"38.0201.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5111","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5111,"program_name":"SOCIAL WORK","cip_code":"44.0701.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-5112","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-jarvis-christian-university","source_row":5112,"program_name":"SOCIOLOGY","cip_code":"45.1101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5098","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5099","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5100","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5101","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5102","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5103","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5104","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5105","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5106","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5107","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5108","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5109","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5110","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5111","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-5112","award_code":"B","footnote_numbers_json":"[]"}
+    ]
+  }
+}

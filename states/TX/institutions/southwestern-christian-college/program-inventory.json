@@ -1,0 +1,17 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-southwestern-christian-college","source_name":"Southwestern Christian College","sector":"Universities","institution_id":"southwestern-christian-college","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6138","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-southwestern-christian-college","source_row":6138,"program_name":"LIBERAL ARTS","cip_code":"24.0101.00","award_cells_json":"[\"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6139","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-southwestern-christian-college","source_row":6139,"program_name":"RELIGIOUS EDUCATION","cip_code":"39.0401.00","award_cells_json":"[\"A\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6138","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6139","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6139","award_code":"B","footnote_numbers_json":"[]"}
+    ]
+  }
+}

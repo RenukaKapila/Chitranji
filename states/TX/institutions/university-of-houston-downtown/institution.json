@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"university-of-houston-downtown","name":"University of Houston-Downtown","state":"TX","category":"public_university","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "coverage": [
+      {"institution_id":"university-of-houston-downtown","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
+      {"institution_id":"university-of-houston-downtown","domain":"programs","state":"starter","notes":"THECB statewide program listing imported; complete catalog plans not loaded."},
+      {"institution_id":"university-of-houston-downtown","domain":"courses","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"university-of-houston-downtown","domain":"grading","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"university-of-houston-downtown","domain":"transfer","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"university-of-houston-downtown","domain":"offerings","state":"not_loaded","notes":"No automated conclusions; manually verify."}
+    ]
+  }
+}

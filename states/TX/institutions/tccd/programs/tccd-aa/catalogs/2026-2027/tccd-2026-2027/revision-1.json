@@ -1,0 +1,11 @@
+{
+  "format_version": 1,
+  "tables": {
+    "program_versions": [
+      {"id":"tccd-aa-2026-r1","program_id":"tccd-aa","catalog_id":"tccd-2026-2027","revision":1,"total_credits":60.0,"coverage":"credit_total_only","source_observation_id":10,"effective_from":null,"effective_to":null,"supersedes_id":null,"notes":"Official total credit hours verified. Individual course lists and degree-specific rules still need review."}
+    ],
+    "requirement_groups": [
+      {"id":"tccd-aa-2026-r1-total","program_version_id":"tccd-aa-2026-r1","parent_group_id":null,"label":"Total degree hours; specific requirement checklist not loaded","kind":"manual","required_credits":60.0,"required_count":null,"additive":1,"sort_order":0,"constraints_json":null,"source_observation_id":10,"notes":"Credit total only; do not treat as a complete degree audit."}
+    ]
+  }
+}

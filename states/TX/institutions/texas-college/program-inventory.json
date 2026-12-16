@@ -1,0 +1,60 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-texas-college","source_name":"Texas College","sector":"Universities","institution_id":"texas-college","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7438","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7438,"program_name":"ART (STUDIO)","cip_code":"50.0702.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7439","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7439,"program_name":"BIOLOGY","cip_code":"26.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7440","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7440,"program_name":"BUSINESS","cip_code":"52.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7441","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7441,"program_name":"COMPUTER SCIENCE","cip_code":"11.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7442","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7442,"program_name":"CRIMINAL JUSTICE","cip_code":"43.0104.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7443","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7443,"program_name":"EARLY CHILDHOOD EDUCATION","cip_code":"13.1210.00","award_cells_json":"[\"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7444","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7444,"program_name":"EDUCATION MIDDLE SCHOOL LANGUAGE ARTS","cip_code":"13.1305.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7445","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7445,"program_name":"EDUCATION MIDDLE SCHOOL MATH","cip_code":"13.1311.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7446","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7446,"program_name":"EDUCATION MIDDLE SCHOOL SCIENCE","cip_code":"13.1316.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7447","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7447,"program_name":"EDUCATION SECONDARY","cip_code":"13.1205.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7448","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7448,"program_name":"ELEMENTARY EDUCATION","cip_code":"13.1202.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7449","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7449,"program_name":"ENGLISH","cip_code":"23.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7450","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7450,"program_name":"GENERAL STUDIES","cip_code":"24.0102.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7451","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7451,"program_name":"HISTORY","cip_code":"54.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7452","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7452,"program_name":"INTERDISCIPLINARY STUDIES","cip_code":"30.9999.01","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7453","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7453,"program_name":"LIBERAL STUDIES","cip_code":"24.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7454","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7454,"program_name":"MATH","cip_code":"27.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7455","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7455,"program_name":"MUSIC","cip_code":"50.0903.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7456","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7456,"program_name":"MUSIC EDUCATION","cip_code":"13.1312.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7457","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7457,"program_name":"PHYSICAL EDUCATION","cip_code":"13.1314.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7458","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7458,"program_name":"PHYSICAL EDUCATION - ALL LEVEL","cip_code":"13.1314.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7459","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7459,"program_name":"POLITICAL SCIENCE","cip_code":"45.1001.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7460","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7460,"program_name":"SOCIAL WORK","cip_code":"44.0701.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-7461","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-college","source_row":7461,"program_name":"SOCIOLOGY","cip_code":"45.1101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7438","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7439","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7440","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7441","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7442","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7443","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7444","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7445","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7446","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7447","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7448","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7449","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7450","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7451","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7452","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7453","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7454","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7455","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7456","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7457","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7458","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7459","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7460","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-7461","award_code":"B","footnote_numbers_json":"[]"}
+    ]
+  }
+}

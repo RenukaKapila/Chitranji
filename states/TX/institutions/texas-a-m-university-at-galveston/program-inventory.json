@@ -1,0 +1,51 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-texas-a-m-university-at-galveston","source_name":"Texas A&M University at Galveston","sector":"Universities","institution_id":"texas-a-m-university-at-galveston","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6911","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6911,"program_name":"COASTAL RESILIENCE AND ENVIRONMENTAL SCIENCE","cip_code":"03.0205.00","award_cells_json":"[\"\", \"B 12\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6912","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6912,"program_name":"COMPUTER SCIENCE","cip_code":"11.0701.00","award_cells_json":"[\"\", \"B 19\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6913","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6913,"program_name":"ENVIRONMENTAL ENGINEERING","cip_code":"14.1401.00","award_cells_json":"[\"\", \"B 19\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6914","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6914,"program_name":"INTERDISCIPLINARY ENGINEERING","cip_code":"14.0101.00","award_cells_json":"[\"\", \"B 19\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6915","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6915,"program_name":"MARINE AND COASTAL MANAGEMENT AND SCIENCE","cip_code":"03.0201.00","award_cells_json":"[\"\", \"\", \"\", \"D 12\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6916","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6916,"program_name":"MARINE BIOLOGY","cip_code":"26.1302.00","award_cells_json":"[\"\", \"B 12\", \"M 12\", \"D 12\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6917","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6917,"program_name":"MARINE ENGINEERING TECHNOLOGY","cip_code":"15.0806.00","award_cells_json":"[\"\", \"B 12\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6918","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6918,"program_name":"MARINE FISHERIES","cip_code":"03.0301.00","award_cells_json":"[\"\", \"B 12\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6919","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6919,"program_name":"MARINE RESOURCES MANAGEMENT","cip_code":"03.0205.00","award_cells_json":"[\"\", \"\", \"M 12\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6920","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6920,"program_name":"MARINE SCIENCES","cip_code":"30.3201.00","award_cells_json":"[\"\", \"B 12\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6921","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6921,"program_name":"MARINE TRANSPORTATION","cip_code":"49.0309.00","award_cells_json":"[\"\", \"B 12\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6922","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6922,"program_name":"MARITIME BUSINESS ADMINISTRATION","cip_code":"52.0209.00","award_cells_json":"[\"\", \"B 12\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6923","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6923,"program_name":"MARITIME BUSINESS ADMINISTRATION AND LOGISTICS","cip_code":"52.0209.00","award_cells_json":"[\"\", \"\", \"M 12\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6924","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6924,"program_name":"MARITIME OPERATIONS","cip_code":"49.0309.01","award_cells_json":"[\"\", \"B 19\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6925","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6925,"program_name":"MARITIME STUDIES","cip_code":"30.2901.00","award_cells_json":"[\"\", \"B 12\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6926","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6926,"program_name":"MULTIDISCIPLINARY ENGINEERING TECHNOLOGY","cip_code":"15.0403.00","award_cells_json":"[\"\", \"B 19\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6927","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6927,"program_name":"OCEAN ENGINEERING","cip_code":"14.2401.00","award_cells_json":"[\"\", \"B 19\", \"M 19\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-6928","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-texas-a-m-university-at-galveston","source_row":6928,"program_name":"UNIVERSITY STUDIES","cip_code":"30.9999.31","award_cells_json":"[\"\", \"B 12\", \"\", \"\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6911","award_code":"B","footnote_numbers_json":"[12]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6912","award_code":"B","footnote_numbers_json":"[19]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6913","award_code":"B","footnote_numbers_json":"[19]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6914","award_code":"B","footnote_numbers_json":"[19]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6915","award_code":"D","footnote_numbers_json":"[12]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6916","award_code":"B","footnote_numbers_json":"[12]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6916","award_code":"M","footnote_numbers_json":"[12]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6916","award_code":"D","footnote_numbers_json":"[12]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6917","award_code":"B","footnote_numbers_json":"[12]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6918","award_code":"B","footnote_numbers_json":"[12]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6919","award_code":"M","footnote_numbers_json":"[12]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6920","award_code":"B","footnote_numbers_json":"[12]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6921","award_code":"B","footnote_numbers_json":"[12]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6922","award_code":"B","footnote_numbers_json":"[12]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6923","award_code":"M","footnote_numbers_json":"[12]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6924","award_code":"B","footnote_numbers_json":"[19]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6925","award_code":"B","footnote_numbers_json":"[12]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6926","award_code":"B","footnote_numbers_json":"[19]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6927","award_code":"B","footnote_numbers_json":"[19]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6927","award_code":"M","footnote_numbers_json":"[19]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-6928","award_code":"B","footnote_numbers_json":"[12]"}
+    ]
+  }
+}

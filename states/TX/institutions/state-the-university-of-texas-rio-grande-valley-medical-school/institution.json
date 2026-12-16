@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"state-the-university-of-texas-rio-grande-valley-medical-school","name":"The University of Texas Rio Grande Valley - Medical School","state":"TX","category":"public_health","roster_source_id":"thecb_program_search","roster_report_year":2026,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "coverage": [
+      {"institution_id":"state-the-university-of-texas-rio-grande-valley-medical-school","domain":"directory","state":"directory_verified","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-the-university-of-texas-rio-grande-valley-medical-school","domain":"programs","state":"starter","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-the-university-of-texas-rio-grande-valley-medical-school","domain":"courses","state":"not_loaded","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-the-university-of-texas-rio-grande-valley-medical-school","domain":"grading","state":"not_loaded","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-the-university-of-texas-rio-grande-valley-medical-school","domain":"transfer","state":"not_loaded","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-the-university-of-texas-rio-grande-valley-medical-school","domain":"offerings","state":"not_loaded","notes":"Official program-search source identity; course-level degree requirements not verified."}
+    ]
+  }
+}

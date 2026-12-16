@@ -1,0 +1,19 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"lamar-state-college-port-arthur","name":"Lamar State College Port Arthur","state":"TX","category":"public_state","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "institution_aliases": [
+      {"institution_id":"lamar-state-college-port-arthur","alias":"Lamar State College-Port Arthur (TSUS)"}
+    ],
+    "coverage": [
+      {"institution_id":"lamar-state-college-port-arthur","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
+      {"institution_id":"lamar-state-college-port-arthur","domain":"programs","state":"starter","notes":"THECB statewide program listing imported; complete catalog plans not loaded."},
+      {"institution_id":"lamar-state-college-port-arthur","domain":"courses","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"lamar-state-college-port-arthur","domain":"grading","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"lamar-state-college-port-arthur","domain":"transfer","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"lamar-state-college-port-arthur","domain":"offerings","state":"not_loaded","notes":"No automated conclusions; manually verify."}
+    ]
+  }
+}

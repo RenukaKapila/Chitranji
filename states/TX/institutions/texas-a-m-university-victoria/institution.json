@@ -1,0 +1,19 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"texas-a-m-university-victoria","name":"Texas A&M University-Victoria","state":"TX","category":"public_university","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "institution_aliases": [
+      {"institution_id":"texas-a-m-university-victoria","alias":"University of Houston-Victoria"}
+    ],
+    "coverage": [
+      {"institution_id":"texas-a-m-university-victoria","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
+      {"institution_id":"texas-a-m-university-victoria","domain":"programs","state":"starter","notes":"THECB statewide program listing imported; complete catalog plans not loaded."},
+      {"institution_id":"texas-a-m-university-victoria","domain":"courses","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"texas-a-m-university-victoria","domain":"grading","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"texas-a-m-university-victoria","domain":"transfer","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"texas-a-m-university-victoria","domain":"offerings","state":"not_loaded","notes":"No automated conclusions; manually verify."}
+    ]
+  }
+}

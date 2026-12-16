@@ -1,0 +1,19 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"baylor-college-of-medicine-medical-school","name":"Baylor College of Medicine-Medical School","state":"TX","category":"private_health","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "institution_aliases": [
+      {"institution_id":"baylor-college-of-medicine-medical-school","alias":"Baylor College of Medicine"}
+    ],
+    "coverage": [
+      {"institution_id":"baylor-college-of-medicine-medical-school","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
+      {"institution_id":"baylor-college-of-medicine-medical-school","domain":"programs","state":"starter","notes":"THECB statewide program listing imported; complete catalog plans not loaded."},
+      {"institution_id":"baylor-college-of-medicine-medical-school","domain":"courses","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"baylor-college-of-medicine-medical-school","domain":"grading","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"baylor-college-of-medicine-medical-school","domain":"transfer","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"baylor-college-of-medicine-medical-school","domain":"offerings","state":"not_loaded","notes":"No automated conclusions; manually verify."}
+    ]
+  }
+}

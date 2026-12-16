@@ -1,0 +1,57 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-concordia-university-texas","source_name":"Concordia University Texas","sector":"Universities","institution_id":"concordia-university-texas","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4406","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4406,"program_name":"BIOLOGY","cip_code":"26.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4407","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4407,"program_name":"BUSINESS","cip_code":"52.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4408","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4408,"program_name":"BUSINESS ADMINISTRATION AND MANAGEMENT, GENERAL","cip_code":"52.0201.00","award_cells_json":"[\"\", \"B\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4409","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4409,"program_name":"CHEMISTRY","cip_code":"40.0501.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4410","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4410,"program_name":"COMMUNICATION, GENERAL","cip_code":"09.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4411","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4411,"program_name":"COMPUTER SCIENCE","cip_code":"11.0701.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4412","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4412,"program_name":"CRIMINOLOGY","cip_code":"45.0401.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4413","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4413,"program_name":"DRAMA AND DRAMATICS/THEATRE ARTS","cip_code":"50.0501.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4414","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4414,"program_name":"EDUCATION, GENERAL","cip_code":"13.0101.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4415","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4415,"program_name":"ENGLISH","cip_code":"23.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4416","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4416,"program_name":"ENVIRONMENTAL SCIENCE AND CONSERVATION","cip_code":"03.0104.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4417","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4417,"program_name":"HISTORY","cip_code":"54.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4418","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4418,"program_name":"KINESIOLOGY","cip_code":"31.0501.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4419","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4419,"program_name":"LIBERAL ARTS AND SC, GEN STD, HUM","cip_code":"24.0199.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4420","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4420,"program_name":"LIBERAL ARTS AND SCIENCE, GENERAL STUDIES, HUMANITIES","cip_code":"24.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4421","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4421,"program_name":"MATHEMATICS","cip_code":"27.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4422","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4422,"program_name":"MUSIC, GENERAL","cip_code":"50.0901.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4423","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4423,"program_name":"NURSING","cip_code":"51.3801.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4424","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4424,"program_name":"NURSING PRACTICE","cip_code":"51.3818.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4425","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4425,"program_name":"RELIGIOUS EDUCATION","cip_code":"39.0401.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4426","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4426,"program_name":"SECONDARY EDUCATION, GENERAL","cip_code":"13.1205.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4427","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-concordia-university-texas","source_row":4427,"program_name":"SOCIOLOGY","cip_code":"45.1101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4406","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4407","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4408","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4408","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4409","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4410","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4411","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4412","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4413","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4414","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4415","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4416","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4417","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4418","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4419","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4420","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4421","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4422","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4423","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4424","award_code":"P","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4425","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4426","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4427","award_code":"B","footnote_numbers_json":"[]"}
+    ]
+  }
+}

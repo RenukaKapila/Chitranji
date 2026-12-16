@@ -1,0 +1,9 @@
+# Generated application data; never commit private user data.
+build/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+__pycache__/
+*.py[cod]
+.env
+.env.*

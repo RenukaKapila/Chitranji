@@ -1,0 +1,19 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"college-of-the-mainland-community-college","name":"College of the Mainland Community College","state":"TX","category":"public_community","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "institution_aliases": [
+      {"institution_id":"college-of-the-mainland-community-college","alias":"College of the Mainland Community College District"}
+    ],
+    "coverage": [
+      {"institution_id":"college-of-the-mainland-community-college","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
+      {"institution_id":"college-of-the-mainland-community-college","domain":"programs","state":"starter","notes":"THECB statewide program listing imported; complete catalog plans not loaded."},
+      {"institution_id":"college-of-the-mainland-community-college","domain":"courses","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"college-of-the-mainland-community-college","domain":"grading","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"college-of-the-mainland-community-college","domain":"transfer","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"college-of-the-mainland-community-college","domain":"offerings","state":"not_loaded","notes":"No automated conclusions; manually verify."}
+    ]
+  }
+}

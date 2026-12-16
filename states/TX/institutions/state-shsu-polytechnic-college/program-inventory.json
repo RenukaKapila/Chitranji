@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-shsu-polytechnic-college-tsus","source_name":"SHSU Polytechnic College (TSUS)","sector":"State Colleges","institution_id":"state-shsu-polytechnic-college","parent_institution_id":"sam-houston-state-university","match_method":"new_source_identity"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3934","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-shsu-polytechnic-college-tsus","source_row":3934,"program_name":"Artificial Intelligence","cip_code":"11.0102.00","award_cells_json":"[\"C\", \"\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3935","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-shsu-polytechnic-college-tsus","source_row":3935,"program_name":"Computer and Information Systems Security/Auditing/Information Assurance","cip_code":"11.1003.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3936","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-shsu-polytechnic-college-tsus","source_row":3936,"program_name":"Health Information/Medical Records Technology/Technician","cip_code":"51.0707.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3937","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-shsu-polytechnic-college-tsus","source_row":3937,"program_name":"Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician","cip_code":"47.0201.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3938","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-shsu-polytechnic-college-tsus","source_row":3938,"program_name":"Legal Assistant/Paralegal","cip_code":"22.0302.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-3939","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-shsu-polytechnic-college-tsus","source_row":3939,"program_name":"Real Estate","cip_code":"52.1501.00","award_cells_json":"[\"C\", \"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3934","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3935","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3935","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3936","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3936","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3937","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3937","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3938","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3938","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3939","award_code":"C","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-3939","award_code":"A","footnote_numbers_json":"[]"}
+    ]
+  }
+}

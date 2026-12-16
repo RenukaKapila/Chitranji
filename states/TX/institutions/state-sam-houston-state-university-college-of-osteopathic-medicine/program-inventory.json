@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-sam-houston-state-university-college-of-osteopathic-medicine","source_name":"Sam Houston State University College of Osteopathic Medicine","sector":"Health-Related Institutions","institution_id":"state-sam-houston-state-university-college-of-osteopathic-medicine","parent_institution_id":"sam-houston-state-university","match_method":"new_source_identity"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10228","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-sam-houston-state-university-college-of-osteopathic-medicine","source_row":10228,"program_name":"OSTEOPATHIC MEDICINE","cip_code":"51.1202.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P 7\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10228","award_code":"P","footnote_numbers_json":"[7]"}
+    ]
+  }
+}

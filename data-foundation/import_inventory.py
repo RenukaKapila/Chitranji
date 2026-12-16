@@ -75,7 +75,7 @@ SPECIAL_CATEGORIES={'Amberton University':'private_independent','Sul Ross State 
 SECTOR_CATEGORY={'Community Colleges':'public_community','State Colleges':'public_state','Technical Colleges':'public_technical','Health-Related Institutions':'public_health'}
 PARENTS={'Howard County Junior College District–SouthWest College for the Deaf':'Howard College District','SHSU Polytechnic College':'Sam Houston State University','Sul Ross State University Rio Grande College':'Sul Ross State University','Sam Houston State University College of Osteopathic Medicine':'Sam Houston State University','The University of Texas Rio Grande Valley - Medical School':'The University of Texas Rio Grande Valley','The University of Texas at Austin Dell Medical School':'The University of Texas at Austin','University of Houston College of Medicine':'University of Houston'}
 
-def load(dbpath,source=DEFAULT,date=DATE):
+def load(dbpath,source=DEFAULT,date=DATE,output_dir=BASE/"data"):
     raw=gzip.decompress(source.read_bytes()) if source.suffix=='.gz' else source.read_bytes(); digest=hashlib.sha256(raw).hexdigest(); snap='thecb-programs-'+date+'-'+digest[:12];rows,notes=parse(raw)
     db=sqlite3.connect(dbpath);db.execute('PRAGMA foreign_keys=ON');db.executescript((BASE/'inventory_schema.sql').read_text())
     if db.execute('SELECT 1 FROM inventory_snapshots WHERE sha256=?',(digest,)).fetchone():print('Snapshot already loaded',snap);db.close();return
@@ -117,12 +117,13 @@ def load(dbpath,source=DEFAULT,date=DATE):
         assert db.execute('SELECT count(*) FROM inventory_program_listings WHERE snapshot_id=?',(snap,)).fetchone()[0]==len(rows)
     counts=collections.Counter(x[0] for x in rows); awards=collections.Counter(a for x in rows for a in x[-1]);unique={(x[1],x[2],x[3],a) for x in rows for a in x[-1]}
     info={'snapshot_id':snap,'source_sha256':digest,'listing_rows':len(rows),'unique_institution_name_cip_pairs':len({(r[1],r[2],r[3]) for r in rows}),'program_award_rows':sum(awards.values()),'distinct_institution_program_cip_award_combinations':len(unique),'institution_labels':len({r[1] for r in rows}),'database_institutions':db.execute('SELECT COUNT(*) FROM institutions').fetchone()[0],'footnotes':len(notes),'no_award_rows':sum(not r[-1] for r in rows),'by_sector':dict(counts),'by_award':dict(awards),'minimum_hours_available_in_export':False}
-    (BASE/'data/inventory_summary.json').write_text(json.dumps(info,indent=2)+'\n')
+    output_dir.mkdir(parents=True,exist_ok=True)
+    (output_dir/'inventory_summary.json').write_text(json.dumps(info,indent=2)+'\n')
     # Plain factual inventory dataset, compressed for repository storage, retaining raw footnotes & flags separately.
-    with (BASE/'data/program_inventory.csv').open('w',encoding='utf-8',newline='') as f:
+    with (output_dir/'program_inventory.csv').open('w',encoding='utf-8',newline='') as f:
         w=csv.writer(f);w.writerow(['snapshot_id','source_row','sector','institution_label','program_name','cip_code','award_codes','award_cells','footnote_numbers_by_award'])
         for idx,(sector,name,title,cip,cells,aw) in enumerate(rows,1):w.writerow([snap,idx,sector,name,title,cip,','.join(sorted(aw)),j(cells),j(aw)])
     print(json.dumps(info,indent=2));db.close()
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--db',type=Path,default=BASE/'texas_academic.sqlite');p.add_argument('--source',type=Path,default=DEFAULT);p.add_argument('--date',default=DATE);a=p.parse_args();load(a.db,a.source,a.date)
+    p=argparse.ArgumentParser();p.add_argument('--db',type=Path,default=BASE/'texas_academic.sqlite');p.add_argument('--source',type=Path,default=DEFAULT);p.add_argument('--date',default=DATE);p.add_argument('--output-dir',type=Path,default=BASE/'data');a=p.parse_args();load(a.db,a.source,a.date,a.output_dir)

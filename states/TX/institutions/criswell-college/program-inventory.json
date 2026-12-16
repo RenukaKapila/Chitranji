@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-criswell-college","source_name":"Criswell College","sector":"Universities","institution_id":"criswell-college","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4428","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-criswell-college","source_row":4428,"program_name":"ARTS","cip_code":"24.0102.00","award_cells_json":"[\"A\", \"\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4429","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-criswell-college","source_row":4429,"program_name":"BIBLICAL STUDIES","cip_code":"39.0201.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4430","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-criswell-college","source_row":4430,"program_name":"CHRISTIAN STUDIES","cip_code":"38.0203.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4431","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-criswell-college","source_row":4431,"program_name":"COUNSELING","cip_code":"51.1506.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4432","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-criswell-college","source_row":4432,"program_name":"DIVINITY","cip_code":"39.0602.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4433","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-criswell-college","source_row":4433,"program_name":"EDUCATION CORE SUBJECTS EC-6TH","cip_code":"13.1202.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4434","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-criswell-college","source_row":4434,"program_name":"PHILOSOPHY, POLITICS, AND ECONOMICS","cip_code":"30.5101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4435","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-criswell-college","source_row":4435,"program_name":"PSYCHOLOGY","cip_code":"42.0101.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4436","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-criswell-college","source_row":4436,"program_name":"THEOLOGICAL AND BIBLICAL STUDIES","cip_code":"39.0601.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4428","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4429","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4430","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4431","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4432","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4433","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4434","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4435","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4436","award_code":"M","footnote_numbers_json":"[]"}
+    ]
+  }
+}

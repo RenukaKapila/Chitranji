@@ -1,0 +1,19 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"texas-tech-university-health-sciences-center-el-paso","name":"Texas Tech University Health Sciences Center El Paso","state":"TX","category":"public_health","roster_source_id":"thecb_fy25_roster","roster_report_year":2025,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "institution_aliases": [
+      {"institution_id":"texas-tech-university-health-sciences-center-el-paso","alias":"Texas Tech University Health Sciences Center - El Paso"}
+    ],
+    "coverage": [
+      {"institution_id":"texas-tech-university-health-sciences-center-el-paso","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
+      {"institution_id":"texas-tech-university-health-sciences-center-el-paso","domain":"programs","state":"starter","notes":"THECB statewide program listing imported; complete catalog plans not loaded."},
+      {"institution_id":"texas-tech-university-health-sciences-center-el-paso","domain":"courses","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"texas-tech-university-health-sciences-center-el-paso","domain":"grading","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"texas-tech-university-health-sciences-center-el-paso","domain":"transfer","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"texas-tech-university-health-sciences-center-el-paso","domain":"offerings","state":"not_loaded","notes":"No automated conclusions; manually verify."}
+    ]
+  }
+}

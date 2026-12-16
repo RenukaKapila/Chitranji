@@ -1,0 +1,19 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"state-shsu-polytechnic-college","name":"SHSU Polytechnic College","state":"TX","category":"public_state","roster_source_id":"thecb_program_search","roster_report_year":2026,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "institution_aliases": [
+      {"institution_id":"state-shsu-polytechnic-college","alias":"SHSU Polytechnic College (TSUS)"}
+    ],
+    "coverage": [
+      {"institution_id":"state-shsu-polytechnic-college","domain":"directory","state":"directory_verified","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-shsu-polytechnic-college","domain":"programs","state":"starter","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-shsu-polytechnic-college","domain":"courses","state":"not_loaded","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-shsu-polytechnic-college","domain":"grading","state":"not_loaded","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-shsu-polytechnic-college","domain":"transfer","state":"not_loaded","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-shsu-polytechnic-college","domain":"offerings","state":"not_loaded","notes":"Official program-search source identity; course-level degree requirements not verified."}
+    ]
+  }
+}

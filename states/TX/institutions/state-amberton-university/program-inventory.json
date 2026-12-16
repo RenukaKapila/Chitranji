@@ -1,0 +1,54 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-amberton-university","source_name":"Amberton University","sector":"Universities","institution_id":"state-amberton-university","parent_institution_id":null,"match_method":"new_source_identity"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4074","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4074,"program_name":"ACCOUNTING","cip_code":"52.0301.00","award_cells_json":"[\"\", \"B\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4075","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4075,"program_name":"AGILE PROJECT MANAGEMENT","cip_code":"52.0211.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4076","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4076,"program_name":"APPLIED STUDIES","cip_code":"30.9999.40","award_cells_json":"[\"\", \"B\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4077","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4077,"program_name":"BUSINESS, GENERAL","cip_code":"52.0101.00","award_cells_json":"[\"\", \"B\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4078","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4078,"program_name":"FAMILY STUDIES","cip_code":"19.0701.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4079","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4079,"program_name":"FAMILY STUDIES WITH CHRISTIAN COUNSELING SPECIALIZATION","cip_code":"19.0701.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4080","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4080,"program_name":"HUMAN RELATIONS AND BUSINESS","cip_code":"30.9999.40","award_cells_json":"[\"\", \"B\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4081","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4081,"program_name":"HUMAN RESOURCES MANAGEMENT","cip_code":"52.1001.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4082","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4082,"program_name":"INTERNATIONAL BUSINESS","cip_code":"52.1101.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4083","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4083,"program_name":"MANAGEMENT","cip_code":"52.0201.00","award_cells_json":"[\"\", \"B\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4084","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4084,"program_name":"MANAGEMENT ACCOUNTING","cip_code":"52.0305.00","award_cells_json":"[\"\", \"B\", \"\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4085","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4085,"program_name":"MANAGERIAL SCIENCE","cip_code":"52.1301.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4086","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4086,"program_name":"MARRIAGE AND FAMILY THERAPY","cip_code":"51.1505.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4087","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4087,"program_name":"PROFESSIONAL COUNSELING","cip_code":"42.2803.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4088","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4088,"program_name":"PROFESSIONAL DEVELOPMENT","cip_code":"30.9999.40","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4089","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4089,"program_name":"PROJECT MANAGEMENT","cip_code":"52.0211.00","award_cells_json":"[\"\", \"B\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4090","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4090,"program_name":"SCHOOL COUNSELING","cip_code":"13.1101.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-4091","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-amberton-university","source_row":4091,"program_name":"STRATEGIC LEADERSHIP","cip_code":"52.0201.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4074","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4074","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4075","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4076","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4076","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4077","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4077","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4078","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4079","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4080","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4080","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4081","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4082","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4083","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4083","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4084","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4085","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4086","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4087","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4088","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4089","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4089","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4090","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-4091","award_code":"M","footnote_numbers_json":"[]"}
+    ]
+  }
+}

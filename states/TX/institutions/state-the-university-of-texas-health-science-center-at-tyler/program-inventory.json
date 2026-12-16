@@ -1,0 +1,28 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-the-university-of-texas-health-science-center-at-tyler","source_name":"The University of Texas Health Science Center at Tyler","sector":"Health-Related Institutions","institution_id":"state-the-university-of-texas-health-science-center-at-tyler","parent_institution_id":null,"match_method":"new_source_identity"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10394","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-the-university-of-texas-health-science-center-at-tyler","source_row":10394,"program_name":"BIOTECHNOLOGY","cip_code":"26.1201.00","award_cells_json":"[\"\", \"\", \"M 63\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10395","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-the-university-of-texas-health-science-center-at-tyler","source_row":10395,"program_name":"CLINICAL RESEARCH","cip_code":"51.1402.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10396","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-the-university-of-texas-health-science-center-at-tyler","source_row":10396,"program_name":"HEALTH ADMINISTRATION","cip_code":"51.2211.00","award_cells_json":"[\"\", \"\", \"M 63\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10397","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-the-university-of-texas-health-science-center-at-tyler","source_row":10397,"program_name":"INTEGRATED BIOMEDICAL SCIENCES","cip_code":"26.0102.00","award_cells_json":"[\"\", \"\", \"\", \"D 63\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10398","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-the-university-of-texas-health-science-center-at-tyler","source_row":10398,"program_name":"MEDICINE","cip_code":"51.1201.00","award_cells_json":"[\"\", \"\", \"\", \"\", \"P 63\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10399","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-the-university-of-texas-health-science-center-at-tyler","source_row":10399,"program_name":"PHYSICIAN ASSISTANT STUDIES","cip_code":"51.0912.00","award_cells_json":"[\"\", \"\", \"M\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10400","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-the-university-of-texas-health-science-center-at-tyler","source_row":10400,"program_name":"PUBLIC HEALTH","cip_code":"51.2201.00","award_cells_json":"[\"\", \"\", \"M 63\", \"\", \"\"]","minimum_credit_hours":null},
+      {"id":"thecb-programs-2026-12-16-279ea535929b-10401","snapshot_id":"thecb-programs-2026-12-16-279ea535929b","inventory_institution_id":"thecb-the-university-of-texas-health-science-center-at-tyler","source_row":10401,"program_name":"SPEECH-LANGUAGE PATHOLOGY","cip_code":"51.0203.00","award_cells_json":"[\"\", \"\", \"M 63\", \"\", \"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10394","award_code":"M","footnote_numbers_json":"[63]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10395","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10396","award_code":"M","footnote_numbers_json":"[63]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10397","award_code":"D","footnote_numbers_json":"[63]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10398","award_code":"P","footnote_numbers_json":"[63]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10399","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10400","award_code":"M","footnote_numbers_json":"[63]"},
+      {"listing_id":"thecb-programs-2026-12-16-279ea535929b-10401","award_code":"M","footnote_numbers_json":"[63]"}
+    ]
+  }
+}

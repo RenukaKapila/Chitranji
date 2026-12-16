@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "institutions": [
+      {"id":"state-university-of-houston-college-of-medicine","name":"University of Houston College of Medicine","state":"TX","category":"public_health","roster_source_id":"thecb_program_search","roster_report_year":2026,"status":"directory_only","official_website":null,"federal_unitid":null}
+    ],
+    "coverage": [
+      {"institution_id":"state-university-of-houston-college-of-medicine","domain":"directory","state":"directory_verified","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-university-of-houston-college-of-medicine","domain":"programs","state":"starter","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-university-of-houston-college-of-medicine","domain":"courses","state":"not_loaded","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-university-of-houston-college-of-medicine","domain":"grading","state":"not_loaded","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-university-of-houston-college-of-medicine","domain":"transfer","state":"not_loaded","notes":"Official program-search source identity; course-level degree requirements not verified."},
+      {"institution_id":"state-university-of-houston-college-of-medicine","domain":"offerings","state":"not_loaded","notes":"Official program-search source identity; course-level degree requirements not verified."}
+    ]
+  }
+}
