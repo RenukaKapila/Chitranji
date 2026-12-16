@@ -1,0 +1,23 @@
+{
+  "format_version": 1,
+  "tables": {
+    "grading_policy_versions": [
+      {"id":"unt-ug-grading-2026-r1","institution_id":"university-of-north-texas","catalog_id":"unt-2026-2026-grading","revision":1,"academic_level":"undergraduate","scale_max":4.0,"policy_json":"{\"source_observed_on\":\"2026-12-16\",\"coverage\":\"starter\",\"historical_only\":false,\"unknown_symbols_require_review\":true,\"degree_applicability_requires_program_review\":true}","source_observation_id":31}
+    ],
+    "grade_values": [
+      {"policy_id":"unt-ug-grading-2026-r1","symbol":"A","points":4,"counts_in_gpa":1,"earns_credit":"conditional"},
+      {"policy_id":"unt-ug-grading-2026-r1","symbol":"B","points":3,"counts_in_gpa":1,"earns_credit":"conditional"},
+      {"policy_id":"unt-ug-grading-2026-r1","symbol":"C","points":2,"counts_in_gpa":1,"earns_credit":"conditional"},
+      {"policy_id":"unt-ug-grading-2026-r1","symbol":"D","points":1,"counts_in_gpa":1,"earns_credit":"conditional"},
+      {"policy_id":"unt-ug-grading-2026-r1","symbol":"F","points":0,"counts_in_gpa":1,"earns_credit":"no"},
+      {"policy_id":"unt-ug-grading-2026-r1","symbol":"WF","points":0,"counts_in_gpa":1,"earns_credit":"no"},
+      {"policy_id":"unt-ug-grading-2026-r1","symbol":"I","points":null,"counts_in_gpa":0,"earns_credit":"no"},
+      {"policy_id":"unt-ug-grading-2026-r1","symbol":"NP","points":null,"counts_in_gpa":0,"earns_credit":"no"},
+      {"policy_id":"unt-ug-grading-2026-r1","symbol":"P","points":null,"counts_in_gpa":0,"earns_credit":"conditional"},
+      {"policy_id":"unt-ug-grading-2026-r1","symbol":"PR","points":null,"counts_in_gpa":0,"earns_credit":"unknown"},
+      {"policy_id":"unt-ug-grading-2026-r1","symbol":"NPR","points":null,"counts_in_gpa":0,"earns_credit":"unknown"},
+      {"policy_id":"unt-ug-grading-2026-r1","symbol":"W","points":null,"counts_in_gpa":0,"earns_credit":"no"},
+      {"policy_id":"unt-ug-grading-2026-r1","symbol":"Z","points":null,"counts_in_gpa":0,"earns_credit":"no"}
+    ]
+  }
+}

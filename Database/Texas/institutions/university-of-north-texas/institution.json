@@ -11,7 +11,7 @@
       {"institution_id":"university-of-north-texas","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
       {"institution_id":"university-of-north-texas","domain":"programs","state":"starter","notes":"THECB statewide program listing imported; complete catalog plans not loaded."},
       {"institution_id":"university-of-north-texas","domain":"courses","state":"not_loaded","notes":"No automated conclusions; manually verify."},
-      {"institution_id":"university-of-north-texas","domain":"grading","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"university-of-north-texas","domain":"grading","state":"starter","notes":"Official undergraduate grading scale and available GPA policy; exceptions and degree applicability remain subject to review."},
       {"institution_id":"university-of-north-texas","domain":"transfer","state":"not_loaded","notes":"No automated conclusions; manually verify."},
       {"institution_id":"university-of-north-texas","domain":"offerings","state":"not_loaded","notes":"No automated conclusions; manually verify."}
     ]

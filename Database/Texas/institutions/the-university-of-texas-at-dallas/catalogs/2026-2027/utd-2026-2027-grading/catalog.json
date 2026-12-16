@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "catalog_editions": [
+      {"id":"utd-2026-2027-grading","institution_id":"the-university-of-texas-at-dallas","label":"2026–2027 grading","start_year":2026,"end_year":2027,"source_id":"utd-grading-source-2026"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "catalog_editions": [
+      {"id":"baylor-2025-2026-grading","institution_id":"baylor-university","label":"2025–2026 grading","start_year":2025,"end_year":2026,"source_id":"baylor-grading-source-2025"}
+    ]
+  }
+}

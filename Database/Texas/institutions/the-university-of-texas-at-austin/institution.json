@@ -11,7 +11,7 @@
       {"institution_id":"the-university-of-texas-at-austin","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
       {"institution_id":"the-university-of-texas-at-austin","domain":"programs","state":"starter","notes":"THECB statewide program listing imported; complete catalog plans not loaded."},
       {"institution_id":"the-university-of-texas-at-austin","domain":"courses","state":"not_loaded","notes":"No automated conclusions; manually verify."},
-      {"institution_id":"the-university-of-texas-at-austin","domain":"grading","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"the-university-of-texas-at-austin","domain":"grading","state":"starter","notes":"Official undergraduate grading scale and available GPA policy; exceptions and degree applicability remain subject to review."},
       {"institution_id":"the-university-of-texas-at-austin","domain":"transfer","state":"not_loaded","notes":"No automated conclusions; manually verify."},
       {"institution_id":"the-university-of-texas-at-austin","domain":"offerings","state":"not_loaded","notes":"No automated conclusions; manually verify."}
     ]

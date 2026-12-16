@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "policy_versions": [
+      {"id":"utsa-repeat-2026-r1","scope":"institution","institution_id":"the-university-of-texas-at-san-antonio","catalog_id":"utsa-2026-2027-grading","revision":1,"policy_type":"course_repeat","summary":"Eligible D-range or F courses may be repeated for grade improvement once per course, at most four courses. Higher grade replaces original; subsequent attempts beyond limits are included.","details_json":"{\"rule\":\"higher_grade_for_eligible_repeat\",\"eligible_original_grades\":[\"D+\",\"D\",\"D-\",\"F\"],\"max_replacements_per_course\":1,\"max_courses\":4,\"W_not_attempt_for_replacement\":true,\"repeatable_for_credit_exception\":true,\"extra_attempts_count\":true,\"NC_repeat_does_not_alter_gpa\":true}","effective_from":null,"effective_to":null,"source_observation_id":28,"verification_status":"reviewed_excerpt"}
+    ]
+  }
+}

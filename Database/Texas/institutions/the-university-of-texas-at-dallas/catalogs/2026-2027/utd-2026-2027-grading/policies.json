@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "policy_versions": [
+      {"id":"utd-repeat-2026-r1","scope":"institution","institution_id":"the-university-of-texas-at-dallas","catalog_id":"utd-2026-2027-grading","revision":1,"policy_type":"course_repeat","summary":"First repeat replaces initial grade; on the second repeat both repeats count. Three grade-bearing attempts permitted.","details_json":"{\"rule\":\"first_repeat_substitutes_original_second_repeat_counts_both_repeats\",\"max_grade_bearing_attempts\":3,\"applies_to_degree_requirements\":true}","effective_from":null,"effective_to":null,"source_observation_id":27,"verification_status":"reviewed_excerpt"}
+    ]
+  }
+}

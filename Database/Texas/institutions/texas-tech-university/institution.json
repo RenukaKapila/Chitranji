@@ -8,7 +8,7 @@
       {"institution_id":"texas-tech-university","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
       {"institution_id":"texas-tech-university","domain":"programs","state":"starter","notes":"THECB statewide program listing imported; complete catalog plans not loaded."},
       {"institution_id":"texas-tech-university","domain":"courses","state":"not_loaded","notes":"No automated conclusions; manually verify."},
-      {"institution_id":"texas-tech-university","domain":"grading","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"texas-tech-university","domain":"grading","state":"starter","notes":"Official undergraduate grading scale and available GPA policy; exceptions and degree applicability remain subject to review."},
       {"institution_id":"texas-tech-university","domain":"transfer","state":"not_loaded","notes":"No automated conclusions; manually verify."},
       {"institution_id":"texas-tech-university","domain":"offerings","state":"not_loaded","notes":"No automated conclusions; manually verify."}
     ]

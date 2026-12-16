@@ -2,7 +2,8 @@
   "format_version": 1,
   "tables": {
     "policy_versions": [
-      {"id":"tccd-core","scope":"institution","institution_id":"tccd","catalog_id":"tccd-2026-2027","revision":1,"policy_type":"core_curriculum","summary":"TCC core categories total 42 credits. Completion is identified on an official transcript.","details_json":"{\"categories\": {\"010\": 6, \"020\": 3, \"030\": 6, \"040\": 3, \"050\": 3, \"060\": 6, \"070\": 6, \"080\": 3, \"090\": 6}, \"core_total\": 42}","effective_from":null,"effective_to":null,"source_observation_id":11,"verification_status":"reviewed_excerpt"}
+      {"id":"tccd-core","scope":"institution","institution_id":"tccd","catalog_id":"tccd-2026-2027","revision":1,"policy_type":"core_curriculum","summary":"TCC core categories total 42 credits. Completion is identified on an official transcript.","details_json":"{\"categories\": {\"010\": 6, \"020\": 3, \"030\": 6, \"040\": 3, \"050\": 3, \"060\": 6, \"070\": 6, \"080\": 3, \"090\": 6}, \"core_total\": 42}","effective_from":null,"effective_to":null,"source_observation_id":11,"verification_status":"reviewed_excerpt"},
+      {"id":"tccd-repeat-2026-r1","scope":"institution","institution_id":"tccd","catalog_id":"tccd-2026-2027","revision":1,"policy_type":"course_repeat","summary":"For repeats starting in Fall 2003, highest grade is included in GPA; all graded attempts appear on transcript.","details_json":"{\"rule\":\"highest_grade\",\"effective_term\":\"Fall 2003\",\"historical\":[{\"through\":\"Summer 1996\",\"rule\":\"both\"},{\"from\":\"Fall 1996\",\"through\":\"Summer 2003\",\"rule\":\"latest\"}]}","effective_from":null,"effective_to":null,"source_observation_id":24,"verification_status":"reviewed_excerpt"}
     ]
   }
 }

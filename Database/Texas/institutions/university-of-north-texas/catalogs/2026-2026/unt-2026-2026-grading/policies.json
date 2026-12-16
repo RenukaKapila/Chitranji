@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "policy_versions": [
+      {"id":"unt-repeat-2026-r1","scope":"institution","institution_id":"university-of-north-texas","catalog_id":"unt-2026-2026-grading","revision":1,"policy_type":"course_repeat","summary":"Effective Fall 2026, only C, D, or F grades in UNT non-remedial coursework are eligible for replacement. Automatic exclusion of earliest graded attempt limited to once per course; later grades remain. Highest grade is used for degree requirements.","details_json":"{\"effective_term\":\"Fall 2026\",\"rule\":\"exclude_earliest_eligible_attempt\",\"eligible_original_grades\":[\"C\",\"D\",\"F\"],\"remedial_eligible\":false,\"max_replacements_per_course\":1,\"max_attempts\":3,\"degree_credit_highest_grade\":true}","effective_from":null,"effective_to":null,"source_observation_id":32,"verification_status":"reviewed_excerpt"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "catalog_editions": [
+      {"id":"utsa-2026-2027-grading","institution_id":"the-university-of-texas-at-san-antonio","label":"2026–2027 grading","start_year":2026,"end_year":2027,"source_id":"utsa-grading-source-2026"}
+    ]
+  }
+}

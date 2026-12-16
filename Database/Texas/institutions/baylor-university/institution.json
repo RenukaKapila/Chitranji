@@ -11,7 +11,7 @@
       {"institution_id":"baylor-university","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
       {"institution_id":"baylor-university","domain":"programs","state":"starter","notes":"THECB statewide program listing imported; complete catalog plans not loaded."},
       {"institution_id":"baylor-university","domain":"courses","state":"not_loaded","notes":"No automated conclusions; manually verify."},
-      {"institution_id":"baylor-university","domain":"grading","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"baylor-university","domain":"grading","state":"starter","notes":"Historical 2025–26 grading evidence only; current rules need verification."},
       {"institution_id":"baylor-university","domain":"transfer","state":"not_loaded","notes":"No automated conclusions; manually verify."},
       {"institution_id":"baylor-university","domain":"offerings","state":"not_loaded","notes":"No automated conclusions; manually verify."}
     ]

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "policy_versions": [
+      {"id":"twu-repeat-2026-r1","scope":"institution","institution_id":"texas-woman-s-university","catalog_id":"twu-2026-2027-grading","revision":1,"policy_type":"course_repeat","summary":"Higher grade counts for repeated coursework. Exact repeats and department-approved equivalent repeats are identified separately on transcript.","details_json":"{\"rule\":\"highest_grade\",\"equivalent_course_requires_academic_unit_approval\":true}","effective_from":null,"effective_to":null,"source_observation_id":29,"verification_status":"reviewed_excerpt"}
+    ]
+  }
+}

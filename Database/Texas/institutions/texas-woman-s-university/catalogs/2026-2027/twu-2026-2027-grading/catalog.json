@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "catalog_editions": [
+      {"id":"twu-2026-2027-grading","institution_id":"texas-woman-s-university","label":"2026–2027 grading","start_year":2026,"end_year":2027,"source_id":"twu-grading-source-2026"}
+    ]
+  }
+}

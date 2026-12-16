@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "catalog_editions": [
+      {"id":"unt-2026-2026-grading","institution_id":"university-of-north-texas","label":"Grading policy snapshot observed 2026-12-16","start_year":2026,"end_year":2026,"source_id":"unt-grading-source-2026"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": 1,
+  "tables": {
+    "policy_versions": [
+      {"id":"tamu-repeat-2026-r1","scope":"institution","institution_id":"texas-a-m-university","catalog_id":"tamu-2026-2027-grading","revision":1,"policy_type":"course_repeat","summary":"Ordinary repeats include both original and new grades in GPA. If the original grade was B or higher, the repeated course normally earns no grade points unless repeatable for credit.","details_json":"{\"rule\":\"both_grades\",\"original_B_or_higher_repeat_grade_points_excluded\":true,\"repeatable_for_credit_exception\":true,\"repeat_before_advanced_same_subject\":true,\"credits_toward_degree_once\":true}","effective_from":null,"effective_to":null,"source_observation_id":26,"verification_status":"reviewed_excerpt"}
+    ]
+  }
+}
