@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-00b4c6bdbad2c6c433ef","source_name":"Cumberland University","sector":"Other Institutions Authorized by Certificate","institution_id":"thecb-ppi-cumberland-university-9e0592bd29","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-656","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-00b4c6bdbad2c6c433ef","source_row":656,"program_name":"Information Technology Management","cip_code":"11.1005.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-657","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-00b4c6bdbad2c6c433ef","source_row":657,"program_name":"Engineering Management","cip_code":"15.1501.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-656","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-657","award_code":"M","footnote_numbers_json":"[]"}
+    ]
+  }
+}

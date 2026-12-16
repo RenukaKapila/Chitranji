@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-fe1f7b34971abc3efb8d","source_name":"Interactive College of Technology - Houston Gessner (Southwest)","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"ipeds-367361","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-159","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-fe1f7b34971abc3efb8d","source_row":159,"program_name":"Information Technology","cip_code":"11.0103.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-160","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-fe1f7b34971abc3efb8d","source_row":160,"program_name":"Office Technology - Accounting","cip_code":"52.0302.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-161","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-fe1f7b34971abc3efb8d","source_row":161,"program_name":"Office Technology - Medical Office Administration","cip_code":"52.0401.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-162","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-fe1f7b34971abc3efb8d","source_row":162,"program_name":"Office Technology - Business Information Systems","cip_code":"52.0407.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-163","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-fe1f7b34971abc3efb8d","source_row":163,"program_name":"Business Management","cip_code":"52.0799.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-164","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-fe1f7b34971abc3efb8d","source_row":164,"program_name":"Human Resources Management","cip_code":"52.1001.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-159","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-160","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-161","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-162","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-163","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-164","award_code":"A","footnote_numbers_json":"[]"}
+    ]
+  }
+}

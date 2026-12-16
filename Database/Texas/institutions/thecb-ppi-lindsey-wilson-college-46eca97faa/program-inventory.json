@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-1bef0af5534c9e41d280","source_name":"Lindsey Wilson College","sector":"Other Institutions Authorized by Certificate","institution_id":"thecb-ppi-lindsey-wilson-college-46eca97faa","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-760","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-1bef0af5534c9e41d280","source_row":760,"program_name":"Applied Machine Learning and Artificial Intelligence (AI)","cip_code":"11.0102.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-761","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-1bef0af5534c9e41d280","source_row":761,"program_name":"Information Technology","cip_code":"11.0103.00","award_cells_json":"[\"\",\"\",\"\",\"D\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-762","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-1bef0af5534c9e41d280","source_row":762,"program_name":"Cybersecurity Management","cip_code":"11.1003.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-763","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-1bef0af5534c9e41d280","source_row":763,"program_name":"Technology Management","cip_code":"11.1099.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-764","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-1bef0af5534c9e41d280","source_row":764,"program_name":"Data Science","cip_code":"30.7001.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-765","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-1bef0af5534c9e41d280","source_row":765,"program_name":"Business Administration","cip_code":"52.0201.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-760","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-761","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-762","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-763","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-764","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-765","award_code":"M","footnote_numbers_json":"[]"}
+    ]
+  }
+}

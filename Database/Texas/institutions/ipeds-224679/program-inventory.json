@@ -1,0 +1,20 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-c3754d4bdb55ded355f6","source_name":"Western Technical College - El Paso (Main Campus)","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"ipeds-224679","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-580","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c3754d4bdb55ded355f6","source_row":580,"program_name":"Refrigeration and HVAC Technology","cip_code":"15.0501.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-581","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c3754d4bdb55ded355f6","source_row":581,"program_name":"Automotive Technology","cip_code":"47.0604.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-582","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c3754d4bdb55ded355f6","source_row":582,"program_name":"Diesel Mechanics","cip_code":"47.0605.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-583","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c3754d4bdb55ded355f6","source_row":583,"program_name":"Business Administration","cip_code":"52.0204.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-580","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-581","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-582","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-583","award_code":"B","footnote_numbers_json":"[]"}
+    ]
+  }
+}

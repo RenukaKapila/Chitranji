@@ -1,0 +1,28 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-9da317f16a754853bf7a","source_name":"North American University - Houston","sector":"Other Institutions Authorized by Certificate","institution_id":"ipeds-461795","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-780","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-9da317f16a754853bf7a","source_row":780,"program_name":"Computer Science","cip_code":"11.0701.00","award_cells_json":"[\"\",\"B\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-781","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-9da317f16a754853bf7a","source_row":781,"program_name":"Education - Curriculum and Instruction","cip_code":"13.0301.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-782","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-9da317f16a754853bf7a","source_row":782,"program_name":"Educational Leadership","cip_code":"13.0401.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-783","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-9da317f16a754853bf7a","source_row":783,"program_name":"School Counseling","cip_code":"13.1101.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-784","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-9da317f16a754853bf7a","source_row":784,"program_name":"Interdisciplinary Studies in Education","cip_code":"13.1206.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-785","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-9da317f16a754853bf7a","source_row":785,"program_name":"Criminal Justice","cip_code":"43.0104.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-786","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-9da317f16a754853bf7a","source_row":786,"program_name":"Business Administration","cip_code":"52.0201.00","award_cells_json":"[\"\",\"B\",\"M\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-780","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-780","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-781","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-782","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-783","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-784","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-785","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-786","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-786","award_code":"M","footnote_numbers_json":"[]"}
+    ]
+  }
+}

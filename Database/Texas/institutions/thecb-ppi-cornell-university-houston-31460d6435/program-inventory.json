@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-41cd2fc994b1b86657b5","source_name":"Cornell University - Houston","sector":"Other Institutions Authorized by Certificate","institution_id":"thecb-ppi-cornell-university-houston-31460d6435","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-652","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-41cd2fc994b1b86657b5","source_row":652,"program_name":"Cornell Executive MBA Americas","cip_code":"52.0201.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-652","award_code":"M","footnote_numbers_json":"[]"}
+    ]
+  }
+}

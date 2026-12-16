@@ -1,0 +1,56 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-c78e166d8a6037ac318a","source_name":"Strayer University - San Antonio","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"thecb-ppi-strayer-university-san-antonio-32f0ccd414","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-398","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":398,"program_name":"Information Technology","cip_code":"11.0103.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-399","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":399,"program_name":"Information Systems","cip_code":"11.0401.00","award_cells_json":"[\"\",\"B\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-400","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":400,"program_name":"Information Security and Assurance","cip_code":"11.1003.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-401","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":401,"program_name":"Information Systems","cip_code":"11.1006.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-402","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":402,"program_name":"Information Technology","cip_code":"11.1006.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-403","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":403,"program_name":"Education","cip_code":"13.0499.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-404","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":404,"program_name":"Criminal Justice","cip_code":"43.0103.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-405","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":405,"program_name":"Public Administration","cip_code":"44.0401.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-406","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":406,"program_name":"Health Services Administration","cip_code":"51.0701.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-407","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":407,"program_name":"Nursing Completion Program","cip_code":"51.3801.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-408","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":408,"program_name":"Business Administration","cip_code":"52.0101.00","award_cells_json":"[\"A\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-409","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":409,"program_name":"Business Administration","cip_code":"52.0201.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-410","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":410,"program_name":"Management","cip_code":"52.0201.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-411","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":411,"program_name":"Master of Business Administration (JWMI)","cip_code":"52.0201.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-412","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":412,"program_name":"Acquisition and Contract Management","cip_code":"52.0202.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-413","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":413,"program_name":"Management","cip_code":"52.0213.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-414","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":414,"program_name":"Accounting","cip_code":"52.0302.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-415","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":415,"program_name":"Accounting","cip_code":"52.0304.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-416","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":416,"program_name":"Accounting","cip_code":"52.0305.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-417","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":417,"program_name":"Human Resources Management","cip_code":"52.1001.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-418","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c78e166d8a6037ac318a","source_row":418,"program_name":"Marketing","cip_code":"52.1499.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-398","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-399","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-399","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-400","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-401","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-402","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-403","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-404","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-405","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-406","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-407","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-408","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-408","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-409","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-410","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-411","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-412","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-413","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-414","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-415","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-416","award_code":"B","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-417","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-418","award_code":"A","footnote_numbers_json":"[]"}
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-54840d092e75084b1152","source_name":"School of Automotive Machinists & Technology - Houston","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"ipeds-377218","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-220","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-54840d092e75084b1152","source_row":220,"program_name":"Automotive Engine/Block and Cylinder Head Machining","cip_code":"47.0615.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-220","award_code":"A","footnote_numbers_json":"[]"}
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-b502d254efc658dc01be","source_name":"Texas Healthtech Institute","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"ipeds-494694","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-423","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-b502d254efc658dc01be","source_row":423,"program_name":"Health Information Technology","cip_code":"51.0707.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-424","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-b502d254efc658dc01be","source_row":424,"program_name":"Business Accounting","cip_code":"52.0302.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-423","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-424","award_code":"A","footnote_numbers_json":"[]"}
+    ]
+  }
+}

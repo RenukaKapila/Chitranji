@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-9bf752dfc28c8b091e62","source_name":"Culinary Institute of America - San Antonio","sector":"Other Institutions Authorized by Certificate","institution_id":"thecb-ppi-culinary-institute-of-america-san-antonio-73bb1c2874","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-653","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-9bf752dfc28c8b091e62","source_row":653,"program_name":"Baking and Pastry Arts","cip_code":"12.0501.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-654","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-9bf752dfc28c8b091e62","source_row":654,"program_name":"Culinary Arts","cip_code":"12.0503.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-655","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-9bf752dfc28c8b091e62","source_row":655,"program_name":"Culinary Arts","cip_code":"52.0905.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-653","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-654","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-655","award_code":"B","footnote_numbers_json":"[]"}
+    ]
+  }
+}

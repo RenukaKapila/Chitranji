@@ -6,7 +6,7 @@
     ],
     "coverage": [
       {"institution_id":"thecb-ppi-mycomputercareer-north-houston-bf2dd7482e","domain":"directory","state":"directory_verified","notes":"Dated registry identity; institution/campus distinctions may need review."},
-      {"institution_id":"thecb-ppi-mycomputercareer-north-houston-bf2dd7482e","domain":"programs","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-mycomputercareer-north-houston-bf2dd7482e","domain":"programs","state":"starter","notes":"Dated THECB authorized-program inventory listings; full catalog requirements not loaded."},
       {"institution_id":"thecb-ppi-mycomputercareer-north-houston-bf2dd7482e","domain":"courses","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
       {"institution_id":"thecb-ppi-mycomputercareer-north-houston-bf2dd7482e","domain":"grading","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
       {"institution_id":"thecb-ppi-mycomputercareer-north-houston-bf2dd7482e","domain":"transfer","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},

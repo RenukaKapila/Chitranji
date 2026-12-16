@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-6b9ea729f9d6e92934ab","source_name":"MediSend College of Biomedical Engineering Technology","sector":"Other Institutions Authorized by Certificate","institution_id":"thecb-ppi-medisend-college-of-biomedical-engineering-technology-499e8bffa2","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-766","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-6b9ea729f9d6e92934ab","source_row":766,"program_name":"Biomedical Engineering Technology","cip_code":"15.0401.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-766","award_code":"A","footnote_numbers_json":"[]"}
+    ]
+  }
+}

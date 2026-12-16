@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-3b04d5a0d617df1dfa56","source_name":"Center for Advanced Legal Studies - Houston","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"ipeds-379782","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-38","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-3b04d5a0d617df1dfa56","source_row":38,"program_name":"Paralegal Studies","cip_code":"22.0302.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-39","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-3b04d5a0d617df1dfa56","source_row":39,"program_name":"Law and Business","cip_code":"22.9999.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-38","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-39","award_code":"B","footnote_numbers_json":"[]"}
+    ]
+  }
+}

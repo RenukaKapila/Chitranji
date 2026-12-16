@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-c22dc0675d8d91b5ad54","source_name":"American College of Acupuncture and Oriental Medicine - Houston","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"ipeds-429085","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-4","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c22dc0675d8d91b5ad54","source_row":4,"program_name":"Master of Integrative Healthcare Leadership","cip_code":"51.0701.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-5","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c22dc0675d8d91b5ad54","source_row":5,"program_name":"Master of Integrative Wellness Management","cip_code":"51.0701.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-6","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c22dc0675d8d91b5ad54","source_row":6,"program_name":"Acupuncture & Oriental Medicine (teach out)","cip_code":"51.3301.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-7","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c22dc0675d8d91b5ad54","source_row":7,"program_name":"Master of Acupuncture with a Chinese herbal medicine specialization","cip_code":"51.3301.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-8","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c22dc0675d8d91b5ad54","source_row":8,"program_name":"Acupuncture and Chinese Medicine (teach out)","cip_code":"51.3302.00","award_cells_json":"[\"\",\"\",\"\",\"\",\"P\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-9","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-c22dc0675d8d91b5ad54","source_row":9,"program_name":"Doctor of Acupunture with a Chinese herbal medicine specialization","cip_code":"51.3302.00","award_cells_json":"[\"\",\"\",\"\",\"\",\"P\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-4","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-5","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-6","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-7","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-8","award_code":"P","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-9","award_code":"P","footnote_numbers_json":"[]"}
+    ]
+  }
+}

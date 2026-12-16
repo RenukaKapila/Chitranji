@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-6e17e5ef149335441206","source_name":"Vet Tech Institute of Houston","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"ipeds-223472","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-493","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-6e17e5ef149335441206","source_row":493,"program_name":"Veterinary Technology","cip_code":"01.8301.","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-493","award_code":"A","footnote_numbers_json":"[]"}
+    ]
+  }
+}

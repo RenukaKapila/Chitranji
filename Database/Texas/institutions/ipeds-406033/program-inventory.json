@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-6d3d11a3b74c4d19764b","source_name":"Galen College of Nursing - San Antonio","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"ipeds-406033","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-150","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-6d3d11a3b74c4d19764b","source_row":150,"program_name":"Nursing: LVN/LPN to RN Bridge Program","cip_code":"51.3801.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-151","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-6d3d11a3b74c4d19764b","source_row":151,"program_name":"Nursing: Prelicensure Program Option","cip_code":"51.3801.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-150","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-151","award_code":"B","footnote_numbers_json":"[]"}
+    ]
+  }
+}

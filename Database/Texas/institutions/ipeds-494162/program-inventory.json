@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-83a4eed6e13b0c7a0872","source_name":"Arizona College of Nursing - Dallas","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"ipeds-494162","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-20","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-83a4eed6e13b0c7a0872","source_row":20,"program_name":"Nursing","cip_code":"51.3801.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-20","award_code":"B","footnote_numbers_json":"[]"}
+    ]
+  }
+}

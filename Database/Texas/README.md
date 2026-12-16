@@ -25,3 +25,9 @@ Each school's `registry.json` preserves source identity, status and match method
 `federal-completions.json` stores dated public CIP/award/major counts and flags. `minimum-credit-inventory.json` stores state minimum-credit observations. Do not combine complete degree plans, current inventory and historical completions without their evidence types. `report-selector.json` and the UTA `page-index.json` support incremental catalog research.
 
 Previous development tools, duplicate snapshots and build instructions remain available in Git history at commit `489180be4f2e378495cada5ac46bc9d03566fc4a`. The current database is the per-school JSON in this folder.
+
+## Additional authorized program inventory
+
+On December 16, 2026, the two remaining THECB Program Search sectors yielded **1,131 rows** across 186 source labels: 583 proprietary and 548 other authorized-by-certificate listings. 905 rows across 133 provider labels match existing Texas institution/campus records; 226 rows across 53 labels remain in registry/program-inventory-unmatched.json because location or identity is unresolved or outside Texas. These are raw listings, not new verified institutions. The six earlier sectors plus these two sectors contain 11,652 raw rows, including one blank program row. Two additional source CIP values are malformed. These source values are retained, not repaired or treated as validated program codes. The new snapshot is separate from the six-sector export and both remain traceable. No minimum credit-hours appear in this export.
+
+The [Texas Common Course Numbering System](https://tccns.org/download) publishes year-specific transfer matrices, but the 2026–27 download was not completed. The [THECB University Course Inventory](https://apps.highered.texas.gov/index.cfm?page=F0B8429E3C7589BA974E6B5A5C609D06) was located but the UTA Excel export did not return a download. These sources are collection priorities, not imported records.

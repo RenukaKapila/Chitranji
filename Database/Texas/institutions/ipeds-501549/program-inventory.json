@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-6f5e873d32697bff0111","source_name":"The Chicago School","sector":"Other Institutions Authorized by Certificate","institution_id":"ipeds-501549","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-937","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-6f5e873d32697bff0111","source_row":937,"program_name":"Clinical Psychology","cip_code":"42.2801.00","award_cells_json":"[\"\",\"\",\"\",\"D\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-938","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-6f5e873d32697bff0111","source_row":938,"program_name":"Industrial & Organizational Psychology","cip_code":"42.2804.00","award_cells_json":"[\"\",\"\",\"M\",\"D\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-939","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-6f5e873d32697bff0111","source_row":939,"program_name":"Applied Behavior Analysis","cip_code":"42.2814.00","award_cells_json":"[\"\",\"\",\"M\",\"D\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-940","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-6f5e873d32697bff0111","source_row":940,"program_name":"Clinical Mental Health Counseling","cip_code":"51.1508.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-937","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-938","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-938","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-939","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-939","award_code":"D","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-940","award_code":"M","footnote_numbers_json":"[]"}
+    ]
+  }
+}

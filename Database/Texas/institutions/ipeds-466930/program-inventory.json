@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-fcbd375e2f6cb0c19ed5","source_name":"Chamberlain University - Houston","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"ipeds-466930","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-48","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-fcbd375e2f6cb0c19ed5","source_row":48,"program_name":"Nursing","cip_code":"51.3801.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-48","award_code":"B","footnote_numbers_json":"[]"}
+    ]
+  }
+}

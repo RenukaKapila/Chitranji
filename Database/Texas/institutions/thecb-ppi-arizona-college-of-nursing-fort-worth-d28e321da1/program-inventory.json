@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-afe81f94f36d7c46afcf","source_name":"Arizona College of Nursing - Fort Worth","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"thecb-ppi-arizona-college-of-nursing-fort-worth-d28e321da1","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-21","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-afe81f94f36d7c46afcf","source_row":21,"program_name":"Nursing","cip_code":"51.3801.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-21","award_code":"B","footnote_numbers_json":"[]"}
+    ]
+  }
+}

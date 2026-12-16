@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-618b47d0529849e34d8e","source_name":"American University - Irving","sector":"Other Institutions Authorized by Certificate","institution_id":"thecb-ppi-american-university-irving-urban-teachers-c4c9f55714","parent_institution_id":null,"match_method":"reviewed_alias"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-590","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-618b47d0529849e34d8e","source_row":590,"program_name":"Elementary Education and Teaching","cip_code":"13.1202.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-591","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-618b47d0529849e34d8e","source_row":591,"program_name":"Secondary Education and Teaching","cip_code":"13.1205.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-590","award_code":"M","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-591","award_code":"M","footnote_numbers_json":"[]"}
+    ]
+  }
+}

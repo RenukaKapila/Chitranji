@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-d7da094b4b28c0ff6e77","source_name":"Lincoln College of Technology - Houston","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"ipeds-501619","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-182","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-d7da094b4b28c0ff6e77","source_row":182,"program_name":"Air Conditioning, Refrigeration, and Heating Systems Technology Service Management","cip_code":"15.0501.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-183","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-d7da094b4b28c0ff6e77","source_row":183,"program_name":"Electrical and Electronic Systems Technology Service Management","cip_code":"46.0302.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null},
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-184","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-d7da094b4b28c0ff6e77","source_row":184,"program_name":"Automotive Service Management Technology","cip_code":"47.0604.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-182","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-183","award_code":"A","footnote_numbers_json":"[]"},
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-184","award_code":"A","footnote_numbers_json":"[]"}
+    ]
+  }
+}

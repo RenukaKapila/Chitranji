@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-ae4e2b826e28b253e5fe","source_name":"The College of Health Care Professions - Houston Med Center","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"ipeds-379746","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-437","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-ae4e2b826e28b253e5fe","source_row":437,"program_name":"Health and Medical Administrative Services Comletion Program","cip_code":"51.0799.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-437","award_code":"A","footnote_numbers_json":"[]"}
+    ]
+  }
+}

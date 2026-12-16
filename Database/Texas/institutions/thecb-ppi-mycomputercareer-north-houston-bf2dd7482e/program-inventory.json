@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-181094c6d310bd1db7fb","source_name":"MyComputerCareer at North Houston","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"thecb-ppi-mycomputercareer-north-houston-bf2dd7482e","parent_institution_id":null,"match_method":"reviewed_alias"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-189","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-181094c6d310bd1db7fb","source_row":189,"program_name":"Network Administration and Cyber Security","cip_code":"11.1002.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-189","award_code":"A","footnote_numbers_json":"[]"}
+    ]
+  }
+}

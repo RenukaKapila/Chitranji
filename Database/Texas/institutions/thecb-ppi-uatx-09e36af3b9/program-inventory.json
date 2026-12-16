@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-28f4ff57258fd09a0e8f","source_name":"UATX","sector":"Other Institutions Authorized by Certificate","institution_id":"thecb-ppi-uatx-09e36af3b9","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-944","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-28f4ff57258fd09a0e8f","source_row":944,"program_name":"Liberal Studies","cip_code":"24.0101.00","award_cells_json":"[\"\",\"B\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-944","award_code":"B","footnote_numbers_json":"[]"}
+    ]
+  }
+}

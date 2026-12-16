@@ -6,7 +6,7 @@
     ],
     "coverage": [
       {"institution_id":"thecb-ppi-texas-healthtech-institute-houston-f797005a7a","domain":"directory","state":"directory_verified","notes":"Dated registry identity; institution/campus distinctions may need review."},
-      {"institution_id":"thecb-ppi-texas-healthtech-institute-houston-f797005a7a","domain":"programs","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
+      {"institution_id":"thecb-ppi-texas-healthtech-institute-houston-f797005a7a","domain":"programs","state":"starter","notes":"Dated THECB authorized-program inventory listings; full catalog requirements not loaded."},
       {"institution_id":"thecb-ppi-texas-healthtech-institute-houston-f797005a7a","domain":"courses","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
       {"institution_id":"thecb-ppi-texas-healthtech-institute-houston-f797005a7a","domain":"grading","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},
       {"institution_id":"thecb-ppi-texas-healthtech-institute-houston-f797005a7a","domain":"transfer","state":"not_loaded","notes":"Not loaded; no automated academic conclusion."},

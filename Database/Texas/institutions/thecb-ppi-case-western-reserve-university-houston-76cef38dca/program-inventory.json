@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-e1a527788bda624fec6d","source_name":"Case Western Reserve University - Houston","sector":"Other Institutions Authorized by Certificate","institution_id":"thecb-ppi-case-western-reserve-university-houston-76cef38dca","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-633","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-e1a527788bda624fec6d","source_row":633,"program_name":"Anesthesiology","cip_code":"51.0809.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-633","award_code":"M","footnote_numbers_json":"[]"}
+    ]
+  }
+}

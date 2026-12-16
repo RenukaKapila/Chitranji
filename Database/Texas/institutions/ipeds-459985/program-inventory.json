@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-76bf6d3326c7050f5798","source_name":"Southern Careers Institute - Harlingen","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"ipeds-459985","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-302","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-76bf6d3326c7050f5798","source_row":302,"program_name":"Management","cip_code":"52.0201.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-302","award_code":"A","footnote_numbers_json":"[]"}
+    ]
+  }
+}

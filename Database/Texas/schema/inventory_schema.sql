@@ -9,7 +9,7 @@ CREATE TABLE IF NOT EXISTS inventory_snapshots (
 );
 CREATE TABLE IF NOT EXISTS inventory_institutions (
  id TEXT PRIMARY KEY, source_name TEXT NOT NULL UNIQUE, sector TEXT NOT NULL, institution_id TEXT REFERENCES institutions(id),
- parent_institution_id TEXT REFERENCES institutions(id), match_method TEXT NOT NULL CHECK(match_method IN ('exact','normalized','reviewed_alias','new_source_identity'))
+ parent_institution_id TEXT REFERENCES institutions(id), match_method TEXT NOT NULL CHECK(match_method IN ('exact','normalized','reviewed_alias','new_source_identity','location_review'))
 );
 CREATE TABLE IF NOT EXISTS inventory_program_listings (
  id TEXT PRIMARY KEY, snapshot_id TEXT NOT NULL REFERENCES inventory_snapshots(id), inventory_institution_id TEXT NOT NULL REFERENCES inventory_institutions(id),
@@ -37,5 +37,5 @@ CREATE VIEW IF NOT EXISTS inventory_search AS SELECT p.id,p.snapshot_id,i.source
 DROP VIEW IF EXISTS institution_directory;
 CREATE VIEW institution_directory AS SELECT i.id,i.name,i.category,i.status,i.roster_report_year,
  (SELECT COUNT(*) FROM programs p WHERE p.institution_id=i.id) AS detailed_program_records,
- (SELECT COUNT(*) FROM inventory_program_listings pl JOIN inventory_institutions ii ON ii.id=pl.inventory_institution_id WHERE ii.institution_id=i.id AND pl.snapshot_id=(SELECT id FROM inventory_snapshots ORDER BY retrieved_date DESC,id DESC LIMIT 1)) AS inventory_listing_rows
+ (SELECT COUNT(*) FROM inventory_program_listings pl JOIN inventory_institutions ii ON ii.id=pl.inventory_institution_id WHERE ii.institution_id=i.id AND pl.program_name<>'' AND pl.snapshot_id=(SELECT s.id FROM inventory_snapshots s WHERE EXISTS (SELECT 1 FROM inventory_program_listings q JOIN inventory_institutions z ON z.id=q.inventory_institution_id WHERE q.snapshot_id=s.id AND z.sector=ii.sector) ORDER BY s.retrieved_date DESC,s.id DESC LIMIT 1)) AS inventory_listing_rows
  FROM institutions i;

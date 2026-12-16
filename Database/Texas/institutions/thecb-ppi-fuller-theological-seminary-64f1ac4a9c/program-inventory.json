@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-e720c4fdf3cad57d985f","source_name":"Fuller Theological Seminary","sector":"Other Institutions Authorized by Certificate","institution_id":"thecb-ppi-fuller-theological-seminary-64f1ac4a9c","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-736","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-e720c4fdf3cad57d985f","source_row":736,"program_name":"Marriage and Family Therapy","cip_code":"51.1505.00","award_cells_json":"[\"\",\"\",\"\",\"D\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-736","award_code":"D","footnote_numbers_json":"[]"}
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-0355943b27752954db7c","source_name":"Case Western Reserve University - Austin","sector":"Other Institutions Authorized by Certificate","institution_id":"thecb-ppi-case-western-reserve-university-austin-552bdd86b3","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-632","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-0355943b27752954db7c","source_row":632,"program_name":"Anesthesiology","cip_code":"51.0809.00","award_cells_json":"[\"\",\"\",\"M\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-632","award_code":"M","footnote_numbers_json":"[]"}
+    ]
+  }
+}

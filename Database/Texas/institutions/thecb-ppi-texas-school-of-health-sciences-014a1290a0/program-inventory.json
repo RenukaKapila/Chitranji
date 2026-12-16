@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "tables": {
+    "inventory_institutions": [
+      {"id":"thecb-authorized-9615259f5e3287761bbd","source_name":"Texas School of Health Sciences","sector":"For Profit Colleges & Universities Authorized by Certificate","institution_id":"thecb-ppi-texas-school-of-health-sciences-014a1290a0","parent_institution_id":null,"match_method":"exact"}
+    ],
+    "inventory_program_listings": [
+      {"id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-427","snapshot_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3","inventory_institution_id":"thecb-authorized-9615259f5e3287761bbd","source_row":427,"program_name":"Nursing","cip_code":"51.3801.00","award_cells_json":"[\"A\",\"\",\"\",\"\",\"\"]","minimum_credit_hours":null}
+    ],
+    "inventory_awards": [
+      {"listing_id":"thecb-authorized-programs-2026-12-16-7fa6099a7be3-427","award_code":"A","footnote_numbers_json":"[]"}
+    ]
+  }
+}

@@ -9,7 +9,7 @@
     ],
     "coverage": [
       {"institution_id":"western-governors-university-texas","domain":"directory","state":"directory_verified","notes":"Identity from FY2025 report; not a live registry."},
-      {"institution_id":"western-governors-university-texas","domain":"programs","state":"not_loaded","notes":"No automated conclusions; manually verify."},
+      {"institution_id":"western-governors-university-texas","domain":"programs","state":"starter","notes":"Dated THECB authorized-program inventory listings; full catalog requirements not loaded."},
       {"institution_id":"western-governors-university-texas","domain":"courses","state":"not_loaded","notes":"No automated conclusions; manually verify."},
       {"institution_id":"western-governors-university-texas","domain":"grading","state":"not_loaded","notes":"No automated conclusions; manually verify."},
       {"institution_id":"western-governors-university-texas","domain":"transfer","state":"not_loaded","notes":"No automated conclusions; manually verify."},
