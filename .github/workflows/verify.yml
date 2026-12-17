@@ -1,0 +1,72 @@
+name: Texas data verification
+
+on:
+  pull_request:
+    paths: ['App/**', 'Database/**', '.github/workflows/verify.yml']
+  push:
+    branches: [main]
+    paths: ['App/**', 'Database/**', '.github/workflows/verify.yml']
+  schedule:
+    - cron: '23 13 1 * *'
+  workflow_dispatch:
+    inputs:
+      release_year:
+        description: 'Optional NCES release year; blank probes latest available pair'
+        type: string
+        default: ''
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: texas-verification-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Install locked frontend dependencies
+        if: hashFiles('App/package-lock.json') != ''
+        run: npm --prefix App ci --ignore-scripts --omit=optional
+      - name: Audit frontend dependencies
+        if: hashFiles('App/package-lock.json') != ''
+        run: npm --prefix App audit --omit=optional --ignore-scripts --audit-level=high
+      - name: Build verified public data
+        run: python3 App/build.py
+      - name: Run Python gates and API tests
+        run: npm --prefix App test
+  review-official:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    needs: validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Stage official release without publishing
+        env:
+          RELEASE_YEAR: ${{ inputs.release_year }}
+        run: |
+          if [ -n "$RELEASE_YEAR" ]; then
+            python3 App/sync_official.py --year "$RELEASE_YEAR"
+          else
+            python3 App/sync_official.py --latest
+          fi
+          git diff --exit-code -- App Database
+      - name: Retain quarantined review for human inspection
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: texas-quarantined-official-review
+          path: App/.cache/review/*/review-*.json
+          if-no-files-found: error
+          retention-days: 7
