@@ -1,0 +1,47 @@
+{
+  "format_version": 1,
+  "tables": {
+    "courses": [
+      {
+        "id": "tccd-math-2413",
+        "institution_id": "tccd",
+        "code": "MATH 2413"
+      },
+      {
+        "id": "tccd-math-2414",
+        "institution_id": "tccd",
+        "code": "MATH 2414"
+      }
+    ],
+    "transfer_equivalencies": [
+      {
+        "id": "tccd-uta-math-2413-2026",
+        "sending_course_id": "tccd-math-2413",
+        "receiving_course_id": "uta-math-1426",
+        "receiving_institution_id": "uta",
+        "catalog_id": "uta-2026-2027",
+        "status": "conditional",
+        "min_grade": null,
+        "applicable_program_version_id": null,
+        "valid_from": null,
+        "valid_to": null,
+        "source_observation_id": 36,
+        "notes": "Common course number MATH 2413 in UTA course catalog (observation 36), TCC course and four hours (37); registrar approval required (8). Not a transfer award."
+      },
+      {
+        "id": "tccd-uta-math-2414-2026",
+        "sending_course_id": "tccd-math-2414",
+        "receiving_course_id": "uta-math-2425",
+        "receiving_institution_id": "uta",
+        "catalog_id": "uta-2026-2027",
+        "status": "conditional",
+        "min_grade": null,
+        "applicable_program_version_id": null,
+        "valid_from": null,
+        "valid_to": null,
+        "source_observation_id": 36,
+        "notes": "Common course number MATH 2414 in UTA course catalog (36), TCC course and four hours (38); registrar approval required (8). Not a transfer award."
+      }
+    ]
+  }
+}

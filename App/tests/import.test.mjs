@@ -42,3 +42,4 @@ test("extracts fields from a real generated text-based PDF using pinned PDF.js",
  const task=pdfjs.getDocument({data:new Uint8Array(Buffer.from(pdf)),stopAtErrors:true,isEvalSupported:false,enableXfa:false,disableFontFace:true,useWasm:false});
  try{const doc=await task.promise;assert.equal(doc.numPages,1);const page=await doc.getPage(1);const result=interpretAcademicLines(textLines((await page.getTextContent()).items,1));assert.equal(result.courses[0].code,"MATH 3313");assert.equal(result.courses[0].grade,"A");assert.equal(result.candidates.gpa.value,3.25);assert.equal(result.candidates.gpaHours.value,45)}finally{await task.destroy()}
 });
+

@@ -87,9 +87,9 @@
       <div class="page-head"><div><h1>Import academic PDF</h1><p class="lead">Extract course candidates and explicitly labeled academic totals from a text-based transcript or degree audit. Review the results against your original file.</p></div></div>
       <div class="privacy-note"><strong>Private by design.</strong> Your PDF is processed in this browser only. It is not sent to an API, GitHub, or any external AI service. Nothing is saved after refresh.</div>
       <section class="panel form-panel import-panel">
-        <h2>Choose your file</h2><p class="muted small">PDF only · up to 10 MB and 30 pages · scanned documents and encrypted PDFs are not supported.</p>
+        <h2>Choose your file</h2><p class="muted small">PDF only · up to 10 MB and 30 pages · English scanned pages use local OCR; encrypted PDFs are not supported.</p>
         <label for="academic-pdf">Transcript or degree audit</label><input id="academic-pdf" type="file" accept=".pdf,application/pdf">
-        <div class="import-actions"><button id="extract-pdf" class="primary">Extract fields</button><button id="clear-import" class="secondary">Clear private import</button></div>
+        <label for="import-layout">Document format</label><select id="import-layout"><option value="generic">General transcript / degree audit</option><option value="uta">UTA / PeopleSoft-style template (review required)</option></select><div class="import-actions"><button id="extract-pdf" class="primary">Extract fields</button><button id="review-manually" class="secondary">Enter manually</button><button id="clear-import" class="secondary">Clear private import</button></div>
         <p id="import-status" class="notice" role="status">Select a PDF to begin.</p>
       </section>
       <section id="import-review" class="panel form-panel import-panel" hidden>
@@ -107,7 +107,10 @@
         <div class="import-actions"><button id="apply-gpa" class="primary" disabled>Use confirmed GPA totals</button><button id="apply-degree" class="secondary" disabled>Use confirmed degree credits</button></div>
         <p id="import-apply-status" role="status" class="small muted"></p>
         <h3>Course candidates</h3><p class="muted small">These rows are a review aid, not an official transcript or degree audit. They are not counted automatically; repeat attempts, substitutions and transfer rules need separate verification.</p>
-        <div id="import-warnings" class="import-warnings"></div><div id="import-courses" class="import-scroll"></div>
+        <div id="import-warnings" class="import-warnings"></div><div id="import-courses" class="import-scroll"></div><button id="add-review-row" class="ghost">Add course manually</button>
+        <div class="import-actions"><button id="use-reviewed-courses" class="secondary">Match checked courses to selected school</button></div>
+        <p class="small muted">Check only completed courses officially belonging to the selected school. For coursework from another school, use transfer review instead.</p>
+        <hr><h3>Transfer credit review</h3><label for="transfer-from">Sending institution</label><select id="transfer-from"><option value="">Choose receiving college first</option></select><button id="evaluate-transfer" class="secondary">Evaluate checked rows</button><div id="transfer-results" aria-live="polite"></div>
       </section>
     </section>
     <section id="gpa" class="view" hidden>
@@ -120,7 +123,9 @@
     </section>
     <section id="graduation" class="view" hidden>
       <div class="page-head"><div><p class="kicker">Plan your progress</p><h1>Degree planner</h1><p class="lead">Track an available catalog outline, not an automatically certified graduation audit.</p></div></div>
-      <div class="planner-grid"><section class="panel form-panel"><h2 id="degree-school"></h2><button data-go="import" class="ghost context-link">Import degree audit PDF →</button><button data-go="explore" class="ghost context-link">Choose or change school →</button><div id="plan-options"></div><div id="plan-content"></div></section><aside class="panel result-panel"><p class="kicker">Credit progress</p><div id="degree-target" class="metric"><span>Catalog credit target</span><strong>—</strong></div><label for="applied-credits">Credits already confirmed applicable</label><input id="applied-credits" type="number" min="0" max="1000" step=".5" placeholder="Enter approved credits"><progress class="progress-track" id="progress-bar" max="100" value="0" aria-label="Estimated credit progress"></progress><p id="degree-progress" class="muted">Select an available plan.</p><p class="notice">Credit totals alone do not establish eligibility. Verify core, residency, required courses, major grades, and catalog-specific rules with your advisor.</p></aside></div>
+      <div class="planner-grid"><section class="panel form-panel"><h2 id="degree-school"></h2><button data-go="import" class="ghost context-link">Import degree audit PDF →</button><button data-go="explore" class="ghost context-link">Choose or change school →</button><div id="plan-options"></div><div id="plan-content"></div>
+        <hr><h2>Course requirement matching</h2><p class="small muted">Only student-reviewed completed records are matched; unresolved choices and policies remain open.</p><button data-go="import" class="secondary">Import or review completed courses</button><div id="match-results" aria-live="polite"></div>
+        <hr><h2>Suggested semester sequence</h2><label for="term-limit">Maximum credits per semester</label><input id="term-limit" type="number" min="1" max="24" value="15"><button id="calculate-terms" class="secondary">Build suggested sequence</button><div id="term-results" aria-live="polite"></div></section><aside class="panel result-panel"><p class="kicker">Credit progress</p><div id="degree-target" class="metric"><span>Catalog credit target</span><strong>—</strong></div><label for="applied-credits">Credits already confirmed applicable</label><input id="applied-credits" type="number" min="0" max="1000" step=".5" placeholder="Enter approved credits"><progress class="progress-track" id="progress-bar" max="100" value="0" aria-label="Estimated credit progress"></progress><p id="degree-progress" class="muted">Select an available plan.</p><p class="notice">Credit totals alone do not establish eligibility. Verify core, residency, required courses, major grades, and catalog-specific rules with your advisor.</p></aside></div>
     </section>
     <section id="sources" class="view" hidden>
       <div class="page-head"><div><p class="kicker">Transparency by design</p><h1>Data &amp; trust</h1><p class="lead">Every displayed record has a source trail. Evidence has different meanings.</p></div></div>
@@ -131,3 +136,4 @@
   </main>
 </div>
 </body></html>
+

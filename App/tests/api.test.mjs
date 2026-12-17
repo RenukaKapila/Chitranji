@@ -60,3 +60,4 @@ test("PDF importer assets are same-origin and no upload endpoint exists",async()
  assert.equal((await fetch("/pdfjs-license.txt")).status,200);
  assert.equal((await fetch("/api/v1/import","POST")).status,405);
 });
+
