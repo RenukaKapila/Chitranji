@@ -35,3 +35,7 @@ The [Texas Common Course Numbering System](https://tccns.org/download) publishes
 ## Grading policy expansion
 
 The database now includes undergraduate GPA scales for UTA and ten additional institutions with current public guidance: TCC, UT Austin, Texas A&M College Station, UT Dallas, UT San Antonio, Texas Woman’s, Rice, UNT, Texas State and Texas Tech. Baylor is retained separately as historical 2025–26 evidence only. UNT and Texas State are explicitly dated registrar snapshots, not verified catalog editions. Scale precision, excluded symbols and known repeat rules are institution-specific; unknown cases remain unknown. These are starter academic policies, not independently certified GPA audits or program-level graduation rules. A passing grade does not necessarily satisfy a program requirement.
+
+## Official refresh review
+
+The existing IPEDS releases are the approved comparison baseline. The app's quarantine importer checks canonical data integrity before comparing an explicit new download with that baseline. It reports source archive fingerprints, new/changed/missing federal identities, retained state identity leads, and completion-key differences. No quarantined record is copied into this database automatically. State authorization evidence and institution catalogs still require independent, current review. Historical completions never establish current offerings or degree requirements.

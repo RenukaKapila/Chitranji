@@ -30,4 +30,51 @@ class Gates(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"CSV schema"):list(sync.archive_rows(buf.getvalue(),sync.HD_FIELDS))
     def test_bad_archive_rejected(self):
         with self.assertRaises(zipfile.BadZipFile):list(sync.archive_rows(b"not zip",sync.HD_FIELDS))
+
+class BaselineReview(unittest.TestCase):
+    def setUp(self):
+        self.known = {
+            "registry_snapshots": [{"id":"ipeds-hd2025-a", "source_year":2025, "record_count":2, "original_sha256":"a"}],
+            "registry_records": [
+                {"snapshot_id":"ipeds-hd2025-a","source_key":"123456","source_name":"Example College","city":"Dallas","zip":"75001","institution_id":"example"},
+                {"snapshot_id":"ipeds-hd2025-a","source_key":"234567","source_name":"Other College","city":"Austin","zip":"73301","institution_id":"other"},
+                {"snapshot_id":"thecb-ppi-2026","state":"TX","institution_id":"example","source_name":"Example College","registry_status":"texas_authorized_address"}],
+            "federal_completion_snapshots":[{"id":"c2025","directory_snapshot_id":"ipeds-hd2025-a","original_sha256":"b","detailed_rows":2}],
+            "federal_completion_records":[
+                {"snapshot_id":"c2025","unitid":"123456","cip_code":"01.0101","award_level":5,"major_number":1,"completion_count":8,"reporting_flag":"R"},
+                {"snapshot_id":"c2025","unitid":"234567","cip_code":"01.0101","award_level":5,"major_number":1,"completion_count":2,"reporting_flag":"R"}],
+        }
+        self.directory={"123456":{"INSTNM":"Example College","CITY":"Dallas","ZIP":"75002"},
+                        "345678":{"INSTNM":"New College","CITY":"Houston","ZIP":"77001"}}
+        self.rows=[{"UNITID":"123456","CIPCODE":"01.0101","AWLEVEL":"5","MAJORNUM":"1","CTOTALT":"9","XCTOTALT":"R"},
+                   {"UNITID":"345678","CIPCODE":"01.0101","AWLEVEL":"5","MAJORNUM":"1","CTOTALT":"3","XCTOTALT":"R"},
+                   {"UNITID":"123456","CIPCODE":"99","AWLEVEL":"5","MAJORNUM":"1","CTOTALT":"9","XCTOTALT":"R"}]
+    def review(self, year=2025):
+        return sync.review_baseline(self.known,self.directory,self.rows,year,{"directory_sha256":"a","completion_sha256":"different"})
+    def test_same_release_comparison(self):
+        review=self.review()
+        self.assertEqual(review["comparison_kind"],"same_release_revision")
+        self.assertEqual(review["archive_hash_matches"],{"directory":True,"completions":False})
+        self.assertEqual(review["counts"]["identity_issues"],3)
+        self.assertEqual(review["counts"]["changed_canonical_keys"],1)
+        self.assertEqual(review["counts"]["missing_canonical_keys"],1)
+        self.assertEqual(review["counts"]["additional_raw_keys"],1)
+        change=review["identity_review"][0]
+        self.assertEqual(change["type"],"identity_change")
+        self.assertEqual(change["prior_state_evidence"][0]["snapshot"],"thecb-ppi-2026")
+        self.assertEqual(review["completion_review"]["changed_canonical_keys"][0]["incoming"],(9,"R"))
+    def test_cross_year_does_not_claim_hash_mismatch(self):
+        review=self.review(2026)
+        self.assertEqual(review["comparison_kind"],"cross_year_change")
+        self.assertEqual(review["archive_hash_matches"],{"directory":None,"completions":None})
+    def test_count_mismatch_rejected(self):
+        self.known["federal_completion_snapshots"][0]["detailed_rows"]=3
+        with self.assertRaisesRegex(ValueError,"Baseline completion count mismatch"):self.review()
+    def test_ambiguous_baseline_rejected(self):
+        self.known["registry_snapshots"].append(dict(self.known["registry_snapshots"][0]))
+        with self.assertRaisesRegex(ValueError,"Ambiguous"):self.review()
+    def test_duplicate_key_rejected(self):
+        self.known["federal_completion_records"].append(self.known["federal_completion_records"][0])
+        with self.assertRaisesRegex(ValueError,"Duplicate baseline completion"):self.review()
+
 if __name__=="__main__":unittest.main()
