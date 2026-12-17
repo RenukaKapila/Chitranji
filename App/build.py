@@ -147,7 +147,16 @@ def main():
     p=argparse.ArgumentParser();p.add_argument("--database",type=Path,default=ROOT.parent/"Database"/"Texas");p.add_argument("--out",type=Path,default=ROOT/"dist"/"server"/"index.js");args=p.parse_args()
     data=compile_data(args.database)
     # Use JSON encoding for literal assets/data instead of evaluating input.
-    assets={name:(ROOT/"public"/name).read_text(encoding="utf-8") for name in ["index.html","styles.css","app.js"]}
+    assets={name:(ROOT/"public"/name).read_text(encoding="utf-8") for name in ["index.html","styles.css","app.js","academic-import.mjs"]}
+    pdfjs=ROOT/"node_modules"/"pdfjs-dist"
+    try:
+        package=json.loads((pdfjs/"package.json").read_text(encoding="utf-8"))
+        if package.get("version")!="6.5.438":raise ValueError("Unexpected PDF.js dependency version")
+        for name in ["pdf.min.mjs","pdf.worker.min.mjs"]:
+            assets[name]=(pdfjs/"build"/name).read_text(encoding="utf-8")
+        assets["pdfjs-license.txt"]=(pdfjs/"LICENSE").read_text(encoding="utf-8")
+    except FileNotFoundError as exc:
+        raise SystemExit("Install locked dependencies: npm --prefix App ci --ignore-scripts --omit=optional") from exc
     text="const DATA = "+json.dumps(data,ensure_ascii=False,separators=(",",":"))+";\nconst ASSETS = "+json.dumps(assets,ensure_ascii=False,separators=(",",":"))+";\n"+(ROOT/"worker.js").read_text(encoding="utf-8")
     args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(text,encoding="utf-8")
     print(json.dumps({**data["release"],"worker_bytes":args.out.stat().st_size,"sha256":hashlib.sha256(args.out.read_bytes()).hexdigest()},indent=2))

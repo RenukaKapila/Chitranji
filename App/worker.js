@@ -45,8 +45,8 @@ export default {async fetch(request){
   if(url.pathname.startsWith("/api/v1/")){
     try{const response=api(url.pathname.slice(8).replace(/\/$/,""),url.searchParams);return request.method==="HEAD"?new Response(null,{status:response.status,headers:response.headers}):response}catch(e){return err(e.message==="limit and offset must be nonnegative integers"?e.message:"Unable to process this request",400)}
   }
-  const map={"/":"index.html","/index.html":"index.html","/styles.css":"styles.css","/app.js":"app.js"};
+  const map={"/":"index.html","/index.html":"index.html","/styles.css":"styles.css","/app.js":"app.js","/academic-import.mjs":"academic-import.mjs","/pdf.min.mjs":"pdf.min.mjs","/pdf.worker.min.mjs":"pdf.worker.min.mjs","/pdfjs-license.txt":"pdfjs-license.txt"};
   if(!Object.hasOwn(map,url.pathname))return new Response("Not found",{status:404,headers});
-  const file=map[url.pathname],type=file.endsWith(".css")?"text/css":file.endsWith(".js")?"text/javascript":"text/html";
-  return new Response(request.method==="HEAD"?null:ASSETS[file],{headers:{...headers,"Content-Type":type+"; charset=utf-8","Cache-Control":"no-cache","Content-Security-Policy":"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'self'"}});
+  const file=map[url.pathname],type=file.endsWith(".css")?"text/css":(file.endsWith(".js")||file.endsWith(".mjs"))?"text/javascript":file.endsWith(".txt")?"text/plain":"text/html";
+  return new Response(request.method==="HEAD"?null:ASSETS[file],{headers:{...headers,"Content-Type":type+"; charset=utf-8","Cache-Control":"no-cache","Content-Security-Policy":"default-src 'self'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'self'"}});
 }};

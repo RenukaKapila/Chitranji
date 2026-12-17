@@ -16,6 +16,7 @@
     <nav aria-label="Main navigation">
       <button class="navbtn active" data-view="home" aria-current="page"><span aria-hidden="true">⌂</span> Overview</button>
       <button class="navbtn" data-view="explore"><span aria-hidden="true">▤</span> Explore schools</button>
+      <button class="navbtn" data-view="import"><span aria-hidden="true">⇧</span> Import PDF</button>
       <button class="navbtn" data-view="gpa"><span aria-hidden="true">∑</span> GPA planner</button>
       <button class="navbtn" data-view="graduation"><span aria-hidden="true">◇</span> Degree planner</button>
       <button class="navbtn" data-view="sources"><span aria-hidden="true">◉</span> Data &amp; trust</button>
@@ -44,7 +45,7 @@
           <button id="home-school-select" class="welcome-link">Explore colleges <span aria-hidden="true">→</span></button>
         </div>
       </div>
-      <div class="section-heading"><h2>Your academic tools</h2></div>
+      <div class="section-heading"><h2>Your academic tools</h2><button data-go="import" class="secondary">Import academic PDF</button></div>
       <div class="tool-grid">
         <article class="tool-card">
           <div class="tool-symbol gpa-symbol" aria-hidden="true">∑</div>
@@ -82,17 +83,44 @@
         <section class="school-detail panel" id="school-detail" aria-live="polite"><div class="loading">Choose a school to see its programs and academic evidence.</div></section>
       </div>
     </section>
+    <section id="import" class="view" hidden>
+      <div class="page-head"><div><h1>Import academic PDF</h1><p class="lead">Extract course candidates and explicitly labeled academic totals from a text-based transcript or degree audit. Review the results against your original file.</p></div></div>
+      <div class="privacy-note"><strong>Private by design.</strong> Your PDF is processed in this browser only. It is not sent to an API, GitHub, or any external AI service. Nothing is saved after refresh.</div>
+      <section class="panel form-panel import-panel">
+        <h2>Choose your file</h2><p class="muted small">PDF only · up to 10 MB and 30 pages · scanned documents and encrypted PDFs are not supported.</p>
+        <label for="academic-pdf">Transcript or degree audit</label><input id="academic-pdf" type="file" accept=".pdf,application/pdf">
+        <div class="import-actions"><button id="extract-pdf" class="primary">Extract fields</button><button id="clear-import" class="secondary">Clear private import</button></div>
+        <p id="import-status" class="notice" role="status">Select a PDF to begin.</p>
+      </section>
+      <section id="import-review" class="panel form-panel import-panel" hidden>
+        <div class="section-heading"><div><h2>Review extracted fields</h2><p class="muted small" id="import-summary"></p></div></div>
+        <p id="import-school" class="muted"></p><button data-go="explore" class="ghost context-link">Choose or change school →</button>
+        <h3>Academic totals</h3>
+        <div class="import-totals">
+          <div><label for="import-gpa">Cumulative GPA</label><input id="import-gpa" type="number" min="0" max="10" step=".0001"><p id="import-gpa-evidence" class="small muted"></p></div>
+          <div><label for="import-hours">Cumulative GPA hours</label><input id="import-hours" type="number" min="0" max="1000" step=".001"><p id="import-hours-evidence" class="small muted"></p></div>
+          <div><label for="import-applied">Degree credits applied</label><input id="import-applied" type="number" min="0" max="1000" step=".001"><p id="import-applied-evidence" class="small muted"></p></div>
+        </div>
+        <p class="small muted">Earned credits, transfer credits and attempted hours are not automatically treated as degree-applicable or GPA hours.</p>
+        <label for="import-plan">Catalog plan for applied credits (optional)</label><select id="import-plan"><option value="">Choose a catalog plan</option></select>
+        <label class="import-confirm"><input id="confirm-import" type="checkbox"> I have selected the correct school and checked the totals against my original academic record. Applied credits, if entered, are confirmed for the intended catalog plan.</label>
+        <div class="import-actions"><button id="apply-gpa" class="primary" disabled>Use confirmed GPA totals</button><button id="apply-degree" class="secondary" disabled>Use confirmed degree credits</button></div>
+        <p id="import-apply-status" role="status" class="small muted"></p>
+        <h3>Course candidates</h3><p class="muted small">These rows are a review aid, not an official transcript or degree audit. They are not counted automatically; repeat attempts, substitutions and transfer rules need separate verification.</p>
+        <div id="import-warnings" class="import-warnings"></div><div id="import-courses" class="import-scroll"></div>
+      </section>
+    </section>
     <section id="gpa" class="view" hidden>
       <div class="page-head"><div><p class="kicker">Your academic progress</p><h1>GPA planner</h1><p class="lead">Estimate your semester and cumulative GPA using your school’s reviewed grade scale.</p></div></div>
       <div class="privacy-note"><strong>Private by design.</strong> Your grades are calculated in this page only, never sent to the API or saved to GitHub. They disappear when this page is closed or refreshed.</div>
-      <div class="planner-grid"><section class="panel form-panel"><h2>School &amp; grade scale</h2><p id="gpa-school"></p><button data-go="explore" class="ghost context-link">Choose or change school →</button><div id="grade-scale" class="scale"></div><p id="gpa-policy" class="muted"></p><div id="grade-source"></div><hr>
+      <div class="planner-grid"><section class="panel form-panel"><h2>School &amp; grade scale</h2><p id="gpa-school"></p><button data-go="import" class="ghost context-link">Import prior GPA from PDF →</button><button data-go="explore" class="ghost context-link">Choose or change school →</button><div id="grade-scale" class="scale"></div><p id="gpa-policy" class="muted"></p><div id="grade-source"></div><hr>
         <h3>Previous academic record (optional)</h3><div class="two-cols"><div><label for="prior-gpa">Current cumulative GPA</label><input id="prior-gpa" type="number" min="0" max="4" step=".001" placeholder="e.g. 3.25"></div><div><label for="prior-credits">Prior GPA credit hours</label><input id="prior-credits" type="number" min="0" max="1000" step=".5" placeholder="e.g. 45"></div></div>
         <h3>Planned courses</h3><div id="course-rows"></div><button id="add-course" class="secondary">Add course</button><button id="clear-courses" class="ghost">Clear entries</button><p class="small muted">Repeated courses, academic forgiveness, transfer grades and incomplete grades may have special rules. This estimate does not automatically apply repeat replacement.</p>
       </section><aside class="panel result-panel"><p class="kicker">Projected results</p><div class="metric"><span>Semester GPA</span><strong id="term-gpa">—</strong></div><div class="metric"><span>Projected cumulative GPA</span><strong id="total-gpa">—</strong></div><div class="metric"><span>GPA hours in plan</span><strong id="planned-hours">0</strong></div><div id="gpa-warning" role="status" class="notice">Enter a course with a known grade and credit hours.</div></aside></div>
     </section>
     <section id="graduation" class="view" hidden>
       <div class="page-head"><div><p class="kicker">Plan your progress</p><h1>Degree planner</h1><p class="lead">Track an available catalog outline, not an automatically certified graduation audit.</p></div></div>
-      <div class="planner-grid"><section class="panel form-panel"><h2 id="degree-school"></h2><button data-go="explore" class="ghost context-link">Choose or change school →</button><div id="plan-options"></div><div id="plan-content"></div></section><aside class="panel result-panel"><p class="kicker">Credit progress</p><div id="degree-target" class="metric"><span>Catalog credit target</span><strong>—</strong></div><label for="applied-credits">Credits already confirmed applicable</label><input id="applied-credits" type="number" min="0" max="1000" step=".5" placeholder="Enter approved credits"><progress class="progress-track" id="progress-bar" max="100" value="0" aria-label="Estimated credit progress"></progress><p id="degree-progress" class="muted">Select an available plan.</p><p class="notice">Credit totals alone do not establish eligibility. Verify core, residency, required courses, major grades, and catalog-specific rules with your advisor.</p></aside></div>
+      <div class="planner-grid"><section class="panel form-panel"><h2 id="degree-school"></h2><button data-go="import" class="ghost context-link">Import degree audit PDF →</button><button data-go="explore" class="ghost context-link">Choose or change school →</button><div id="plan-options"></div><div id="plan-content"></div></section><aside class="panel result-panel"><p class="kicker">Credit progress</p><div id="degree-target" class="metric"><span>Catalog credit target</span><strong>—</strong></div><label for="applied-credits">Credits already confirmed applicable</label><input id="applied-credits" type="number" min="0" max="1000" step=".5" placeholder="Enter approved credits"><progress class="progress-track" id="progress-bar" max="100" value="0" aria-label="Estimated credit progress"></progress><p id="degree-progress" class="muted">Select an available plan.</p><p class="notice">Credit totals alone do not establish eligibility. Verify core, residency, required courses, major grades, and catalog-specific rules with your advisor.</p></aside></div>
     </section>
     <section id="sources" class="view" hidden>
       <div class="page-head"><div><p class="kicker">Transparency by design</p><h1>Data &amp; trust</h1><p class="lead">Every displayed record has a source trail. Evidence has different meanings.</p></div></div>

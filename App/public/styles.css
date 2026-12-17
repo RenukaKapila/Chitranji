@@ -66,3 +66,18 @@ h1{font-weight:650}
 @media(max-width:850px){.sidebar{border-right:none;border-bottom:1px solid var(--line);padding:13px 16px}.brand{padding-bottom:9px}.navbtn{font-size:.8rem}.home-welcome{grid-template-columns:1fr;padding:26px}.welcome-aside{min-height:auto}.tool-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.result-panel{position:static}}
 @media(max-width:600px){.home-welcome{padding:22px;gap:19px;border-radius:16px}.welcome-copy h1{font-size:2.9rem}.home-search{flex-wrap:wrap;background:transparent;padding:0}.home-search input,.home-search-button{width:100%}.home-search input{background:white;border:1px solid #b6c9b6}.tool-grid{grid-template-columns:1fr;gap:10px}.tool-card{padding:19px}.tool-card h3{margin-top:10px}.home-data{padding:17px}.home-stats{grid-template-columns:1fr;gap:0}.home-stat{border-right:0;border-bottom:1px solid var(--line);padding:10px 0}.home-stat:last-child{border-bottom:0}.home-data .section-heading{align-items:flex-start;flex-wrap:wrap}.home-stat strong{font-size:1.8rem}.section-heading{margin-top:23px}.course-row{grid-template-columns:minmax(0,1fr) 70px 80px 28px}.course-row>div{min-width:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+.import-panel{margin-bottom:18px}
+.import-panel>label{margin-top:18px}
+.import-actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.import-totals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}
+.import-totals p{margin-top:6px}
+.import-confirm{display:flex;gap:10px;align-items:flex-start;font-weight:500;margin:19px 0}
+.import-confirm input{width:20px;height:20px;flex:none;accent-color:var(--teal)}
+.import-scroll{overflow-x:auto;margin-top:15px}
+.import-table{border-collapse:collapse;width:100%;font-size:.87rem;min-width:660px}
+.import-table th,.import-table td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.import-table th{background:var(--teal2);font-weight:650}
+.import-table td:first-child{font-weight:650;white-space:nowrap}
+.import-warnings .notice{font-size:.83rem}
+@media(max-width:600px){.import-totals{grid-template-columns:1fr}.import-actions button{white-space:normal}}

@@ -53,3 +53,10 @@ test("student overview provides real school search and links to existing planner
  assert.doesNotMatch(script,/selectSchool\("uta"\)/);
  assert.doesNotMatch(script,/localStorage|sessionStorage/);
 });
+
+test("PDF importer assets are same-origin and no upload endpoint exists",async()=>{
+ const html=await (await fetch("/")).text();assert.match(html,/id="academic-pdf"/);assert.match(html,/id="confirm-import"/);
+ for(const path of ["/academic-import.mjs","/pdf.min.mjs","/pdf.worker.min.mjs"]){const r=await fetch(path);assert.equal(r.status,200);assert.match(r.headers.get("content-type"),/javascript/);assert.match(r.headers.get("content-security-policy"),/worker-src 'self'/);assert.ok(!r.headers.get("content-security-policy").includes("unsafe-eval"))}
+ assert.equal((await fetch("/pdfjs-license.txt")).status,200);
+ assert.equal((await fetch("/api/v1/import","POST")).status,405);
+});

@@ -4,7 +4,13 @@
   "type": "module",
   "scripts": {
     "build": "python3 build.py",
-    "test": "python3 -m unittest discover -s tests -p \"test_*.py\" && node --test tests/api.test.mjs",
+    "test": "python3 -m unittest discover -s tests -p \"test_*.py\" && node --test tests/*.test.mjs",
     "dev": "node local-server.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "6.5.438"
+  },
+  "engines": {
+    "node": ">=22.13.0"
   }
 }
