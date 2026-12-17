@@ -40,3 +40,24 @@ test("static application security headers and real assets",async()=>{
  assert.match((await fetch("/app.js")).headers.get("content-type"),/javascript/);
  assert.match((await fetch("/styles.css")).headers.get("content-type"),/text\/css/);
 });
+
+test("student overview provides real school search and links to existing planners",async()=>{
+ const html=await (await fetch("/")).text();
+ for(const id of ["home","home-search-form","home-search","home-school-name","home-stats","explore","gpa","graduation","sources"])assert.match(html,new RegExp('id="'+id+'"'));
+ for(const view of ["home","explore","gpa","graduation","sources"])assert.match(html,new RegExp('data-view="'+view+'"'));
+ assert.match(html,/data-view="home" aria-current="page"/);
+ assert.match(html,/data-go="gpa"/);assert.match(html,/data-go="graduation"/);
+ assert.doesNotMatch(html,/\son(?:click|submit|load)=/i);
+ const script=await (await fetch("/app.js")).text();
+ assert.match(script,/home-search-form/);
+ assert.doesNotMatch(script,/selectSchool\("uta"\)/);
+ assert.doesNotMatch(script,/localStorage|sessionStorage/);
+});
+
+test("PDF importer assets are same-origin and no upload endpoint exists",async()=>{
+ const html=await (await fetch("/")).text();assert.match(html,/id="academic-pdf"/);assert.match(html,/id="confirm-import"/);
+ for(const path of ["/academic-import.mjs","/pdf.min.mjs","/pdf.worker.min.mjs"]){const r=await fetch(path);assert.equal(r.status,200);assert.match(r.headers.get("content-type"),/javascript/);assert.match(r.headers.get("content-security-policy"),/worker-src 'self'/);assert.ok(!r.headers.get("content-security-policy").includes("unsafe-eval"))}
+ assert.equal((await fetch("/pdfjs-license.txt")).status,200);
+ assert.equal((await fetch("/api/v1/import","POST")).status,405);
+});
+

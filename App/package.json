@@ -4,7 +4,19 @@
   "type": "module",
   "scripts": {
     "build": "python3 build.py",
-    "test": "python3 -m unittest discover -s tests -p \"test_*.py\" && node --test tests/api.test.mjs",
-    "dev": "node local-server.mjs"
+    "test": "python3 -m unittest discover -s tests -p \"test_*.py\" && node --test tests/*.test.mjs",
+    "dev": "node local-server.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "pdfjs-dist": "6.5.438",
+    "tesseract.js": "7.0.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
   }
 }

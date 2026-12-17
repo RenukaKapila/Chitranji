@@ -1,0 +1,143 @@
+name: Texas data verification
+
+on:
+  pull_request:
+    paths: ['App/**', 'Database/**', '.github/workflows/verify.yml']
+  push:
+    branches: [main]
+    paths: ['App/**', 'Database/**', '.github/workflows/verify.yml']
+  schedule:
+    - cron: '23 13 1 * *'
+  workflow_dispatch:
+    inputs:
+      release_year:
+        description: 'Optional NCES release year; blank probes latest available pair'
+        type: string
+        default: ''
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: texas-verification-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Install locked frontend dependencies
+        if: hashFiles('App/package-lock.json') != ''
+        run: npm --prefix App ci --ignore-scripts --omit=optional
+      - name: Audit frontend dependencies
+        if: hashFiles('App/package-lock.json') != ''
+        run: npm --prefix App audit --omit=optional --ignore-scripts --audit-level=high
+      - name: Build verified public data
+        run: python3 App/build.py
+      - name: Run Python gates and API tests
+        run: npm --prefix App test
+      - name: Install test browser
+        run: cd App && npx --no-install playwright install --with-deps chromium
+      - name: Run synthetic PDF browser integration tests
+        run: npm --prefix App run test:browser
+  review-official:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    needs: validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Stage official release without publishing
+        env:
+          RELEASE_YEAR: ${{ inputs.release_year }}
+        run: |
+          if [ -n "$RELEASE_YEAR" ]; then
+            python3 App/sync_official.py --year "$RELEASE_YEAR"
+          else
+            python3 App/sync_official.py --latest
+          fi
+          git diff --exit-code -- App Database
+      - name: Retain quarantined review for human inspection
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: texas-quarantined-official-review
+          path: App/.cache/review/*/review-*.json
+          if-no-files-found: error
+          retention-days: 7
+
+  propose-safe-revision:
+    # Never run with write permissions on pull requests or user-controlled refs.
+    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main'
+    needs: review-official
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Prepare only an independently repeated official count revision
+        id: candidate
+        run: |
+          python3 App/sync_official.py --latest --promote-safe-revision
+          if git diff --quiet -- Database/Texas; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+          else
+            git diff --name-only | python3 -c 'import re,sys; paths=sys.stdin.read().splitlines(); assert paths and all(re.fullmatch(r"Database/Texas/(state\.json|registry/metadata\.json|institutions/[a-z0-9-]+/federal-completions\.json)",p) for p in paths), paths'
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Validate candidate release
+        if: steps.candidate.outputs.changed == 'true'
+        run: |
+          npm --prefix App ci --ignore-scripts --omit=optional
+          npm --prefix App audit --omit=optional --ignore-scripts --audit-level=high
+          python3 App/build.py
+          npm --prefix App test
+      - name: Propose validated update, never bypass main review
+        id: proposal
+        if: steps.candidate.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          digest=$(git diff -- Database/Texas | sha256sum | cut -c1-12)
+          branch="automation/texas-completions-$digest"
+          git config user.name 'Chitranji Data Review'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- Database/Texas
+          git commit -m 'Propose validated federal historical count revisions'
+          if ! git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
+            git push origin "HEAD:refs/heads/$branch"
+          fi
+          if [ -z "$(gh pr list --head "$branch" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --base main --head "$branch" --title 'Monthly verified historical-count revision' --body 'Narrow same-release, repeated official retrieval and canonical validation passed. No identity, degree, transfer or catalog changes. Review before merging.'
+          fi
+
+          # Dispatch explicitly because a token-authored PR may not trigger CI.
+          gh workflow run verify.yml --ref "$branch"
+          echo "Proposal branch: $branch" >> "$GITHUB_STEP_SUMMARY"
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+      - name: Enable optional guarded automatic merge
+        if: steps.candidate.outputs.changed == 'true' && vars.AUTO_MERGE_VERIFIED_COUNTS == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROPOSAL_BRANCH: ${{ steps.proposal.outputs.branch }}
+        run: |
+          # Require repository opt-in, strict protected main, and the validate check.
+          # Inaccessible or missing settings fail closed and leave the PR open.
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq '.allow_auto_merge')" = true
+          test "$(gh api "repos/$GITHUB_REPOSITORY/branches/main/protection/required_status_checks" --jq '.strict and (([.contexts[]] + [.checks[].context]) | index("validate") != null)')" = true
+          gh pr merge "$PROPOSAL_BRANCH" --auto --squash

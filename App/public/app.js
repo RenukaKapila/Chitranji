@@ -1,3 +1,5 @@
+import {textLines,interpretAcademicLines} from "/academic-import.mjs";
+import {matchPlan,suggestTerms,transferCandidates} from "/planning.mjs";
 const $=id=>document.getElementById(id);
 const el=(tag,attrs={},...children)=>{
   const node=document.createElement(tag);
@@ -25,23 +27,42 @@ const clearError=()=>{$("error").hidden=true};
 const safeURL=v=>{try{const u=new URL(v);return u.protocol==="https:"&&!u.username&&!u.password?u.href:null}catch{return null}};
 const external=(label,url,cls="source-ref")=>{const target=safeURL(url);return target?el("a",{class:cls,href:target,target:"_blank",rel:"noopener noreferrer"},label):el("span",{class:cls},label)};
 const chip=(label,type="")=>el("span",{class:"chip "+type},label);
-let release,sources={},selected=null,schoolOffset=0,schoolTotal=0,schoolRequest=0,schoolQueryTimer,detailRequest=0,programRequest=0,programOffset=0,currentPlan=null,courseCounter=0;
+let release,sources={},selected=null,schoolOffset=0,schoolTotal=0,schoolRequest=0,schoolQueryTimer,detailRequest=0,programRequest=0,programOffset=0,currentPlan=null,selectedPlanId=null,courseCounter=0;
 const SCHOOL_LIMIT=18,PROGRAM_LIMIT=12;
-let activeView="explore";
+let activeView="home";
 const sourceLink=(id,label)=>{
   const s=sources[id];return s?external(label||s.publisher+" · "+s.observed_on,s.url):el("span",{class:"source-ref"},"Source unavailable");
 };
 function nav(view){
   activeView=view;
-  for(const id of ["explore","gpa","graduation","sources"])$(id).hidden=id!==view;
-  const names={explore:"Explore schools",gpa:"GPA planner",graduation:"Degree planner",sources:"Data & trust"};$("view-name").textContent=names[view];
+  for(const id of ["home","explore","import","gpa","graduation","sources"])$(id).hidden=id!==view;
+  const names={home:"Overview",explore:"Explore schools",import:"Import PDF",gpa:"GPA planner",graduation:"Degree planner",sources:"Data & trust"};$("view-name").textContent=names[view];
   document.querySelectorAll(".navbtn").forEach(b=>{b.classList.toggle("active",b.dataset.view===view);if(b.dataset.view===view)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
   if(view==="gpa")renderGPA();if(view==="graduation")renderDegree();
+  window.scrollTo({top:0,behavior:"auto"});
 }
 document.querySelectorAll(".navbtn").forEach(b=>b.addEventListener("click",()=>nav(b.dataset.view)));
 $("to-sources").addEventListener("click",()=>nav("sources"));
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>nav(b.dataset.go)));
+$("home-school-select").addEventListener("click",()=>nav("explore"));
+$("home-search-form").addEventListener("submit",event=>{
+  event.preventDefault();
+  $("school-search").value=$("home-search").value.trim();
+  $("category").value="";schoolOffset=0;nav("explore");loadSchools();
+  $("school-search").focus();
+});
+function renderHomeSchool(){
+  $("home-school-name").textContent=selected?.name||"Choose your college";
+  $("home-school-detail").textContent=selected
+    ? [selected.city,selected.current_grading?"Reviewed GPA scale available":"GPA scale not yet available",selected.detailed_plans?selected.detailed_plans+" catalog outlines":"No catalog outline yet"].filter(Boolean).join(" · ")
+    : "Your GPA and degree planner use the school you select.";
+  $("home-school-select").textContent=selected?"Change college →":"Explore colleges →";
+}
+
 function renderStatus(){
   const entries=[[release.school_records,"Institution / campus records"],[release.raw_state_rows,"State inventory source rows"],[release.cross_source_completion_signals,"Program/award completion signals"],[release.current_grading_schools,"Schools with current GPA rules"]];
+  $("home-snapshot").textContent="Reviewed snapshot · "+release.as_of;
+  set("home-stats",...[[release.school_records,"Institution / campus records"],[release.current_grading_schools,"Schools with loaded current GPA scales"],[release.detailed_plans,"Starter catalog plans"]].map(([v,t])=>el("div",{class:"home-stat"},el("strong",{},fmt(v)),el("span",{},t))));
   set("stats",...entries.map(([v,t])=>el("div",{class:"stat"},el("strong",{},fmt(v)),el("span",{},t))));
   $("side-date").textContent="Snapshot · "+release.as_of;$("footer-date").textContent=release.as_of;
   set("gate-list",...release.data_gates_passed.map(g=>el("li",{},g)));
@@ -62,15 +83,17 @@ $("category").addEventListener("change",()=>{schoolOffset=0;loadSchools()});
 $("school-prev").addEventListener("click",()=>{schoolOffset=Math.max(0,schoolOffset-SCHOOL_LIMIT);loadSchools()});
 $("school-next").addEventListener("click",()=>{schoolOffset+=SCHOOL_LIMIT;loadSchools()});
 async function selectSchool(id){
-  const seq=++detailRequest;++programRequest;const previous=selected?.id;
+  const hasEntries=Boolean($("prior-gpa").value||$("prior-credits").value||$("applied-credits").value||[...$("course-rows").querySelectorAll("input,select")].some(input=>input.value));
+  if(selected&&selected.id!==id&&hasEntries&&!window.confirm("Changing schools will clear your current private GPA and credit entries. Continue?"))return;
+  const seq=++detailRequest;++programRequest;++planRequest;const previous=selected?.id;
   $("school-detail").replaceChildren(el("div",{class:"loading"},"Loading school…"));clearError();
   try{
-    const s=await api("schools/"+id);if(seq!==detailRequest)return;selected=s;programOffset=0;currentPlan=null;
-    if(previous&&previous!==s.id){clearStudentEntries();$("applied-credits").value=""}
+    const s=await api("schools/"+id);if(seq!==detailRequest)return;selected=s;programOffset=0;currentPlan=null;if(previous!==s.id)selectedPlanId=null;
+    if(previous&&previous!==s.id){clearStudentEntries();$("applied-credits").value="";reviewedWork=[];reviewSchool=null}
     document.querySelectorAll(".school-item").forEach(b=>b.classList.toggle("selected",b.dataset.school===id));
-    renderSchool();
+    renderSchool();renderHomeSchool();renderImportSchool();
     if(activeView==="gpa")renderGPA();if(activeView==="graduation")renderDegree();
-  }catch(e){if(seq===detailRequest)showError(e)}
+  }catch(e){if(seq===detailRequest){if(selected)renderSchool();else set("school-detail",el("div",{class:"empty"},"School data could not be loaded. Select a school to try again."));showError(e)}}
 }
 function renderSchool(){
   const s=selected;
@@ -168,15 +191,16 @@ function renderDegree(){
   $("applied-credits").disabled=false;
   const select=el("select",{id:"plan-select"},...selected.plans.map(p=>el("option",{value:p.id},[p.credential,p.title,p.concentration?"("+p.concentration+")":"",p.catalog].filter(Boolean).join(" "))));
   set("plan-options",el("label",{for:"plan-select"},"Catalog program"),select);
-  select.addEventListener("change",()=>loadPlan(select.value));loadPlan(select.value);
+  if(selectedPlanId&&selected.plans.some(p=>p.id===selectedPlanId))select.value=selectedPlanId;
+  select.addEventListener("change",()=>{$("applied-credits").value="";loadPlan(select.value)});loadPlan(select.value);
 }
 let planRequest=0;
 async function loadPlan(id){
-  const seq=++planRequest;currentPlan=null;updateProgress();set("plan-content",el("p",{class:"loading"},"Loading catalog outline…"));
+  const seq=++planRequest;selectedPlanId=id;currentPlan=null;updateProgress();set("plan-content",el("p",{class:"loading"},"Loading catalog outline…"));
   try{
     const p=await api("plans/"+id);if(seq!==planRequest||selected?.id!==p.school)return;currentPlan=p;
     const items=p.groups.map(g=>el("article",{class:"outline-group"},el("strong",{},(g.parent?"↳ ":"")+g.label+(g.credits===null?"":" · "+g.credits+" credits")),el("p",{},g.kind.replaceAll("_"," ")+(g.additive?" · top-level required credits":" · nested requirement (not additive)")),g.courses.length?el("ul",{},...g.courses.map(c=>el("li",{},c.code+(c.min_grade?" · minimum "+c.min_grade:"")))):null,g.notes?el("p",{},g.notes):null));
-    set("plan-content",el("div",{class:"notice"},chip(p.coverage.replaceAll("_"," "),"warn"),el("p",{},p.notes),sourceLink(p.source,"Catalog source")), ...items);updateProgress();
+    set("plan-content",el("div",{class:"notice"},chip(p.coverage.replaceAll("_"," "),"warn"),el("p",{},p.notes),sourceLink(p.source,"Catalog source")), ...items);updateProgress();renderMatching();
   }catch(e){showError(e)}
 }
 function updateProgress(){
@@ -186,4 +210,187 @@ function updateProgress(){
   const remaining=Math.max(0,currentPlan.credits-v);$("degree-progress").textContent=remaining+" credit hours remaining by total only ("+Math.round(Math.min(100,v/currentPlan.credits*100))+"% of target).";$("progress-bar").value=Math.min(100,v/currentPlan.credits*100);
 }
 $("applied-credits").addEventListener("input",updateProgress);
-(async()=>{try{const [r,obs]=await Promise.all([api("status"),api("sources")]);release=r;sources=Object.fromEntries(obs.items.map(s=>[s.id,s]));renderStatus();await Promise.all([loadSchools(),selectSchool("uta")])}catch(e){showError(e)}})();
+
+let importGeneration=0, pdfTask=null, ocrWorker=null, privateImport=null, importRunning=false, reviewedWork=[], reviewSchool=null, transferMappings=[], transferSequence=0;
+const MAX_PDF_BYTES=10*1024*1024,MAX_PDF_PAGES=30,MAX_PDF_ITEMS=60000,MAX_PDF_TEXT=600000;
+function renderImportSchool(){
+  $("import-school").textContent=selected?"Selected school: "+selected.name:"Choose your school before applying any values.";
+  set("import-plan",el("option",{value:""},"Choose a catalog plan"),...(selected?.plans||[]).map(p=>el("option",{value:p.id},[p.credential,p.title,p.concentration,p.catalog].filter(Boolean).join(" · "))));
+  $("confirm-import").checked=false;validateImport();loadTransfers();
+}
+async function loadTransfers(){
+ const seq=++transferSequence,id=selected?.id;
+ transferMappings=[];set("transfer-from",el("option",{value:""},"No sending institution loaded"));set("transfer-results");
+ if(!id)return;
+ try{const data=await api("schools/"+id+"/transfers");if(seq!==transferSequence)return;transferMappings=data.items;
+ const names=new Map(data.items.map(m=>[m.from,m.from_name]));set("transfer-from",el("option",{value:""},"Choose sending institution"),...[...names].map(([value,name])=>el("option",{value},name)));
+ }catch{if(seq===transferSequence)set("transfer-results",el("p",{class:"notice"},"Transfer mappings could not be loaded."))}
+}
+function validateImport(){
+  const g=activeGrade(),confirmed=Boolean(privateImport&&selected&&$("confirm-import").checked&&!importRunning);
+  const validNumber=(id,max)=>{const v=$(id).value,n=Number(v);return v!==""&&Number.isFinite(n)&&n>=0&&n<=max};
+  $("apply-gpa").disabled=!(confirmed&&g&&validNumber("import-gpa",g.scale)&&validNumber("import-hours",1000));
+  $("apply-degree").disabled=!(confirmed&&selected?.plans.some(p=>p.id===$("import-plan").value)&&validNumber("import-applied",1000));
+  $("import-apply-status").textContent=!selected?"Choose your college first.":!g?"This college does not have a current GPA scale in Chitranji.":!$("import-plan").value?"Select the matching catalog plan to transfer degree credits.":"Only checked values will be transferred.";
+}
+function clearPrivateImport(message="Private import cleared. Values already applied to planners can be cleared there.",keepFile=false){
+  importGeneration++;const task=pdfTask;pdfTask=null;
+  if(task)void task.destroy().catch(()=>{});
+  if(ocrWorker){void ocrWorker.terminate().catch(()=>{});ocrWorker=null}
+  privateImport=null;importRunning=false;reviewedWork=[];reviewSchool=null;set("transfer-results");set("match-results");set("term-results");
+  if(!keepFile)$("academic-pdf").value="";$("extract-pdf").disabled=false;
+  $("import-review").hidden=true;set("import-courses");set("import-warnings");
+  for(const id of ["import-gpa","import-hours","import-applied"])$(id).value="";
+  for(const id of ["import-gpa-evidence","import-hours-evidence","import-applied-evidence"])$(id).textContent="";
+  $("import-summary").textContent="";$("confirm-import").checked=false;
+  $("import-status").textContent=message;validateImport();
+}
+function renderImport(result,pages,blankPages,ocrPages){
+  privateImport=result;
+  $("import-review").hidden=false;
+  $("import-summary").textContent=pages+" page(s) inspected · "+result.courses.length+" course candidate(s). All values require review.";
+  const fields=[["gpa","import-gpa"],["gpaHours","import-hours"],["applied","import-applied"]];
+  for(const [key,id] of fields){
+    const value=result.candidates[key];$(id).value=value?String(value.value):"";
+    $(id+"-evidence").textContent=value?"Candidate from page(s) "+[...new Set(value.pages)].join(", ")+".":"Not unambiguously detected; enter manually if confirmed.";
+  }
+  const warnings=[...result.warnings];
+  if(blankPages)warnings.push(blankPages+" page(s) were unreadable or skipped.");
+  if(ocrPages)warnings.push(ocrPages+" page(s) used OCR. Check every character and number against the PDF.");
+  set("import-warnings",...warnings.map(w=>el("p",{class:"notice"},w)));
+  const table=el("table",{class:"import-table"},el("thead",{},el("tr",{},...["Check","Course","Title","Credits","Grade","Term","Page","Review"].map(x=>el("th",{scope:"col"},x)))),
+    el("tbody",{},...result.courses.map(reviewRow)));
+  table.addEventListener("input",event=>{if(event.target.type!=="checkbox")event.target.closest("tr").querySelector(".review-row").checked=false});
+  set("import-courses",table);
+  renderImportSchool();
+}
+function reviewRow(r={}){
+ const input=(value,label,kind="text")=>el("input",{type:kind,value:value??"","aria-label":label,autocomplete:"off",maxlength:30});
+ return el("tr",{},el("td",{},el("input",{type:"checkbox","aria-label":"Confirm course "+(r.code||"entry"),class:"review-row"})),el("td",{},input(r.code,"Course code")),el("td",{},r.title||"—"),el("td",{},input(r.credits,"Credit hours","number")),el("td",{},input(r.grade,"Grade")),el("td",{},r.term||"Unknown"),el("td",{},r.page??"—"),el("td",{},r.needsReview?"Ambiguous":"Check original"));
+}
+$("review-manually").addEventListener("click",()=>{
+ clearPrivateImport("Manual entry opened.");renderImport({courses:[],candidates:{gpa:null,gpaHours:null,applied:null},warnings:[]},0,0,0);$("import-courses").querySelector("tbody").append(reviewRow());
+});
+$("add-review-row").addEventListener("click",()=>{const body=$("import-courses").querySelector("tbody");if(body&&body.children.length<1000)body.append(reviewRow())});
+async function extractPDF(){
+  const file=$("academic-pdf").files?.[0];
+  if(!file){$("import-status").textContent="Select a PDF file first.";return}
+  if(file.size<5||file.size>MAX_PDF_BYTES){$("import-status").textContent="PDF must be between 5 bytes and 10 MB.";return}
+  clearPrivateImport("Opening PDF locally…");
+  const gen=importGeneration,layout=$("import-layout").value;importRunning=true;$("extract-pdf").disabled=true;
+  let task=null,timer;
+  const work=async()=>{
+    const bytes=new Uint8Array(await file.arrayBuffer());
+    if(gen!==importGeneration)return null;
+    if(String.fromCharCode(...bytes.subarray(0,5))!=="%PDF-")throw new Error("not_pdf");
+    const pdfjs=await import("/pdf.min.mjs");
+    if(gen!==importGeneration)return null;
+    pdfjs.GlobalWorkerOptions.workerSrc="/pdf.worker.min.mjs";
+    task=pdfjs.getDocument({data:bytes,stopAtErrors:true,isEvalSupported:false,enableXfa:false,disableFontFace:true,useSystemFonts:false,useWasm:false,useWorkerFetch:false,standardFontDataUrl:"/ocr/"});
+    pdfTask=task;
+    // Never solicit or retain PDF passwords.
+    task.onPassword=()=>{void task.destroy().catch(()=>{})};
+    const doc=await task.promise;
+    if(doc.numPages<1||doc.numPages>MAX_PDF_PAGES)throw new Error("page_limit");
+    let lines=[],itemCount=0,textLength=0,blankPages=0,ocrPages=0;
+    for(let i=1;i<=doc.numPages;i++){
+      if(gen!==importGeneration)return null;
+      $("import-status").textContent="Reading page "+i+" of "+doc.numPages+" locally…";
+      const page=await doc.getPage(i);const content=await page.getTextContent();
+      itemCount+=content.items.length;textLength+=content.items.reduce((n,x)=>n+(x.str?.length||0),0);
+      if(itemCount>MAX_PDF_ITEMS||textLength>MAX_PDF_TEXT)throw new Error("text_limit");
+      let pageLines=textLines(content.items,i);
+      if(!pageLines.length&&ocrPages<8){
+        ocrPages++;
+        try{
+          if(!ocrWorker){
+            const {default:ocr}=await import("/ocr/tesseract.esm.min.js");
+            const worker=await ocr.createWorker("eng",1,{workerPath:"/ocr/worker.min.js",corePath:"/ocr",langPath:"/ocr",workerBlobURL:false,cacheMethod:"none"});
+            if(gen!==importGeneration){await worker.terminate();return null}ocrWorker=worker;
+          }
+          const base=page.getViewport({scale:1}),scale=Math.min(2.5,Math.sqrt(4000000/(base.width*base.height)));
+          const viewport=page.getViewport({scale}),canvas=document.createElement("canvas");canvas.width=Math.ceil(viewport.width);canvas.height=Math.ceil(viewport.height);
+          try{
+            await page.render({canvas,canvasContext:canvas.getContext("2d"),viewport,annotationMode:0}).promise;
+            const result=await ocrWorker.recognize(canvas);
+            if(result.data.confidence>=75)pageLines=result.data.text.split(/\r?\n/).filter(x=>x.trim()).map(text=>({page:i,text}));
+          }finally{canvas.width=canvas.height=0}
+        }catch{if(gen!==importGeneration)return null}
+      }
+      if(!pageLines.length)blankPages++;
+      textLength+=pageLines.reduce((n,x)=>n+x.text.length,0);if(textLength>MAX_PDF_TEXT)throw new Error("text_limit");
+      lines.push(...pageLines);page.cleanup();
+    }
+    if(!lines.length)throw new Error("no_text");
+    const result=interpretAcademicLines(lines,{layout});lines=[];
+    return {result,pages:doc.numPages,blankPages,ocrPages};
+  };
+  try{
+    const timed=new Promise((_,reject)=>{timer=setTimeout(()=>reject(new Error("timeout")),120000)});
+    const extracted=await Promise.race([work(),timed]);
+    if(gen===importGeneration&&extracted){renderImport(extracted.result,extracted.pages,extracted.blankPages,extracted.ocrPages);$("import-status").textContent="Extraction finished. Check every candidate against your original document."}
+  }catch(e){
+    if(gen===importGeneration){
+      const messages={not_pdf:"This is not a supported PDF file.",page_limit:"PDF exceeds the 30-page limit.",text_limit:"PDF exceeds the text-extraction limit.",no_text:"No readable text found. OCR could not extract a reliable result.",timeout:"PDF processing timed out."};
+      $("import-status").textContent=messages[e.message]||"PDF could not be processed. It may be encrypted, damaged, or use an unsupported format.";
+      // Invalidate any background action that survived the timeout.
+      importGeneration++;if(pdfTask){void pdfTask.destroy().catch(()=>{});pdfTask=null}if(ocrWorker){void ocrWorker.terminate().catch(()=>{});ocrWorker=null}
+      importRunning=false;$("extract-pdf").disabled=false;validateImport();
+    }
+  }finally{
+    clearTimeout(timer);if(ocrWorker&&gen===importGeneration){try{await ocrWorker.terminate()}catch{}ocrWorker=null}if(task)try{await task.destroy()}catch{}
+    if(gen===importGeneration){pdfTask=null;importRunning=false;$("extract-pdf").disabled=false;validateImport()}
+  }
+}
+$("extract-pdf").addEventListener("click",extractPDF);
+$("clear-import").addEventListener("click",()=>clearPrivateImport());
+$("academic-pdf").addEventListener("change",()=>{if(privateImport||importRunning){
+  clearPrivateImport("Previous import cleared. Select Extract fields to start.",true);
+}});
+for(const id of ["import-gpa","import-hours","import-applied"])$(id).addEventListener("input",()=>{$("confirm-import").checked=false;validateImport()});
+$("confirm-import").addEventListener("change",validateImport);
+$("import-plan").addEventListener("change",()=>{$("confirm-import").checked=false;validateImport()});
+$("apply-gpa").addEventListener("click",()=>{
+  validateImport();if($("apply-gpa").disabled)return;
+  const gp=$("import-gpa").value,hr=$("import-hours").value;
+  if(($("prior-gpa").value||$("prior-credits").value)&&!window.confirm("Replace your existing prior GPA and GPA hours?"))return;
+  nav("gpa");$("prior-gpa").value=gp;$("prior-credits").value=hr;calcGPA();
+});
+$("apply-degree").addEventListener("click",()=>{
+  validateImport();if($("apply-degree").disabled)return;
+  if($("applied-credits").value&&!window.confirm("Replace your existing confirmed degree credits?"))return;
+  const credits=$("import-applied").value, planId=$("import-plan").value;nav("graduation");
+  $("plan-select").value=planId;loadPlan(planId);$("applied-credits").value=credits;updateProgress();
+});
+function checkedCourses(){
+ return [...$("import-courses").querySelectorAll("tbody tr")].filter(tr=>tr.querySelector(".review-row").checked).map(tr=>{
+   const [,code,credits,grade]=tr.querySelectorAll("input");
+   return {confirmed:true,code:code.value,credits:credits.value===""?null:Number(credits.value),grade:grade.value.trim().toUpperCase()};
+ }).filter(r=>r.code.trim()&&Number.isFinite(r.credits)&&r.credits>0&&r.credits<=30&&r.grade);
+}
+$("use-reviewed-courses").addEventListener("click",()=>{
+ const rows=checkedCourses();if(!selected||!rows.length){$("import-apply-status").textContent="Select the correct school and check at least one complete course row.";return}
+ if(!window.confirm("Confirm these checked courses were completed at "+selected.name+" and are not unapproved transfer credits."))return;
+ reviewedWork=rows;reviewSchool=selected.id;nav("graduation");
+});
+function renderMatching(){
+ set("term-results");if(!currentPlan)return;
+ const rows=reviewSchool===selected?.id?reviewedWork:[],result=matchPlan(currentPlan,rows,activeGrade());
+ function groupView(g){return el("div",{class:"outline-group"},el("strong",{},g.label+" · "+g.state.replaceAll("_"," ")),...g.courses.map(c=>el("p",{},c.code+" · "+c.state.replaceAll("_"," "))),...g.children.map(groupView))}
+ set("match-results",el("p",{class:"notice"},result.completed.length+" unique reviewed completed course codes. Matches are candidates, not an official audit."),...(result.conflicts.length?[el("p",{class:"notice"},"Repeated attempts need review: "+result.conflicts.join(", "))]:[]),...result.groups.map(groupView));
+}
+$("calculate-terms").addEventListener("click",()=>{
+ if(!currentPlan){set("term-results",el("p",{class:"notice"},"Select a catalog plan first."));return}
+ try{const r=suggestTerms(currentPlan,reviewSchool===selected?.id?reviewedWork:[],activeGrade(),Number($("term-limit").value));
+ set("term-results",el("p",{class:"notice"},r.notes),...r.terms.map((t,i)=>el("div",{class:"outline-group"},el("strong",{},"Suggested term "+(i+1)+" · "+t.credits+" credits"),el("p",{},t.courses.join(", ")))),el("p",{},"Unplaced courses: "+(r.unplaced.join(", ")||"None among mandatory listed courses")),el("p",{class:"muted"},"Manual groups: "+(r.manual.join("; ")||"None")));
+ }catch(e){set("term-results",el("p",{class:"notice"},e.message))}
+});
+$("evaluate-transfer").addEventListener("click",()=>{
+ const from=$("transfer-from").value,rows=checkedCourses();if(!selected||!from||!rows.length){set("transfer-results",el("p",{class:"notice"},"Choose a sending school and check completed course rows first."));return}
+ const items=transferCandidates(rows,transferMappings,from,selected.id,$("import-plan").value,activeGrade(),selected.plans.find(p=>p.id===$("import-plan").value)?.catalog);
+ set("transfer-results",el("p",{class:"notice"},"Potential equivalents only. Registrar approval, grade and catalog restrictions still apply."),...items.map(r=>el("div",{class:"outline-group"},el("strong",{},r.code+" → "+(r.match?.target||"No confirmed mapping")),el("p",{},r.state.replaceAll("_"," ")),r.match?el("p",{},r.match.notes,sourceLink(r.match.source,"Official course source")):null)));
+});
+renderImportSchool();
+
+(async()=>{try{const [r,obs]=await Promise.all([api("status"),api("sources")]);release=r;sources=Object.fromEntries(obs.items.map(s=>[s.id,s]));renderStatus();await loadSchools()}catch(e){showError(e)}})();
+

@@ -4,7 +4,7 @@ No credentials or student data are compiled. Requires only Python 3.10+.
 """
 from pathlib import Path
 from collections import defaultdict, Counter
-import argparse, json, sqlite3, re, hashlib, gzip
+import argparse, json, sqlite3, re, hashlib, gzip, shutil
 from datetime import date
 from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parent
@@ -98,9 +98,16 @@ def compile_data(state):
     catalog=index(d["catalog_editions"]);program=index(d["programs"]);grades=group(d["grade_values"],"policy_id")
     policy=group(d["policy_versions"],"institution_id");grade_by=group(d["grading_policy_versions"],"institution_id")
     plan_by=defaultdict(list);requirement=group(d["requirement_groups"],"program_version_id");req_courses=group(d["requirement_courses"],"group_id");courses=index(d["courses"])
+    cv=group(d["course_versions"],"catalog_id");pr=group(d["prerequisite_rules"],"course_version_id")
+    def course_details(catalog_id):
+        latest={}
+        for v in cv[catalog_id]:
+            if v["course_id"] not in latest or v["revision"]>latest[v["course_id"]]["revision"]:latest[v["course_id"]]=v
+        return [{"code":courses[v["course_id"]]["code"],"credits":v["min_credits"] if v["min_credits"]==v["max_credits"] else None,
+                 "source":v["source_observation_id"],"rules":[{"relation":r["relation"],"expression":json_value(r["expression_json"]),"status":r["interpretation_status"],"source":r["source_observation_id"]} for r in pr[v["id"]]]} for v in latest.values()]
     for version in d["program_versions"]:
         p=program[version["program_id"]];c=catalog[version["catalog_id"]]
-        plan_by[p["institution_id"]].append({"id":version["id"],"title":p["title"],"credential":p["credential"],"concentration":p["concentration"],"catalog":c["label"],"revision":version["revision"],"credits":version["total_credits"],"coverage":version["coverage"],"source":version["source_observation_id"],"notes":version["notes"],
+        plan_by[p["institution_id"]].append({"id":version["id"],"title":p["title"],"credential":p["credential"],"concentration":p["concentration"],"catalog":c["label"],"revision":version["revision"],"credits":version["total_credits"],"coverage":version["coverage"],"source":version["source_observation_id"],"notes":version["notes"],"course_details":course_details(c["id"]),
            "groups":[{"id":g["id"],"parent":g["parent_group_id"],"label":g["label"],"kind":g["kind"],"credits":g["required_credits"],"count":g["required_count"],"additive":bool(g["additive"]),"notes":g["notes"],"constraints":json_value(g["constraints_json"]),"courses":[{"code":courses[x["course_id"]]["code"],"min_grade":x["min_grade"],"credits":x["required_credits"]} for x in req_courses[g["id"]]]} for g in sorted(requirement[version["id"]],key=lambda x:x["sort_order"])]})
     grouped=defaultdict(dict);unmatched=0;invalid=0
     for row in d["inventory_program_listings"]:
@@ -140,15 +147,46 @@ def compile_data(state):
         plans=plan_by[school]
         for plan in plans:all_plans[plan["id"]]={**plan,"school":school}
         schools[school]={"id":school,"name":s["name"],"state":"Texas","category":s["category"],"website":s["official_website"],"federal_id":s["federal_unitid"],"aliases":[a["alias"] for a in aliases[school]],"city":next((r["city"] for r in reg_rows if r["state"]=="TX" and r["city"]),None),"identity_sources":identity_sources,"registry":reg_rows,"coverage":{r["domain"]:r["state"] for r in cov[school]},"program_count":len(listings),"completion_rows":len(comps[school]),"minimum_records":len(minimum[school]),"plans":plans,"grading":gp,"policies":pol,"programs":sorted(listings,key=lambda r:(r["title"].casefold(),r["level"],r["cip"])),"minimum":[minimum_record(r) for r in minimum[school]],"historic_completions":len(comps[school])}
+    transfers=defaultdict(list)
+    for r in d["transfer_equivalencies"]:
+        sending=courses[r["sending_course_id"]];receiving=courses.get(r["receiving_course_id"])
+        transfers[r["receiving_institution_id"]].append({"from":sending["institution_id"],"from_name":inst[sending["institution_id"]]["name"],"to":r["receiving_institution_id"],"code":sending["code"],"target":receiving["code"] if receiving else None,"status":r["status"],"catalog":catalog[r["catalog_id"]]["label"] if r["catalog_id"] else None,"program":r["applicable_program_version_id"],"min_grade":r["min_grade"],"source":r["source_observation_id"],"notes":r["notes"]})
     observations={r["id"]:{**r,"publisher":source[r["source_id"]]["publisher"],"title":source[r["source_id"]]["title"],"url":source[r["source_id"]]["url"]} for r in d["source_observations"]}
     latest=max(r["observed_on"] for r in d["source_observations"])
-    return {"release":{"as_of":latest,"state":"Texas","snapshot_type":"reviewed repository snapshot","school_records":len(schools),"raw_state_rows":len(d["inventory_program_listings"]),"matched_display_program_awards":candidates,"cross_source_completion_signals":corroborated,"minimum_credit_candidates":with_min,"unmatched_source_rows":unmatched,"invalid_matched_rows":invalid,"historic_completion_rows":len(d["federal_completion_records"]),"minimum_credit_records":len(d["minimum_credit_records"]),"detailed_plans":len(all_plans),"current_grading_schools":sum(any(not p["historical"] for p in s["grading"]) for s in schools.values()),"historical_grading_schools":sum(any(p["historical"] for p in s["grading"]) for s in schools.values()),"live_refresh":False,"data_gates_passed":gates},"schools":schools,"plans":all_plans,"observations":observations,"levels":LEVELS}
+    return {"release":{"as_of":latest,"state":"Texas","snapshot_type":"reviewed repository snapshot","school_records":len(schools),"raw_state_rows":len(d["inventory_program_listings"]),"matched_display_program_awards":candidates,"cross_source_completion_signals":corroborated,"minimum_credit_candidates":with_min,"unmatched_source_rows":unmatched,"invalid_matched_rows":invalid,"historic_completion_rows":len(d["federal_completion_records"]),"minimum_credit_records":len(d["minimum_credit_records"]),"detailed_plans":len(all_plans),"current_grading_schools":sum(any(not p["historical"] for p in s["grading"]) for s in schools.values()),"historical_grading_schools":sum(any(p["historical"] for p in s["grading"]) for s in schools.values()),"live_refresh":False,"data_gates_passed":gates},"schools":schools,"plans":all_plans,"transfers":transfers,"observations":observations,"levels":LEVELS}
 def main():
     p=argparse.ArgumentParser();p.add_argument("--database",type=Path,default=ROOT.parent/"Database"/"Texas");p.add_argument("--out",type=Path,default=ROOT/"dist"/"server"/"index.js");args=p.parse_args()
     data=compile_data(args.database)
     # Use JSON encoding for literal assets/data instead of evaluating input.
-    assets={name:(ROOT/"public"/name).read_text(encoding="utf-8") for name in ["index.html","styles.css","app.js"]}
-    text="const DATA = "+json.dumps(data,ensure_ascii=False,separators=(",",":"))+";\nconst ASSETS = "+json.dumps(assets,ensure_ascii=False,separators=(",",":"))+";\n"+(ROOT/"worker.js").read_text(encoding="utf-8")
+    assets={name:(ROOT/"public"/name).read_text(encoding="utf-8") for name in ["index.html","styles.css","app.js","academic-import.mjs","planning.mjs"]}
+    pdfjs=ROOT/"node_modules"/"pdfjs-dist"
+    try:
+        package=json.loads((pdfjs/"package.json").read_text(encoding="utf-8"))
+        if package.get("version")!="6.5.438":raise ValueError("Unexpected PDF.js dependency version")
+        for name in ["pdf.min.mjs","pdf.worker.min.mjs","pdf.renderer.min.mjs"]:
+            assets[name]=(pdfjs/"build"/name).read_text(encoding="utf-8")
+        assets["pdfjs-license.txt"]=(pdfjs/"LICENSE").read_text(encoding="utf-8")
+    except FileNotFoundError as exc:
+        raise SystemExit("Install locked dependencies: npm --prefix App ci --ignore-scripts --omit=optional") from exc
+    # OCR model and WASM are generated static assets, not part of the Worker bundle.
+    modules=ROOT/"node_modules"
+    ocr=ROOT/"dist"/"assets"/"ocr"
+    ocr.mkdir(parents=True,exist_ok=True)
+    files={
+        "tesseract.esm.min.js":modules/"tesseract.js"/"dist"/"tesseract.esm.min.js",
+        "worker.min.js":modules/"tesseract.js"/"dist"/"worker.min.js",
+        "eng.traineddata.gz":modules/"@tesseract.js-data"/"eng"/"4.0.0_best_int"/"eng.traineddata.gz",
+        "tesseract-license.txt":modules/"tesseract.js"/"LICENSE.md",
+        "core-license.txt":modules/"tesseract.js-core"/"LICENSE",
+    }
+    for variant in ["lstm","simd-lstm","relaxedsimd-lstm"]:
+        name=f"tesseract-core-{variant}.wasm.js"
+        files[name]=modules/"tesseract.js-core"/name
+    for path in (pdfjs/"standard_fonts").iterdir():
+        if path.suffix in (".pfb",".ttf") or path.name.startswith("LICENSE_"):files[path.name]=path
+    for name,source in files.items():shutil.copyfile(source,ocr/name)
+    text="const DATA = "+json.dumps(data,ensure_ascii=False,separators=(",",":"))+";\nconst ASSETS = "+json.dumps(assets,ensure_ascii=False,separators=(",",":"))+";\nconst OCR_FILES = "+json.dumps(sorted(files))+";\n"+(ROOT/"worker.js").read_text(encoding="utf-8")
     args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(text,encoding="utf-8")
     print(json.dumps({**data["release"],"worker_bytes":args.out.stat().st_size,"sha256":hashlib.sha256(args.out.read_bytes()).hexdigest()},indent=2))
 if __name__=="__main__":main()
+
