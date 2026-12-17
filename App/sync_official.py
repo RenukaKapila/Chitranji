@@ -1,12 +1,13 @@
 """Download official IPEDS releases into quarantine, never into the public database.
 
-Explicit release year required. Check NCES release documentation before selecting a
-new year. Local zip flags support inspected exports and offline testing.
+Use an explicit release year or probe for the newest available official pair.
+An available ZIP pair does not establish final release status. Local zip flags support inspected exports and offline testing.
 """
 import argparse, csv, hashlib, io, json, re, ssl, zipfile
 from pathlib import Path
 from datetime import datetime, timezone
 from urllib.parse import urlsplit
+from urllib.error import HTTPError
 from urllib.request import build_opener, HTTPSHandler, HTTPRedirectHandler, Request
 from build import ROOT, read_state, validate, verify_provenance
 
@@ -34,6 +35,21 @@ def download(url):
         raw=response.read(MAX_DOWNLOAD+1)
     if len(raw)>MAX_DOWNLOAD:raise ValueError("Download too large")
     return raw
+
+def discover_release(min_year, max_year, fetch=download):
+    """Probe only known official paths, falling back only on explicit not-found responses."""
+    for year in range(max_year, min_year - 1, -1):
+        urls=[ORIGIN+f"HD{year}.zip",ORIGIN+f"C{year}_A.zip"]
+        try:
+            raw=[fetch(url) for url in urls]
+        except HTTPError as exc:
+            if exc.code in (404,410):
+                continue
+            raise
+        if not all(zipfile.is_zipfile(io.BytesIO(blob)) for blob in raw):
+            raise ValueError("Release probe returned non-ZIP content; cannot establish availability")
+        return year, urls, raw
+    raise ValueError("No complete official IPEDS release pair found")
 
 def archive_rows(raw, required):
     if len(raw)>MAX_DOWNLOAD:raise ValueError("Archive too large")
@@ -173,16 +189,27 @@ def stage(hd_raw,c_raw,state,year,origin):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--year",type=int,required=True);p.add_argument("--hd-file",type=Path);p.add_argument("--completions-file",type=Path)
+    release=p.add_mutually_exclusive_group(required=True)
+    release.add_argument("--year",type=int);release.add_argument("--latest",action="store_true")
+    p.add_argument("--hd-file",type=Path);p.add_argument("--completions-file",type=Path)
     p.add_argument("--database",type=Path,default=ROOT.parent/"Database"/"Texas");args=p.parse_args()
-    if not 2020<=args.year<=datetime.now(timezone.utc).year:raise SystemExit("Invalid release year")
+    if args.year is not None and not 2020<=args.year<=datetime.now(timezone.utc).year:raise SystemExit("Invalid release year")
     if bool(args.hd_file)!=bool(args.completions_file):raise SystemExit("Provide both local archives or neither")
-    urls=[ORIGIN+f"HD{args.year}.zip",ORIGIN+f"C{args.year}_A.zip"]
-    if args.hd_file:
+    if args.latest and args.hd_file:raise SystemExit("Local archives require an explicit release year")
+    if args.latest:
+        known=read_state(args.database)
+        validate(known,args.database);verify_provenance(known,args.database)
+        years=[r["source_year"] for r in known["registry_snapshots"] if r["id"].startswith("ipeds-hd")]
+        if not years or not 2020<=max(years)<=datetime.now(timezone.utc).year:raise SystemExit("Invalid comparison baseline")
+        args.year,urls,raw=discover_release(max(years),datetime.now(timezone.utc).year)
+        origin={"mode":"official_https","urls":urls,"discovery":"newest accessible paired ZIPs; confirm release status separately"}
+    elif args.hd_file:
+        urls=[ORIGIN+f"HD{args.year}.zip",ORIGIN+f"C{args.year}_A.zip"]
         files=[args.hd_file,args.completions_file]
         if any(x.stat().st_size>MAX_DOWNLOAD for x in files):raise SystemExit("Local archive exceeds size limit")
         raw=[x.read_bytes() for x in files];origin={"mode":"local_unverified_files","expected_urls":urls}
     else:
+        urls=[ORIGIN+f"HD{args.year}.zip",ORIGIN+f"C{args.year}_A.zip"]
         raw=[download(url) for url in urls];origin={"mode":"official_https","urls":urls}
     result=stage(*raw,args.database,args.year,origin)
     out=ROOT/".cache"/"review"/str(args.year)

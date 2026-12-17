@@ -41,6 +41,8 @@ All routes are same-origin. GET/HEAD only. Search results use bounded offset/lim
 Use the [IPEDS complete files page](https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx) to confirm the release and data dictionary. The sync script is a **staging** utility, not an automatic publication job:
 
 ```sh
+python3 App/sync_official.py --latest
+# Or select a specific published release:
 python3 App/sync_official.py --year 2025
 ```
 
@@ -48,7 +50,7 @@ It fetches the selected directory and completions ZIP exports directly from NCES
 
 ### Automated review
 
-The verification workflow runs build and tests on relevant pull requests and main-branch changes. On Mondays at 13:23 UTC, it checks the explicitly configured 2025 NCES release; use manual dispatch with a confirmed newer year when available. The scheduled job does not discover new releases automatically. The job only reads the repository, quarantines results, and retains a seven-day review artifact; it cannot commit or publish changes. Inspect the artifact and independently review state and institution evidence before proposing canonical JSON changes. A green run means the gates executed successfully, not that all Texas schools or programs were independently verified.
+The verification workflow runs build and tests on relevant pull requests and main-branch changes. On the first day of each month at 13:23 UTC, it probes the official NCES ZIP paths from the current year down to the latest approved baseline and stages the newest accessible directory/completion pair. Only an explicit 404/410 triggers fallback; unexpected responses fail closed. An accessible pair does not prove final release status, so confirm the release and dictionary independently. Manual dispatch can override discovery with an explicit year. The job only reads the repository, quarantines results, and retains a seven-day review artifact; it cannot commit or publish changes. Inspect the artifact and independently review state and institution evidence before proposing canonical JSON changes. A green run means the gates executed successfully, not that all Texas schools or programs were independently verified.
 
 ## Security boundary
 

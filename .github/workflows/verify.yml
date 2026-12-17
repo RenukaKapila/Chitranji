@@ -7,14 +7,14 @@ on:
     branches: [main]
     paths: ['App/**', 'Database/**', '.github/workflows/verify.yml']
   schedule:
-    - cron: '23 13 * * 1'
+    - cron: '23 13 1 * *'
   workflow_dispatch:
     inputs:
       release_year:
-        description: 'Explicit NCES release year (confirm availability first)'
+        description: 'Optional NCES release year; blank probes latest available pair'
         type: string
-        default: '2025'
-        required: true
+        default: ''
+        required: false
 
 permissions:
   contents: read
@@ -46,9 +46,13 @@ jobs:
           persist-credentials: false
       - name: Stage official release without publishing
         env:
-          RELEASE_YEAR: ${{ inputs.release_year || '2025' }}
+          RELEASE_YEAR: ${{ inputs.release_year }}
         run: |
-          python3 App/sync_official.py --year "$RELEASE_YEAR"
+          if [ -n "$RELEASE_YEAR" ]; then
+            python3 App/sync_official.py --year "$RELEASE_YEAR"
+          else
+            python3 App/sync_official.py --latest
+          fi
           git diff --exit-code -- App Database
       - name: Retain quarantined review for human inspection
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2

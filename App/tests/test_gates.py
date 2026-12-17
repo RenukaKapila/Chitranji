@@ -51,6 +51,18 @@ class BaselineReview(unittest.TestCase):
                    {"UNITID":"123456","CIPCODE":"99","AWLEVEL":"5","MAJORNUM":"1","CTOTALT":"9","XCTOTALT":"R"}]
     def review(self, year=2025):
         return sync.review_baseline(self.known,self.directory,self.rows,year,{"directory_sha256":"a","completion_sha256":"different"})
+    def test_release_discovery_falls_back_only_on_not_found(self):
+        from urllib.error import HTTPError
+        buf=io.BytesIO()
+        with zipfile.ZipFile(buf,"w") as z:z.writestr("test.csv","x")
+        archive=buf.getvalue()
+        def fetch(url):
+            if "2026" in url:raise HTTPError(url,404,"not found",{},None)
+            return archive
+        self.assertEqual(sync.discover_release(2025,2026,fetch)[0],2025)
+        def unavailable(url):raise HTTPError(url,503,"unavailable",{},None)
+        with self.assertRaises(HTTPError):sync.discover_release(2025,2026,unavailable)
+        with self.assertRaisesRegex(ValueError,"non-ZIP"):sync.discover_release(2025,2026,lambda url:b"<html>")
     def test_same_release_comparison(self):
         review=self.review()
         self.assertEqual(review["comparison_kind"],"same_release_revision")
