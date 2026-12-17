@@ -9,42 +9,90 @@
 <script src="/app.js" type="module"></script>
 </head>
 <body>
+<a class="skip-link" href="#workspace">Skip to content</a>
 <div class="app">
   <aside class="sidebar">
     <a class="brand" href="/" aria-label="Chitranji home"><span class="brandmark">C</span><span>chitranji<small>Academic planner</small></span></a>
     <nav aria-label="Main navigation">
-      <button class="navbtn active" data-view="explore"><span aria-hidden="true">▤</span> Explore schools</button>
+      <button class="navbtn active" data-view="home" aria-current="page"><span aria-hidden="true">⌂</span> Overview</button>
+      <button class="navbtn" data-view="explore"><span aria-hidden="true">▤</span> Explore schools</button>
       <button class="navbtn" data-view="gpa"><span aria-hidden="true">∑</span> GPA planner</button>
       <button class="navbtn" data-view="graduation"><span aria-hidden="true">◇</span> Degree planner</button>
       <button class="navbtn" data-view="sources"><span aria-hidden="true">◉</span> Data &amp; trust</button>
     </nav>
     <div class="sidebottom"><span class="dot"></span> Texas · Pilot<span id="side-date">Loading reviewed data</span><p>Independent planning tool.<br>Not an official degree audit.</p></div>
   </aside>
-  <main>
-    <header class="topbar"><div class="crumb">Academic workspace <span>/</span> <strong id="view-name">Explore schools</strong></div><div class="state-pill"><span aria-hidden="true">●</span> Texas, United States</div></header>
+  <main id="workspace">
+    <header class="topbar"><div class="crumb">Academic workspace <span>/</span> <strong id="view-name">Overview</strong></div><div class="state-pill"><span aria-hidden="true">●</span> Texas, United States</div></header>
     <div id="error" role="alert" hidden></div>
-    <section id="explore" class="view">
+    <section id="home" class="view">
+      <div class="home-welcome">
+        <div class="welcome-copy">
+          <p class="welcome-label">Texas academic planner</p>
+          <h1>Your degree.<br>Your next chapter.</h1>
+          <p>Find your college, understand your requirements, and make a plan for the semesters ahead.</p>
+          <form id="home-search-form" class="home-search">
+            <label class="sr-only" for="home-search">Find your college</label>
+            <input id="home-search" type="search" placeholder="Search school name or city" autocomplete="off" maxlength="120">
+            <button type="submit" class="home-search-button">Find a school <span aria-hidden="true">→</span></button>
+          </form>
+        </div>
+        <div class="welcome-aside">
+          <p class="welcome-label">Get started</p>
+          <h2 id="home-school-name">Choose your college</h2>
+          <p id="home-school-detail">Your GPA and degree planner use the school you select.</p>
+          <button id="home-school-select" class="welcome-link">Explore colleges <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <div class="section-heading"><h2>Your academic tools</h2></div>
+      <div class="tool-grid">
+        <article class="tool-card">
+          <div class="tool-symbol gpa-symbol" aria-hidden="true">∑</div>
+          <h3>GPA planner</h3>
+          <p>Estimate semester and cumulative GPA with your college's reviewed grading scale.</p>
+          <button class="tool-link" data-go="gpa">Open GPA planner <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="tool-card">
+          <div class="tool-symbol degree-symbol" aria-hidden="true">◇</div>
+          <h3>Degree planner</h3>
+          <p>Explore available catalog requirements and track your confirmed credits toward graduation.</p>
+          <button class="tool-link" data-go="graduation">Open degree planner <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="tool-card">
+          <div class="tool-symbol school-symbol" aria-hidden="true">▤</div>
+          <h3>Explore programs</h3>
+          <p>Discover Texas institutions and find program listings with their supporting official evidence.</p>
+          <button class="tool-link" data-go="explore">Explore schools <span aria-hidden="true">↗</span></button>
+        </article>
+      </div>
+      <section class="home-data panel" aria-labelledby="home-data-title">
+        <div class="section-heading"><div><h2 id="home-data-title">Data coverage</h2><p id="home-snapshot" class="muted small">Loading reviewed release…</p></div><button data-go="sources" class="secondary">View sources</button></div>
+        <div id="home-stats" class="home-stats" aria-live="polite"></div>
+        <p class="home-data-note small muted">Coverage describes stored records, not a guarantee that all schools or degree requirements are current. Student inputs stay in browser memory.</p>
+      </section>
+    </section>
+    <section id="explore" class="view" hidden>
       <div class="page-head"><div><p class="kicker">Find your path</p><h1>Start with your school.</h1><p class="lead">Explore Texas institutions and the academic evidence behind their programs.</p></div><button id="to-sources" class="secondary">View data sources</button></div>
       <div class="stats" id="stats" aria-label="Database coverage"></div>
       <div class="explorer">
         <section class="school-list panel"><div class="panel-head"><h2>Schools</h2><p id="school-count" class="muted" aria-live="polite"></p></div>
-          <div class="filters"><label for="school-search">Find a school</label><input id="school-search" type="search" placeholder="Name, city, or abbreviation" autocomplete="off"><label for="category">Institution type</label><select id="category"><option value="">All institution types</option><option value="public_university">Public universities</option><option value="public_community">Community colleges</option><option value="public_technical">Technical colleges</option><option value="public_state">State colleges</option><option value="private_independent">Private independent</option><option value="private_for_profit">Private for-profit</option><option value="private_career">Career schools</option></select></div>
+          <div class="filters"><label for="school-search">Find a school</label><input id="school-search" maxlength="120" type="search" placeholder="Name, city, or abbreviation" autocomplete="off"><label for="category">Institution type</label><select id="category"><option value="">All institution types</option><option value="public_university">Public universities</option><option value="public_community">Community colleges</option><option value="public_technical">Technical colleges</option><option value="public_state">State colleges</option><option value="private_independent">Private independent</option><option value="private_for_profit">Private for-profit</option><option value="private_career">Career schools</option></select></div>
           <div id="schools" class="school-items" aria-live="polite"></div><div class="pager"><button class="ghost" id="school-prev">Previous</button><span id="school-page"></span><button class="ghost" id="school-next">Next</button></div>
         </section>
-        <section class="school-detail panel" id="school-detail" aria-live="polite"><div class="loading">Loading institution data…</div></section>
+        <section class="school-detail panel" id="school-detail" aria-live="polite"><div class="loading">Choose a school to see its programs and academic evidence.</div></section>
       </div>
     </section>
     <section id="gpa" class="view" hidden>
       <div class="page-head"><div><p class="kicker">Your academic progress</p><h1>GPA planner</h1><p class="lead">Estimate your semester and cumulative GPA using your school’s reviewed grade scale.</p></div></div>
       <div class="privacy-note"><strong>Private by design.</strong> Your grades are calculated in this page only, never sent to the API or saved to GitHub. They disappear when this page is closed or refreshed.</div>
-      <div class="planner-grid"><section class="panel form-panel"><h2>School &amp; grade scale</h2><p id="gpa-school"></p><div id="grade-scale" class="scale"></div><p id="gpa-policy" class="muted"></p><div id="grade-source"></div><hr>
+      <div class="planner-grid"><section class="panel form-panel"><h2>School &amp; grade scale</h2><p id="gpa-school"></p><button data-go="explore" class="ghost context-link">Choose or change school →</button><div id="grade-scale" class="scale"></div><p id="gpa-policy" class="muted"></p><div id="grade-source"></div><hr>
         <h3>Previous academic record (optional)</h3><div class="two-cols"><div><label for="prior-gpa">Current cumulative GPA</label><input id="prior-gpa" type="number" min="0" max="4" step=".001" placeholder="e.g. 3.25"></div><div><label for="prior-credits">Prior GPA credit hours</label><input id="prior-credits" type="number" min="0" max="1000" step=".5" placeholder="e.g. 45"></div></div>
         <h3>Planned courses</h3><div id="course-rows"></div><button id="add-course" class="secondary">Add course</button><button id="clear-courses" class="ghost">Clear entries</button><p class="small muted">Repeated courses, academic forgiveness, transfer grades and incomplete grades may have special rules. This estimate does not automatically apply repeat replacement.</p>
       </section><aside class="panel result-panel"><p class="kicker">Projected results</p><div class="metric"><span>Semester GPA</span><strong id="term-gpa">—</strong></div><div class="metric"><span>Projected cumulative GPA</span><strong id="total-gpa">—</strong></div><div class="metric"><span>GPA hours in plan</span><strong id="planned-hours">0</strong></div><div id="gpa-warning" role="status" class="notice">Enter a course with a known grade and credit hours.</div></aside></div>
     </section>
     <section id="graduation" class="view" hidden>
       <div class="page-head"><div><p class="kicker">Plan your progress</p><h1>Degree planner</h1><p class="lead">Track an available catalog outline, not an automatically certified graduation audit.</p></div></div>
-      <div class="planner-grid"><section class="panel form-panel"><h2 id="degree-school"></h2><div id="plan-options"></div><div id="plan-content"></div></section><aside class="panel result-panel"><p class="kicker">Credit progress</p><div id="degree-target" class="metric"><span>Catalog credit target</span><strong>—</strong></div><label for="applied-credits">Credits already confirmed applicable</label><input id="applied-credits" type="number" min="0" max="1000" step=".5" placeholder="Enter approved credits"><progress class="progress-track" id="progress-bar" max="100" value="0" aria-label="Estimated credit progress"></progress><p id="degree-progress" class="muted">Select an available plan.</p><p class="notice">Credit totals alone do not establish eligibility. Verify core, residency, required courses, major grades, and catalog-specific rules with your advisor.</p></aside></div>
+      <div class="planner-grid"><section class="panel form-panel"><h2 id="degree-school"></h2><button data-go="explore" class="ghost context-link">Choose or change school →</button><div id="plan-options"></div><div id="plan-content"></div></section><aside class="panel result-panel"><p class="kicker">Credit progress</p><div id="degree-target" class="metric"><span>Catalog credit target</span><strong>—</strong></div><label for="applied-credits">Credits already confirmed applicable</label><input id="applied-credits" type="number" min="0" max="1000" step=".5" placeholder="Enter approved credits"><progress class="progress-track" id="progress-bar" max="100" value="0" aria-label="Estimated credit progress"></progress><p id="degree-progress" class="muted">Select an available plan.</p><p class="notice">Credit totals alone do not establish eligibility. Verify core, residency, required courses, major grades, and catalog-specific rules with your advisor.</p></aside></div>
     </section>
     <section id="sources" class="view" hidden>
       <div class="page-head"><div><p class="kicker">Transparency by design</p><h1>Data &amp; trust</h1><p class="lead">Every displayed record has a source trail. Evidence has different meanings.</p></div></div>

@@ -40,3 +40,16 @@ test("static application security headers and real assets",async()=>{
  assert.match((await fetch("/app.js")).headers.get("content-type"),/javascript/);
  assert.match((await fetch("/styles.css")).headers.get("content-type"),/text\/css/);
 });
+
+test("student overview provides real school search and links to existing planners",async()=>{
+ const html=await (await fetch("/")).text();
+ for(const id of ["home","home-search-form","home-search","home-school-name","home-stats","explore","gpa","graduation","sources"])assert.match(html,new RegExp('id="'+id+'"'));
+ for(const view of ["home","explore","gpa","graduation","sources"])assert.match(html,new RegExp('data-view="'+view+'"'));
+ assert.match(html,/data-view="home" aria-current="page"/);
+ assert.match(html,/data-go="gpa"/);assert.match(html,/data-go="graduation"/);
+ assert.doesNotMatch(html,/\son(?:click|submit|load)=/i);
+ const script=await (await fetch("/app.js")).text();
+ assert.match(script,/home-search-form/);
+ assert.doesNotMatch(script,/selectSchool\("uta"\)/);
+ assert.doesNotMatch(script,/localStorage|sessionStorage/);
+});

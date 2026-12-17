@@ -27,21 +27,40 @@ const external=(label,url,cls="source-ref")=>{const target=safeURL(url);return t
 const chip=(label,type="")=>el("span",{class:"chip "+type},label);
 let release,sources={},selected=null,schoolOffset=0,schoolTotal=0,schoolRequest=0,schoolQueryTimer,detailRequest=0,programRequest=0,programOffset=0,currentPlan=null,courseCounter=0;
 const SCHOOL_LIMIT=18,PROGRAM_LIMIT=12;
-let activeView="explore";
+let activeView="home";
 const sourceLink=(id,label)=>{
   const s=sources[id];return s?external(label||s.publisher+" · "+s.observed_on,s.url):el("span",{class:"source-ref"},"Source unavailable");
 };
 function nav(view){
   activeView=view;
-  for(const id of ["explore","gpa","graduation","sources"])$(id).hidden=id!==view;
-  const names={explore:"Explore schools",gpa:"GPA planner",graduation:"Degree planner",sources:"Data & trust"};$("view-name").textContent=names[view];
+  for(const id of ["home","explore","gpa","graduation","sources"])$(id).hidden=id!==view;
+  const names={home:"Overview",explore:"Explore schools",gpa:"GPA planner",graduation:"Degree planner",sources:"Data & trust"};$("view-name").textContent=names[view];
   document.querySelectorAll(".navbtn").forEach(b=>{b.classList.toggle("active",b.dataset.view===view);if(b.dataset.view===view)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
   if(view==="gpa")renderGPA();if(view==="graduation")renderDegree();
+  window.scrollTo({top:0,behavior:"auto"});
 }
 document.querySelectorAll(".navbtn").forEach(b=>b.addEventListener("click",()=>nav(b.dataset.view)));
 $("to-sources").addEventListener("click",()=>nav("sources"));
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>nav(b.dataset.go)));
+$("home-school-select").addEventListener("click",()=>nav("explore"));
+$("home-search-form").addEventListener("submit",event=>{
+  event.preventDefault();
+  $("school-search").value=$("home-search").value.trim();
+  $("category").value="";schoolOffset=0;nav("explore");loadSchools();
+  $("school-search").focus();
+});
+function renderHomeSchool(){
+  $("home-school-name").textContent=selected?.name||"Choose your college";
+  $("home-school-detail").textContent=selected
+    ? [selected.city,selected.current_grading?"Reviewed GPA scale available":"GPA scale not yet available",selected.detailed_plans?selected.detailed_plans+" catalog outlines":"No catalog outline yet"].filter(Boolean).join(" · ")
+    : "Your GPA and degree planner use the school you select.";
+  $("home-school-select").textContent=selected?"Change college →":"Explore colleges →";
+}
+
 function renderStatus(){
   const entries=[[release.school_records,"Institution / campus records"],[release.raw_state_rows,"State inventory source rows"],[release.cross_source_completion_signals,"Program/award completion signals"],[release.current_grading_schools,"Schools with current GPA rules"]];
+  $("home-snapshot").textContent="Reviewed snapshot · "+release.as_of;
+  set("home-stats",...[[release.school_records,"Institution / campus records"],[release.current_grading_schools,"Schools with loaded current GPA scales"],[release.detailed_plans,"Starter catalog plans"]].map(([v,t])=>el("div",{class:"home-stat"},el("strong",{},fmt(v)),el("span",{},t))));
   set("stats",...entries.map(([v,t])=>el("div",{class:"stat"},el("strong",{},fmt(v)),el("span",{},t))));
   $("side-date").textContent="Snapshot · "+release.as_of;$("footer-date").textContent=release.as_of;
   set("gate-list",...release.data_gates_passed.map(g=>el("li",{},g)));
@@ -62,15 +81,17 @@ $("category").addEventListener("change",()=>{schoolOffset=0;loadSchools()});
 $("school-prev").addEventListener("click",()=>{schoolOffset=Math.max(0,schoolOffset-SCHOOL_LIMIT);loadSchools()});
 $("school-next").addEventListener("click",()=>{schoolOffset+=SCHOOL_LIMIT;loadSchools()});
 async function selectSchool(id){
-  const seq=++detailRequest;++programRequest;const previous=selected?.id;
+  const hasEntries=Boolean($("prior-gpa").value||$("prior-credits").value||$("applied-credits").value||[...$("course-rows").querySelectorAll("input,select")].some(input=>input.value));
+  if(selected&&selected.id!==id&&hasEntries&&!window.confirm("Changing schools will clear your current private GPA and credit entries. Continue?"))return;
+  const seq=++detailRequest;++programRequest;++planRequest;const previous=selected?.id;
   $("school-detail").replaceChildren(el("div",{class:"loading"},"Loading school…"));clearError();
   try{
     const s=await api("schools/"+id);if(seq!==detailRequest)return;selected=s;programOffset=0;currentPlan=null;
     if(previous&&previous!==s.id){clearStudentEntries();$("applied-credits").value=""}
     document.querySelectorAll(".school-item").forEach(b=>b.classList.toggle("selected",b.dataset.school===id));
-    renderSchool();
+    renderSchool();renderHomeSchool();
     if(activeView==="gpa")renderGPA();if(activeView==="graduation")renderDegree();
-  }catch(e){if(seq===detailRequest)showError(e)}
+  }catch(e){if(seq===detailRequest){if(selected)renderSchool();else set("school-detail",el("div",{class:"empty"},"School data could not be loaded. Select a school to try again."));showError(e)}}
 }
 function renderSchool(){
   const s=selected;
@@ -186,4 +207,4 @@ function updateProgress(){
   const remaining=Math.max(0,currentPlan.credits-v);$("degree-progress").textContent=remaining+" credit hours remaining by total only ("+Math.round(Math.min(100,v/currentPlan.credits*100))+"% of target).";$("progress-bar").value=Math.min(100,v/currentPlan.credits*100);
 }
 $("applied-credits").addEventListener("input",updateProgress);
-(async()=>{try{const [r,obs]=await Promise.all([api("status"),api("sources")]);release=r;sources=Object.fromEntries(obs.items.map(s=>[s.id,s]));renderStatus();await Promise.all([loadSchools(),selectSchool("uta")])}catch(e){showError(e)}})();
+(async()=>{try{const [r,obs]=await Promise.all([api("status"),api("sources")]);release=r;sources=Object.fromEntries(obs.items.map(s=>[s.id,s]));renderStatus();await loadSchools()}catch(e){showError(e)}})();
