@@ -25,7 +25,10 @@ try{
  const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[],external=[],apiRequests=[];
  page.on("pageerror",e=>errors.push(e.message));page.on("request",r=>{if(r.url().includes("/api/v1/"))apiRequests.push(r.url())});
  await page.route("**/*",r=>r.request().url().startsWith(origin+"/")?r.continue():(external.push(r.request().url()),r.abort()));
- await page.goto(origin);await page.locator("#home-search").fill("Arlington");await page.getByRole("button",{name:"Find a school"}).click();
+ await page.goto(origin);
+ assert.equal(await page.locator("#home-gpa").textContent(),"—");
+ assert.equal(await page.locator("#home-reviewed").textContent(),"—");
+ await page.locator("#home-search").fill("Arlington");await page.getByRole("button",{name:"Find a school"}).click();
  await page.locator("#schools .school-item").filter({hasText:"University of Texas at Arlington"}).click();await page.locator(".school-title").waitFor();
  await page.locator(".navbtn[data-view=import]").click();
  for(const buffer of [textPdf(),await scanPdf(page)]){
@@ -37,7 +40,21 @@ try{
  await page.locator("#confirm-import").check();await page.locator("#apply-gpa").click();assert.equal(await page.locator("#prior-gpa").inputValue(),"3.25");
  await page.locator(".navbtn[data-view=import]").click();await page.locator("#import-courses .review-row").check();page.once("dialog",d=>d.accept());await page.locator("#use-reviewed-courses").click();await page.locator("#match-results").getByText(/unique reviewed/).waitFor();
  await page.locator("#calculate-terms").click();await page.locator("#term-results").getByText(/Projected sequence/).waitFor();
- await page.setViewportSize({width:390,height:844});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await page.locator(".navbtn[data-view=home]").click();
+ assert.match(await page.locator("#home-school-name").textContent(),/University of Texas at Arlington/);
+ assert.match(await page.locator("#home-gpa").textContent(),/^3\.25/);
+ assert.equal(await page.locator("#home-reviewed").textContent(),"1");
+ await page.getByRole("button",{name:"Plan semesters"}).click();
+ assert.equal(await page.locator("#graduation").isVisible(),true);
+ await page.locator(".navbtn[data-view=home]").click();
+ await page.getByRole("button",{name:"Transfer review"}).click();
+ assert.equal(await page.locator("#transfer-section").isVisible(),true);
+ await page.locator(".navbtn[data-view=home]").click();
+ await page.setViewportSize({width:390,height:844});
+ for(const view of ["home","explore","import","gpa","graduation","sources"]){
+   await page.locator(".navbtn[data-view="+view+"]").click();
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),view+" overflows at mobile width");
+ }
  assert.deepEqual(errors,[]);assert.deepEqual(external,[]);assert.ok(!apiRequests.some(url=>url.includes("3.25")||url.includes("synthetic.pdf")));
  console.log("Browser checks passed: text PDF, scanned PDF, GPA, requirement matching, sequence, mobile layout, same-origin privacy.");
 }finally{await browser?.close();server.kill()}
